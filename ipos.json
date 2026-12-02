@@ -2,7 +2,7 @@
   {
     "companyName": "EverestIMS Technologies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2633/everestims-technologies-ltd/",
-    "currentPrice": 72.87,
+    "currentPrice": 74.0,
     "listingDate": "2026-10-08",
     "issuePrice": 85,
     "qib": "148.6x",
@@ -10,9 +10,9 @@
     "retail": "268.3x",
     "total": "273.7x",
     "listingGain": "48.20%",
-    "currentGain": "-14.3%",
+    "currentGain": "-12.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -189,18 +189,23 @@
         "date": "2026-11-30",
         "close": 72.87,
         "volume": 9600
+      },
+      {
+        "date": "2026-12-01",
+        "close": 74.0,
+        "volume": 12800
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "EIMS",
     "isin": "INE0YUW01020",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "VANS Electroengineerings",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2637/vans-electroengineerings-ltd/",
-    "currentPrice": 604.15,
+    "currentPrice": 616.2,
     "listingDate": "2026-10-07",
     "issuePrice": 118,
     "qib": "281.6x",
@@ -208,9 +213,9 @@
     "retail": "686.3x",
     "total": "584.4x",
     "listingGain": "90.00%",
-    "currentGain": "412.0%",
+    "currentGain": "422.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -392,18 +397,23 @@
         "date": "2026-11-30",
         "close": 604.15,
         "volume": 2400
+      },
+      {
+        "date": "2026-12-01",
+        "close": 616.2,
+        "volume": 1200
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "VANS",
     "isin": "INE2SO401011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Acme Universal Safezone 9",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2632/acme-universal-safezone-9-ltd/",
-    "currentPrice": 91.3,
+    "currentPrice": 93.25,
     "listingDate": "2026-10-06",
     "issuePrice": 71,
     "qib": "12.5x",
@@ -411,13 +421,13 @@
     "retail": "15.2x",
     "total": "15.6x",
     "listingGain": "42.30%",
-    "currentGain": "28.6%",
+    "currentGain": "31.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "ACMEUNIV",
     "isin": "INE1KUL01020",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Roopa Screen",
@@ -432,7 +442,7 @@
     "listingGain": "90.00%",
     "currentGain": "56.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -629,18 +639,23 @@
         "date": "2026-11-30",
         "close": 100.0,
         "volume": 8000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 100.0,
+        "volume": 16000
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ROOPA",
     "isin": "INE2BTZ01011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Robokidz Eduventures",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2602/robokidz-eduventures-ltd/",
-    "currentPrice": 152.7,
+    "currentPrice": 153.5,
     "listingDate": "2026-09-28",
     "issuePrice": 106,
     "qib": "306.7x",
@@ -648,9 +663,9 @@
     "retail": "807.1x",
     "total": "769.5x",
     "listingGain": "90.00%",
-    "currentGain": "44.1%",
+    "currentGain": "44.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -862,18 +877,23 @@
         "date": "2026-11-30",
         "close": 152.7,
         "volume": 25200
+      },
+      {
+        "date": "2026-12-01",
+        "close": 153.5,
+        "volume": 10800
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ROBOKIDZ",
     "isin": "INE1W8R01018",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "SpectraA Technology Solutions",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2601/spectraa-technology-solutions-ltd/",
-    "currentPrice": 248.25,
+    "currentPrice": 247.95,
     "listingDate": "2026-09-24",
     "issuePrice": 118,
     "qib": "97.9x",
@@ -881,9 +901,9 @@
     "retail": "415.5x",
     "total": "282.6x",
     "listingGain": "90.00%",
-    "currentGain": "110.4%",
+    "currentGain": "110.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -1095,17 +1115,22 @@
         "date": "2026-11-27",
         "close": 248.25,
         "volume": 25200
+      },
+      {
+        "date": "2026-12-01",
+        "close": 247.95,
+        "volume": 31200
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "isin": "INE0GAN01010",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Maharaja Speedex",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2591/maharaja-speedex-india-ltd/",
-    "currentPrice": 260.55,
+    "currentPrice": 258.95,
     "listingDate": "2026-09-18",
     "issuePrice": 186,
     "qib": "48.8x",
@@ -1113,17 +1138,17 @@
     "retail": "19.6x",
     "total": "30.2x",
     "listingGain": "34.40%",
-    "currentGain": "40.1%",
+    "currentGain": "39.2%",
     "stockType": "SME",
     "isin": "INE0SVD01012",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Amtech Esters",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2574/amtech-esters-ltd/",
-    "currentPrice": 71.0,
+    "currentPrice": 70.99,
     "listingDate": "2026-09-17",
     "issuePrice": 75,
     "qib": "15.1x",
@@ -1133,16 +1158,16 @@
     "listingGain": "33.30%",
     "currentGain": "-5.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "AMTECH",
     "isin": "INE0RMA01019",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Qualiance International",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2582/qualiance-international-ltd/",
-    "currentPrice": 126.0,
+    "currentPrice": 116.35,
     "listingDate": "2026-09-11",
     "issuePrice": 127,
     "qib": "158.8x",
@@ -1150,9 +1175,9 @@
     "retail": "593.8x",
     "total": "426.8x",
     "listingGain": "77.10%",
-    "currentGain": "-0.8%",
+    "currentGain": "-8.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -1404,18 +1429,23 @@
         "date": "2026-11-27",
         "close": 126.0,
         "volume": 3000
+      },
+      {
+        "date": "2026-12-01",
+        "close": 116.35,
+        "volume": 54000
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "QUALIANCE",
     "isin": "INE1XJ401012",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Ashutosh Fibre",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2568/ashutosh-fibre-ltd/",
-    "currentPrice": 118.7,
+    "currentPrice": 108.8,
     "listingDate": "2026-09-07",
     "issuePrice": 92,
     "qib": "76.4x",
@@ -1423,13 +1453,13 @@
     "retail": "131.8x",
     "total": "124.4x",
     "listingGain": "52.20%",
-    "currentGain": "29.0%",
+    "currentGain": "18.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "ASHUTOSH",
     "isin": "INE19FR01012",
-    "priceDate": "2026-11-27",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-09-07",
@@ -1700,15 +1730,20 @@
         "date": "2026-11-27",
         "close": 118.7,
         "volume": 74400
+      },
+      {
+        "date": "2026-12-01",
+        "close": 108.8,
+        "volume": 73200
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
     "companyName": "Shanti Inorganics",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2564/shanti-inorganics-ltd/",
-    "currentPrice": 177.15,
+    "currentPrice": 188.4,
     "listingDate": "2026-09-07",
     "issuePrice": 83,
     "qib": "69.6x",
@@ -1716,13 +1751,13 @@
     "retail": "167.1x",
     "total": "132.3x",
     "listingGain": "90.00%",
-    "currentGain": "113.4%",
+    "currentGain": "127.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "SHANTIINOR",
     "isin": "INE1ZEE01019",
-    "priceDate": "2026-11-27",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-09-07",
@@ -1993,15 +2028,20 @@
         "date": "2026-11-27",
         "close": 177.15,
         "volume": 25600
+      },
+      {
+        "date": "2026-12-01",
+        "close": 188.4,
+        "volume": 22400
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
     "companyName": "Kwick Forensic Solutions",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2550/kwick-forensic-solutions-ltd/",
-    "currentPrice": 108.8,
+    "currentPrice": 107.45,
     "listingDate": "2026-09-03",
     "issuePrice": 90,
     "qib": "227.8x",
@@ -2009,12 +2049,12 @@
     "retail": "318.5x",
     "total": "272.5x",
     "listingGain": "66.70%",
-    "currentGain": "20.9%",
+    "currentGain": "19.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SFA01019",
-    "priceDate": "2026-11-30",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-09-03",
@@ -2305,15 +2345,20 @@
         "date": "2026-11-30",
         "close": 108.8,
         "volume": 219200
+      },
+      {
+        "date": "2026-12-01",
+        "close": 107.45,
+        "volume": 268800
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
     "companyName": "Technocrats Plasma Systems",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2541/technocrats-plasma-systems-ltd/",
-    "currentPrice": 345.0,
+    "currentPrice": 348.0,
     "listingDate": "2026-08-21",
     "issuePrice": 132,
     "qib": "169.5x",
@@ -2321,17 +2366,17 @@
     "retail": "176.1x",
     "total": "189.2x",
     "listingGain": "74.20%",
-    "currentGain": "161.4%",
+    "currentGain": "163.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19QK01022",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Credent Connect N Care",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2539/credent-connect-n-care-ltd/",
-    "currentPrice": 450.0,
+    "currentPrice": 487.15,
     "listingDate": "2026-08-20",
     "issuePrice": 189,
     "qib": "69.4x",
@@ -2339,13 +2384,13 @@
     "retail": "184.3x",
     "total": "142.4x",
     "listingGain": "90.00%",
-    "currentGain": "138.1%",
+    "currentGain": "157.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "CREDENT",
     "isin": "INE1KPX01025",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "LAPL Automotive",
@@ -2360,16 +2405,16 @@
     "listingGain": "43.60%",
     "currentGain": "9.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "LAPL",
     "isin": "INE0X9I01023",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "G V Electricals",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2529/g-v-electricals-ltd/",
-    "currentPrice": 87.67,
+    "currentPrice": 91.35,
     "listingDate": "2026-08-12",
     "issuePrice": 130,
     "qib": "91.5x",
@@ -2377,18 +2422,18 @@
     "retail": "168.7x",
     "total": "149.3x",
     "listingGain": "21.50%",
-    "currentGain": "-32.6%",
+    "currentGain": "-29.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "GVELECTRIC",
     "isin": "INE1ZGR01024",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Aegeus Technologies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2518/aegeus-technologies-ltd/",
-    "currentPrice": 96.5,
+    "currentPrice": 95.01,
     "listingDate": "2026-08-11",
     "issuePrice": 105,
     "qib": "23.9x",
@@ -2396,18 +2441,18 @@
     "retail": "25.6x",
     "total": "24.3x",
     "listingGain": "18.60%",
-    "currentGain": "-8.1%",
+    "currentGain": "-9.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "AEGEUS",
     "isin": "INE0WR901013",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Anawil Wire Engineering",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2532/anawil-wire-and-engineering-ltd/",
-    "currentPrice": 390.0,
+    "currentPrice": 390.4,
     "listingDate": "2026-08-10",
     "issuePrice": 270,
     "qib": "87.4x",
@@ -2415,17 +2460,17 @@
     "retail": "138.4x",
     "total": "138.7x",
     "listingGain": "22.10%",
-    "currentGain": "44.4%",
+    "currentGain": "44.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1J5V01013",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Poojaa Precision Engg",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2525/poojaa-precision-engg-ltd/",
-    "currentPrice": 1038.6,
+    "currentPrice": 1039.7,
     "listingDate": "2026-08-04",
     "issuePrice": 301,
     "qib": "108.4x",
@@ -2433,12 +2478,12 @@
     "retail": "325.1x",
     "total": "259.4x",
     "listingGain": "56.10%",
-    "currentGain": "245.0%",
+    "currentGain": "245.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE288301026",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Shree Balaji Mala Textiles",
@@ -2453,7 +2498,7 @@
     "listingGain": "90.00%",
     "currentGain": "-37.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1N3Y01016",
     "priceDate": "2026-11-27"
@@ -2461,7 +2506,7 @@
   {
     "companyName": "Millworks Technologies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2512/millworks-technologies-ltd/",
-    "currentPrice": 747.45,
+    "currentPrice": 833.2,
     "listingDate": "2026-07-21",
     "issuePrice": 331,
     "qib": "97.5x",
@@ -2469,17 +2514,17 @@
     "retail": "272.1x",
     "total": "193.2x",
     "listingGain": "90.00%",
-    "currentGain": "125.8%",
+    "currentGain": "151.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SRC01010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Devson Catalyst",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2496/devson-catalyst-ltd/",
-    "currentPrice": 299.7,
+    "currentPrice": 299.5,
     "listingDate": "2026-07-16",
     "issuePrice": 118,
     "qib": "86.3x",
@@ -2487,17 +2532,17 @@
     "retail": "316.9x",
     "total": "205.1x",
     "listingGain": "66.20%",
-    "currentGain": "154.0%",
+    "currentGain": "153.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2KRP01017",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "IC Electricals Company",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2477/ic-electricals-company-ltd/",
-    "currentPrice": 127.65,
+    "currentPrice": 129.2,
     "listingDate": "2026-07-10",
     "issuePrice": 99,
     "qib": "127.8x",
@@ -2505,17 +2550,17 @@
     "retail": "494.4x",
     "total": "390.8x",
     "listingGain": "67.70%",
-    "currentGain": "28.9%",
+    "currentGain": "30.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XE501015",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Kratikal Tech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2484/kratikal-tech-ltd/",
-    "currentPrice": 147.8,
+    "currentPrice": 148.9,
     "listingDate": "2026-07-07",
     "issuePrice": 135,
     "qib": "77.2x",
@@ -2523,17 +2568,17 @@
     "retail": "289.5x",
     "total": "205.1x",
     "listingGain": "42.20%",
-    "currentGain": "9.5%",
+    "currentGain": "10.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1L0M01019",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Avience Biomedicals",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2469/avience-biomedicals-ltd/",
-    "currentPrice": 260.65,
+    "currentPrice": 257.0,
     "listingDate": "2026-06-25",
     "issuePrice": 208,
     "qib": "103.1x",
@@ -2541,17 +2586,17 @@
     "retail": "528.5x",
     "total": "355.1x",
     "listingGain": "90.00%",
-    "currentGain": "25.3%",
+    "currentGain": "23.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9I01017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Horizon Reclaim",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2460/horizon-reclaim-india-ltd/",
-    "currentPrice": 138.25,
+    "currentPrice": 142.5,
     "listingDate": "2026-06-19",
     "issuePrice": 103,
     "qib": "99.2x",
@@ -2559,17 +2604,17 @@
     "retail": "409.6x",
     "total": "282.9x",
     "listingGain": "46.60%",
-    "currentGain": "34.2%",
+    "currentGain": "38.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SEO01013",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Susan Electricals",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2456/susan-electricals-india-ltd/",
-    "currentPrice": 227.2,
+    "currentPrice": 214.25,
     "listingDate": "2026-06-18",
     "issuePrice": 127,
     "qib": "52.3x",
@@ -2577,17 +2622,17 @@
     "retail": "190.5x",
     "total": "139.3x",
     "listingGain": "46.50%",
-    "currentGain": "78.9%",
+    "currentGain": "68.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2L0V01019",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Merritronix",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2441/merritronix-ltd/",
-    "currentPrice": 390.05,
+    "currentPrice": 384.5,
     "listingDate": "2026-06-08",
     "issuePrice": 149,
     "qib": "119.3x",
@@ -2595,17 +2640,17 @@
     "retail": "395.4x",
     "total": "293.3x",
     "listingGain": "90.00%",
-    "currentGain": "161.8%",
+    "currentGain": "158.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1RQS01010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Q-Line Biotech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2437/q-line-biotech-ltd/",
-    "currentPrice": 380.0,
+    "currentPrice": 402.8,
     "listingDate": "2026-05-29",
     "issuePrice": 343,
     "qib": "65.8x",
@@ -2613,17 +2658,17 @@
     "retail": "94.9x",
     "total": "95.3x",
     "listingGain": "31.80%",
-    "currentGain": "10.8%",
+    "currentGain": "17.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1G2W01011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Vegorama Punjabi Angithi",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2434/vegorama-punjabi-angithi-ltd/",
-    "currentPrice": 363.0,
+    "currentPrice": 372.55,
     "listingDate": "2026-05-27",
     "issuePrice": 77,
     "qib": "14.1x",
@@ -2631,12 +2676,12 @@
     "retail": "36.9x",
     "total": "32.8x",
     "listingGain": "53.40%",
-    "currentGain": "371.4%",
+    "currentGain": "383.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1L3801017",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Goldline Pharmaceutical",
@@ -2651,7 +2696,7 @@
     "listingGain": "39.00%",
     "currentGain": "-32.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CLW01015",
     "priceDate": "2026-11-30"
@@ -2659,7 +2704,7 @@
   {
     "companyName": "Recode Studios",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2428/recode-studios-ltd/",
-    "currentPrice": 303.75,
+    "currentPrice": 303.15,
     "listingDate": "2026-05-12",
     "issuePrice": 158,
     "qib": "73.1x",
@@ -2667,17 +2712,17 @@
     "retail": "287.2x",
     "total": "217.9x",
     "listingGain": "34.90%",
-    "currentGain": "92.2%",
+    "currentGain": "91.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2B6701015",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Adisoft Technologies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2423/adisoft-technologies-ltd/",
-    "currentPrice": 275.0,
+    "currentPrice": 262.9,
     "listingDate": "2026-04-30",
     "issuePrice": 172,
     "qib": "52.2x",
@@ -2685,17 +2730,17 @@
     "retail": "62.8x",
     "total": "72.1x",
     "listingGain": "19.20%",
-    "currentGain": "59.9%",
+    "currentGain": "52.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE20PL01012",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Apsis Aerocom",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2381/apsis-aerocom-ltd/",
-    "currentPrice": 507.75,
+    "currentPrice": 487.7,
     "listingDate": "2026-03-18",
     "issuePrice": 110,
     "qib": "53.4x",
@@ -2703,17 +2748,17 @@
     "retail": "132.7x",
     "total": "120.2x",
     "listingGain": "39.10%",
-    "currentGain": "361.6%",
+    "currentGain": "343.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1OOJ01011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Msafe Equipments",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2352/msafe-equipments-ltd/",
-    "currentPrice": 226.4,
+    "currentPrice": 228.45,
     "listingDate": "2026-02-04",
     "issuePrice": 123,
     "qib": "61.9x",
@@ -2721,17 +2766,17 @@
     "retail": "175.3x",
     "total": "154.0x",
     "listingGain": "17.10%",
-    "currentGain": "84.1%",
+    "currentGain": "85.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2B5L01011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "KRM Ayurveda",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2341/krm-ayurveda-ltd/",
-    "currentPrice": 214.2,
+    "currentPrice": 211.5,
     "listingDate": "2026-01-29",
     "issuePrice": 135,
     "qib": "31.1x",
@@ -2739,17 +2784,17 @@
     "retail": "66.8x",
     "total": "64.3x",
     "listingGain": "27.50%",
-    "currentGain": "58.7%",
+    "currentGain": "56.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1MTV01019",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Avana Electrosystems",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2330/avana-electrosystems-ltd/",
-    "currentPrice": 130.7,
+    "currentPrice": 131.95,
     "listingDate": "2026-01-20",
     "issuePrice": 59,
     "qib": "29.0x",
@@ -2757,17 +2802,17 @@
     "retail": "182.5x",
     "total": "122.7x",
     "listingGain": "31.40%",
-    "currentGain": "121.5%",
+    "currentGain": "123.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1KU201016",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Defrail Technologies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2329/defrail-technologies-ltd/",
-    "currentPrice": 68.08,
+    "currentPrice": 64.9,
     "listingDate": "2026-01-19",
     "issuePrice": 74,
     "qib": "37.6x",
@@ -2775,17 +2820,17 @@
     "retail": "134.5x",
     "total": "98.2x",
     "listingGain": "28.40%",
-    "currentGain": "-8.0%",
+    "currentGain": "-12.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZE201010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "E to E Transportation",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2314/e-to-e-transportation-infrastructure-ltd/",
-    "currentPrice": 235.5,
+    "currentPrice": 243.95,
     "listingDate": "2026-01-02",
     "issuePrice": 174,
     "qib": "125.5x",
@@ -2793,17 +2838,17 @@
     "retail": "725.7x",
     "total": "490.6x",
     "listingGain": "90.00%",
-    "currentGain": "35.3%",
+    "currentGain": "40.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CEJ01017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Orient Cables",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2057/orient-cables-india-ltd/",
-    "currentPrice": 374.9,
+    "currentPrice": 370.6,
     "listingDate": "2026-10-05",
     "issuePrice": 272,
     "qib": "182.8x",
@@ -2811,9 +2856,9 @@
     "retail": "30.6x",
     "total": "92.3x",
     "listingGain": "65.40%",
-    "currentGain": "37.8%",
+    "currentGain": "36.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -3005,18 +3050,23 @@
         "date": "2026-11-30",
         "close": 374.9,
         "volume": 44930
+      },
+      {
+        "date": "2026-12-01",
+        "close": 370.6,
+        "volume": 184801
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ORIENTCABL",
     "isin": "INE0J1N01028",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Moneyview",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2382/moneyview-ltd/",
-    "currentPrice": 55.98,
+    "currentPrice": 55.92,
     "listingDate": "2026-10-01",
     "issuePrice": 34,
     "qib": "227.4x",
@@ -3024,9 +3074,9 @@
     "retail": "19.6x",
     "total": "98.5x",
     "listingGain": "61.80%",
-    "currentGain": "64.6%",
+    "currentGain": "64.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -3223,18 +3273,23 @@
         "date": "2026-11-30",
         "close": 55.98,
         "volume": 1228148
+      },
+      {
+        "date": "2026-12-01",
+        "close": 55.92,
+        "volume": 20063679
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "MONEYVIEW",
     "isin": "INE0PTN01011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Adroit Industries",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2415/adroit-industries-india-ltd/",
-    "currentPrice": 173.5,
+    "currentPrice": 173.57,
     "listingDate": "2026-09-30",
     "issuePrice": 134,
     "qib": "195.0x",
@@ -3244,7 +3299,7 @@
     "listingGain": "75.40%",
     "currentGain": "29.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -3446,18 +3501,23 @@
         "date": "2026-11-30",
         "close": 173.5,
         "volume": 22509
+      },
+      {
+        "date": "2026-12-01",
+        "close": 173.57,
+        "volume": 159951
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ADROITIND",
     "isin": "INE505M01015",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "SS Retail",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2334/ss-retail-ltd/",
-    "currentPrice": 659.75,
+    "currentPrice": 656.65,
     "listingDate": "2026-09-23",
     "issuePrice": 424,
     "qib": "203.6x",
@@ -3465,9 +3525,9 @@
     "retail": "36.4x",
     "total": "103.3x",
     "listingGain": "47.20%",
-    "currentGain": "55.6%",
+    "currentGain": "54.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -3694,18 +3754,23 @@
         "date": "2026-11-30",
         "close": 659.75,
         "volume": 14913
+      },
+      {
+        "date": "2026-12-01",
+        "close": 656.65,
+        "volume": 168269
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "SSRETAIL",
     "isin": "INE1EQW01028",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Jindal Supreme",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2300/jindal-supreme-india-ltd/",
-    "currentPrice": 159.4,
+    "currentPrice": 158.6,
     "listingDate": "2026-09-23",
     "issuePrice": 93,
     "qib": "126.4x",
@@ -3713,9 +3778,9 @@
     "retail": "149.3x",
     "total": "181.1x",
     "listingGain": "29.00%",
-    "currentGain": "71.4%",
+    "currentGain": "70.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -3942,18 +4007,23 @@
         "date": "2026-11-30",
         "close": 159.4,
         "volume": 18403
+      },
+      {
+        "date": "2026-12-01",
+        "close": 158.6,
+        "volume": 51154
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "JSIPL",
     "isin": "INE1DLO01028",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Rentomojo",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2401/rentomojo-ltd/",
-    "currentPrice": 593.7,
+    "currentPrice": 613.5,
     "listingDate": "2026-09-17",
     "issuePrice": 404,
     "qib": "177.3x",
@@ -3961,18 +4031,18 @@
     "retail": "15.6x",
     "total": "72.9x",
     "listingGain": "19.40%",
-    "currentGain": "47.0%",
+    "currentGain": "51.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "RENTOMOJO",
     "isin": "INE08T701025",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Steamhouse",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2297/steamhouse-india-ltd/",
-    "currentPrice": 172.55,
+    "currentPrice": 170.72,
     "listingDate": "2026-09-17",
     "issuePrice": 81,
     "qib": "43.9x",
@@ -3980,17 +4050,17 @@
     "retail": "16.9x",
     "total": "30.5x",
     "listingGain": "16.70%",
-    "currentGain": "113.0%",
+    "currentGain": "110.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0FRO01022",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Lcc Projects",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1913/lcc-projects-ltd/",
-    "currentPrice": 123.35,
+    "currentPrice": 124.33,
     "listingDate": "2026-09-17",
     "issuePrice": 146,
     "qib": "78.7x",
@@ -3998,9 +4068,9 @@
     "retail": "25.6x",
     "total": "48.5x",
     "listingGain": "29.40%",
-    "currentGain": "-15.5%",
+    "currentGain": "-14.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -4247,18 +4317,23 @@
         "date": "2026-11-30",
         "close": 123.35,
         "volume": 48054
+      },
+      {
+        "date": "2026-12-01",
+        "close": 124.33,
+        "volume": 167933
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "LCCPROJECT",
     "isin": "INE1FPN01026",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Karamtara Engineering",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1879/karamtara-engineering-ltd/",
-    "currentPrice": 373.75,
+    "currentPrice": 376.7,
     "listingDate": "2026-09-17",
     "issuePrice": 254,
     "qib": "159.6x",
@@ -4266,9 +4341,9 @@
     "retail": "13.3x",
     "total": "62.6x",
     "listingGain": "26.00%",
-    "currentGain": "47.1%",
+    "currentGain": "48.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -4515,18 +4590,23 @@
         "date": "2026-11-30",
         "close": 373.75,
         "volume": 44852
+      },
+      {
+        "date": "2026-12-01",
+        "close": 376.7,
+        "volume": 343353
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "KARAMTARA",
     "isin": "INE590T01012",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Pranav Constructions",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1916/pranav-constructions-ltd/",
-    "currentPrice": 82.67,
+    "currentPrice": 83.99,
     "listingDate": "2026-09-15",
     "issuePrice": 124,
     "qib": "258.7x",
@@ -4534,9 +4614,9 @@
     "retail": "43.3x",
     "total": "121.0x",
     "listingGain": "33.10%",
-    "currentGain": "-33.3%",
+    "currentGain": "-32.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -4793,18 +4873,23 @@
         "date": "2026-11-30",
         "close": 82.67,
         "volume": 30483
+      },
+      {
+        "date": "2026-12-01",
+        "close": 83.99,
+        "volume": 652859
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "PRANAV",
     "isin": "INE0H4201019",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Deepa Jewellers",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2333/deepa-jewellers-ltd/",
-    "currentPrice": 183.65,
+    "currentPrice": 182.5,
     "listingDate": "2026-09-08",
     "issuePrice": 177,
     "qib": "37.0x",
@@ -4812,18 +4897,18 @@
     "retail": "18.6x",
     "total": "42.6x",
     "listingGain": "24.90%",
-    "currentGain": "3.8%",
+    "currentGain": "3.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "DEEPA",
     "isin": "INE1M2N01020",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Priority Jewels",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1963/priority-jewels-ltd/",
-    "currentPrice": 256.15,
+    "currentPrice": 258.45,
     "listingDate": "2026-09-04",
     "issuePrice": 200,
     "qib": "39.9x",
@@ -4831,18 +4916,18 @@
     "retail": "106.8x",
     "total": "100.5x",
     "listingGain": "15.00%",
-    "currentGain": "28.1%",
+    "currentGain": "29.2%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "PRIORITY",
     "isin": "INE15EH01014",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "ESDS Software Solution",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1946/esds-software-solution-ltd/",
-    "currentPrice": 1136.4,
+    "currentPrice": 1092.9,
     "listingDate": "2026-09-04",
     "issuePrice": 429,
     "qib": "261.5x",
@@ -4850,13 +4935,13 @@
     "retail": "39.6x",
     "total": "135.9x",
     "listingGain": "76.50%",
-    "currentGain": "164.9%",
+    "currentGain": "154.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "ESDS",
     "isin": "INE0DRI01029",
-    "priceDate": "2026-11-30",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-09-04",
@@ -5142,15 +5227,20 @@
         "date": "2026-11-30",
         "close": 1136.4,
         "volume": 66640
+      },
+      {
+        "date": "2026-12-01",
+        "close": 1092.9,
+        "volume": 1327706
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
     "companyName": "Lumino Industries",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1876/lumino-industries-ltd/",
-    "currentPrice": 86.03,
+    "currentPrice": 91.6,
     "listingDate": "2026-09-03",
     "issuePrice": 82,
     "qib": "221.4x",
@@ -5158,13 +5248,13 @@
     "retail": "38.5x",
     "total": "118.1x",
     "listingGain": "34.10%",
-    "currentGain": "4.9%",
+    "currentGain": "11.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "LUMINO",
     "isin": "INE185Q01025",
-    "priceDate": "2026-11-30",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-09-03",
@@ -5455,15 +5545,20 @@
         "date": "2026-11-30",
         "close": 86.03,
         "volume": 632979
+      },
+      {
+        "date": "2026-12-01",
+        "close": 91.6,
+        "volume": 9907450
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
     "companyName": "HyTech Engineers",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2140/hy-tech-engineers-ltd/",
-    "currentPrice": 68.08,
+    "currentPrice": 73.02,
     "listingDate": "2026-09-01",
     "issuePrice": 53,
     "qib": "255.8x",
@@ -5471,11 +5566,11 @@
     "retail": "170.6x",
     "total": "244.4x",
     "listingGain": "41.50%",
-    "currentGain": "28.5%",
+    "currentGain": "37.8%",
     "stockType": "Mainboard",
     "isin": "INE0LEG01024",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -5777,15 +5872,20 @@
         "date": "2026-11-30",
         "close": 68.08,
         "volume": 38764
+      },
+      {
+        "date": "2026-12-01",
+        "close": 73.02,
+        "volume": 3425514
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
     "companyName": "Augmont Enterprises",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2239/augmont-enterprises-ltd/",
-    "currentPrice": 929.3,
+    "currentPrice": 940.95,
     "listingDate": "2026-08-31",
     "issuePrice": 788,
     "qib": "227.0x",
@@ -5793,18 +5893,18 @@
     "retail": "31.0x",
     "total": "105.8x",
     "listingGain": "21.90%",
-    "currentGain": "17.9%",
+    "currentGain": "19.4%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "AUGMONT",
     "isin": "INE16W401027",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Tempsens Instruments",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2217/tempsens-instruments-india-ltd/",
-    "currentPrice": 480.95,
+    "currentPrice": 532.55,
     "listingDate": "2026-08-28",
     "issuePrice": 300,
     "qib": "302.9x",
@@ -5812,13 +5912,13 @@
     "retail": "60.7x",
     "total": "184.1x",
     "listingGain": "111.30%",
-    "currentGain": "60.3%",
+    "currentGain": "77.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "TEMPSENS",
     "isin": "INE1KZI01025",
-    "priceDate": "2026-11-30",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-08-28",
@@ -6129,15 +6229,20 @@
         "date": "2026-11-30",
         "close": 480.95,
         "volume": 52316
+      },
+      {
+        "date": "2026-12-01",
+        "close": 532.55,
+        "volume": 9774230
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
     "companyName": "Gaja Alternative Asset",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2293/gaja-alternative-asset-management-ltd/",
-    "currentPrice": 125.8,
+    "currentPrice": 126.59,
     "listingDate": "2026-08-26",
     "issuePrice": 160,
     "qib": "43.6x",
@@ -6145,17 +6250,17 @@
     "retail": "11.0x",
     "total": "31.3x",
     "listingGain": "15.60%",
-    "currentGain": "-21.4%",
+    "currentGain": "-20.9%",
     "stockType": "Mainboard",
     "isin": "INE18UN01038",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Lalithaa Jewellery Mart",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1994/lalithaa-jewellery-mart-ltd/",
-    "currentPrice": 305.05,
+    "currentPrice": 318.7,
     "listingDate": "2026-08-24",
     "issuePrice": 201,
     "qib": "145.4x",
@@ -6163,13 +6268,13 @@
     "retail": "11.8x",
     "total": "63.0x",
     "listingGain": "31.80%",
-    "currentGain": "51.8%",
+    "currentGain": "58.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "LALITHAA",
     "isin": "INE0K9O01026",
-    "priceDate": "2026-11-30",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-08-24",
@@ -6500,15 +6605,20 @@
         "date": "2026-11-30",
         "close": 305.05,
         "volume": 203011
+      },
+      {
+        "date": "2026-12-01",
+        "close": 318.7,
+        "volume": 3192944
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
     "companyName": "Shiprocket",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2305/shiprocket-ltd/",
-    "currentPrice": 110.4,
+    "currentPrice": 112.08,
     "listingDate": "2026-08-19",
     "issuePrice": 97,
     "qib": "122.8x",
@@ -6516,18 +6626,18 @@
     "retail": "46.4x",
     "total": "99.4x",
     "listingGain": "35.00%",
-    "currentGain": "13.8%",
+    "currentGain": "15.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "SHIPROCKET",
     "isin": "INE0FOO01011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Behari Lal Engineering",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2198/behari-lal-engineering-ltd/",
-    "currentPrice": 371.2,
+    "currentPrice": 402.1,
     "listingDate": "2026-08-19",
     "issuePrice": 285,
     "qib": "165.3x",
@@ -6535,18 +6645,18 @@
     "retail": "53.3x",
     "total": "108.4x",
     "listingGain": "63.20%",
-    "currentGain": "30.2%",
+    "currentGain": "41.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "BLEL",
     "isin": "INE1EEM01017",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Milky Mist Dairy Food",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2072/milky-mist-dairy-food-ltd/",
-    "currentPrice": 360.85,
+    "currentPrice": 361.6,
     "listingDate": "2026-08-18",
     "issuePrice": 140,
     "qib": "155.8x",
@@ -6554,18 +6664,18 @@
     "retail": "8.4x",
     "total": "56.1x",
     "listingGain": "17.90%",
-    "currentGain": "157.8%",
+    "currentGain": "158.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "MILKYMIST",
     "isin": "INE00IT01020",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Dhoot Transmission",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2453/dhoot-transmission-ltd/",
-    "currentPrice": 1674.35,
+    "currentPrice": 1687.3,
     "listingDate": "2026-08-17",
     "issuePrice": 871,
     "qib": "212.9x",
@@ -6573,18 +6683,18 @@
     "retail": "8.1x",
     "total": "74.2x",
     "listingGain": "37.80%",
-    "currentGain": "92.2%",
+    "currentGain": "93.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "DHOOTTRANS",
     "isin": "INE01NH01023",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Molbio Diagnostics",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2118/molbio-diagnostics-ltd/",
-    "currentPrice": 1451.7,
+    "currentPrice": 1472.6,
     "listingDate": "2026-08-17",
     "issuePrice": 807,
     "qib": "186.4x",
@@ -6592,18 +6702,18 @@
     "retail": "13.0x",
     "total": "70.3x",
     "listingGain": "21.40%",
-    "currentGain": "79.9%",
+    "currentGain": "82.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "MOLBIO",
     "isin": "INE869T01028",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Technocraft Ventures",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2097/technocraft-ventures-ltd/",
-    "currentPrice": 507.75,
+    "currentPrice": 514.0,
     "listingDate": "2026-08-14",
     "issuePrice": 212,
     "qib": "42.3x",
@@ -6611,18 +6721,18 @@
     "retail": "25.4x",
     "total": "38.7x",
     "listingGain": "34.00%",
-    "currentGain": "139.5%",
+    "currentGain": "142.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "TECHNOCRAF",
     "isin": "INE1D0W01018",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Ardee Industries",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2247/ardee-industries-ltd/",
-    "currentPrice": 37.97,
+    "currentPrice": 40.7,
     "listingDate": "2026-08-12",
     "issuePrice": 53,
     "qib": "197.8x",
@@ -6630,18 +6740,18 @@
     "retail": "45.7x",
     "total": "133.7x",
     "listingGain": "35.90%",
-    "currentGain": "-28.4%",
+    "currentGain": "-23.2%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "ARDEE",
     "isin": "INE0XNF01022",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "MV Electrosystems",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2299/mv-electrosystems-ltd/",
-    "currentPrice": 751.15,
+    "currentPrice": 752.45,
     "listingDate": "2026-08-06",
     "issuePrice": 425,
     "qib": "90.5x",
@@ -6649,17 +6759,17 @@
     "retail": "205.4x",
     "total": "188.8x",
     "listingGain": "22.40%",
-    "currentGain": "76.7%",
+    "currentGain": "77.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OWZ01020",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "IndoMIM",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2206/indo-mim-ltd/",
-    "currentPrice": 1399.8,
+    "currentPrice": 1388.0,
     "listingDate": "2026-07-30",
     "issuePrice": 485,
     "qib": "204.3x",
@@ -6667,17 +6777,17 @@
     "retail": "6.7x",
     "total": "72.3x",
     "listingGain": "44.30%",
-    "currentGain": "188.6%",
+    "currentGain": "186.2%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE084101034",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Caliber Mining and Logistics",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1858/caliber-mining-and-logistics-ltd/",
-    "currentPrice": 526.9,
+    "currentPrice": 534.45,
     "listingDate": "2026-07-24",
     "issuePrice": 424,
     "qib": "240.7x",
@@ -6685,17 +6795,17 @@
     "retail": "41.1x",
     "total": "146.6x",
     "listingGain": "18.00%",
-    "currentGain": "24.3%",
+    "currentGain": "26.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11XY01018",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Laser Power and Infra",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2236/laser-power-and-infra-ltd/",
-    "currentPrice": 182.0,
+    "currentPrice": 198.01,
     "listingDate": "2026-07-16",
     "issuePrice": 214,
     "qib": "92.3x",
@@ -6703,17 +6813,17 @@
     "retail": "6.6x",
     "total": "38.9x",
     "listingGain": "16.80%",
-    "currentGain": "-15.0%",
+    "currentGain": "-7.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE17IR01028",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Kusumgar",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2245/kusumgar-ltd/",
-    "currentPrice": 530.4,
+    "currentPrice": 534.4,
     "listingDate": "2026-07-15",
     "issuePrice": 419,
     "qib": "284.1x",
@@ -6721,17 +6831,17 @@
     "retail": "26.5x",
     "total": "128.8x",
     "listingGain": "35.80%",
-    "currentGain": "26.6%",
+    "currentGain": "27.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ISX01025",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Advit Jewels",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2218/advit-jewels-ltd/",
-    "currentPrice": 313.4,
+    "currentPrice": 311.35,
     "listingDate": "2026-07-01",
     "issuePrice": 138,
     "qib": "175.0x",
@@ -6739,17 +6849,17 @@
     "retail": "95.3x",
     "total": "212.6x",
     "listingGain": "36.90%",
-    "currentGain": "127.1%",
+    "currentGain": "125.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SJO01012",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "CMR Green Technologies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2138/cmr-green-technologies-ltd/",
-    "currentPrice": 197.65,
+    "currentPrice": 196.97,
     "listingDate": "2026-06-10",
     "issuePrice": 192,
     "qib": "270.5x",
@@ -6757,17 +6867,17 @@
     "retail": "27.0x",
     "total": "127.0x",
     "listingGain": "39.60%",
-    "currentGain": "2.9%",
+    "currentGain": "2.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00WV01027",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Bharat Coking Coal",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1986/bharat-coking-coal-ltd/",
-    "currentPrice": 31.13,
+    "currentPrice": 31.44,
     "listingDate": "2026-01-19",
     "issuePrice": 23,
     "qib": "310.8x",
@@ -6775,17 +6885,17 @@
     "retail": "49.3x",
     "total": "146.9x",
     "listingGain": "95.70%",
-    "currentGain": "35.3%",
+    "currentGain": "36.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE05XR01022",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Dhara Rail Projects",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2312/dhara-rail-projects-ltd/",
-    "currentPrice": 169.85,
+    "currentPrice": 166.65,
     "listingDate": "2025-12-31",
     "issuePrice": 126,
     "qib": "37.8x",
@@ -6793,17 +6903,17 @@
     "retail": "129.5x",
     "total": "104.0x",
     "listingGain": "19.10%",
-    "currentGain": "34.8%",
+    "currentGain": "32.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2HJL01019",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Shyam Dhani Industries",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2298/shyam-dhani-industries-ltd/",
-    "currentPrice": 51.5,
+    "currentPrice": 50.05,
     "listingDate": "2025-12-30",
     "issuePrice": 70,
     "qib": "135.9x",
@@ -6811,17 +6921,17 @@
     "retail": "1509.2x",
     "total": "918.1x",
     "listingGain": "90.00%",
-    "currentGain": "-26.4%",
+    "currentGain": "-28.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CRP01016",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Exim Routes",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2294/exim-routes-ltd/",
-    "currentPrice": 72.05,
+    "currentPrice": 73.9,
     "listingDate": "2025-12-19",
     "issuePrice": 88,
     "qib": "10.1x",
@@ -6829,17 +6939,17 @@
     "retail": "13.2x",
     "total": "14.2x",
     "listingGain": "25.00%",
-    "currentGain": "-18.1%",
+    "currentGain": "-16.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19I001020",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "HRS Aluglaze",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2291/hrs-aluglaze-ltd/",
-    "currentPrice": 255.0,
+    "currentPrice": 250.0,
     "listingDate": "2025-12-18",
     "issuePrice": 96,
     "qib": "13.2x",
@@ -6847,17 +6957,17 @@
     "retail": "59.3x",
     "total": "42.0x",
     "listingGain": "31.30%",
-    "currentGain": "165.6%",
+    "currentGain": "160.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1E1V01017",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "K V Toys",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2286/k-v-toys-india-ltd/",
-    "currentPrice": 203.1,
+    "currentPrice": 209.1,
     "listingDate": "2025-12-15",
     "issuePrice": 239,
     "qib": "49.0x",
@@ -6865,17 +6975,17 @@
     "retail": "243.6x",
     "total": "158.8x",
     "listingGain": "33.90%",
-    "currentGain": "-15.0%",
+    "currentGain": "-12.5%",
     "stockType": "SME",
     "isin": "INE1IE301018",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-26",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Luxury Time",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2280/luxury-time-ltd/",
-    "currentPrice": 61.25,
+    "currentPrice": 63.9,
     "listingDate": "2025-12-11",
     "issuePrice": 82,
     "qib": "74.0x",
@@ -6883,12 +6993,12 @@
     "retail": "783.4x",
     "total": "404.2x",
     "listingGain": "90.00%",
-    "currentGain": "-25.3%",
+    "currentGain": "-22.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CJB01013",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Ravelcare",
@@ -6903,7 +7013,7 @@
     "listingGain": "54.60%",
     "currentGain": "-33.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W4D01018",
     "priceDate": "2026-11-27"
@@ -6911,7 +7021,7 @@
   {
     "companyName": "Exato Technologies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2270/exato-technologies-ltd/",
-    "currentPrice": 585.5,
+    "currentPrice": 594.2,
     "listingDate": "2025-12-05",
     "issuePrice": 140,
     "qib": "173.6x",
@@ -6919,17 +7029,17 @@
     "retail": "1419.9x",
     "total": "881.0x",
     "listingGain": "90.00%",
-    "currentGain": "318.2%",
+    "currentGain": "324.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1E4401010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Gallard Steel",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2263/gallard-steel-ltd/",
-    "currentPrice": 141.95,
+    "currentPrice": 139.8,
     "listingDate": "2025-11-26",
     "issuePrice": 150,
     "qib": "120.9x",
@@ -6937,17 +7047,17 @@
     "retail": "466.6x",
     "total": "349.4x",
     "listingGain": "48.70%",
-    "currentGain": "-5.4%",
+    "currentGain": "-6.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BUQ01012",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Workmates Core2Cloud Solution",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2259/workmates-core2cloud-solution-ltd/",
-    "currentPrice": 358.4,
+    "currentPrice": 358.0,
     "listingDate": "2025-11-18",
     "issuePrice": 204,
     "qib": "79.2x",
@@ -6955,12 +7065,12 @@
     "retail": "147.3x",
     "total": "131.6x",
     "listingGain": "90.00%",
-    "currentGain": "75.7%",
+    "currentGain": "75.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1I1301016",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sheel Biotech",
@@ -6975,7 +7085,7 @@
     "listingGain": "44.40%",
     "currentGain": "-11.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YJV01017",
     "priceDate": "2026-11-23"
@@ -6983,7 +7093,7 @@
   {
     "companyName": "Infinity Infoway",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2180/infinity-infoway-ltd/",
-    "currentPrice": 853.5,
+    "currentPrice": 870.55,
     "listingDate": "2025-10-08",
     "issuePrice": 155,
     "qib": "73.5x",
@@ -6991,17 +7101,17 @@
     "retail": "355.9x",
     "total": "258.5x",
     "listingGain": "90.00%",
-    "currentGain": "450.6%",
+    "currentGain": "461.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE16XA01017",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Suba Hotels",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2175/suba-hotels-ltd/",
-    "currentPrice": 86.9,
+    "currentPrice": 79.0,
     "listingDate": "2025-10-07",
     "issuePrice": 111,
     "qib": "11.1x",
@@ -7009,12 +7119,12 @@
     "retail": "12.1x",
     "total": "14.3x",
     "listingGain": "38.90%",
-    "currentGain": "-21.7%",
+    "currentGain": "-28.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RYR01018",
-    "priceDate": "2026-11-26"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Chatterbox Technologies",
@@ -7029,15 +7139,15 @@
     "listingGain": "17.40%",
     "currentGain": "-69.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1B4801017",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "TechD Cybersecurity",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2139/techd-cybersecurity-ltd/",
-    "currentPrice": 499.3,
+    "currentPrice": 519.1,
     "listingDate": "2025-09-22",
     "issuePrice": 193,
     "qib": "151.0x",
@@ -7045,17 +7155,17 @@
     "retail": "964.5x",
     "total": "668.0x",
     "listingGain": "90.00%",
-    "currentGain": "158.7%",
+    "currentGain": "169.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0Y5H01014",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "L T Elevator",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2137/l-t-elevator-ltd/",
-    "currentPrice": 302.85,
+    "currentPrice": 311.35,
     "listingDate": "2025-09-19",
     "issuePrice": 78,
     "qib": "50.6x",
@@ -7063,17 +7173,17 @@
     "retail": "211.1x",
     "total": "170.3x",
     "listingGain": "74.50%",
-    "currentGain": "288.3%",
+    "currentGain": "299.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TJ801010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Airfloa Rail Technology",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2134/airfloa-rail-technology-ltd/",
-    "currentPrice": 460.35,
+    "currentPrice": 480.55,
     "listingDate": "2025-09-18",
     "issuePrice": 140,
     "qib": "113.9x",
@@ -7081,17 +7191,17 @@
     "retail": "440.3x",
     "total": "281.0x",
     "listingGain": "90.00%",
-    "currentGain": "228.8%",
+    "currentGain": "243.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XBS01012",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Karbonsteel Engineering",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2125/karbonsteel-engineering-ltd/",
-    "currentPrice": 96.7,
+    "currentPrice": 93.83,
     "listingDate": "2025-09-16",
     "issuePrice": 159,
     "qib": "64.5x",
@@ -7099,17 +7209,17 @@
     "retail": "62.2x",
     "total": "71.3x",
     "listingGain": "16.40%",
-    "currentGain": "-39.2%",
+    "currentGain": "-41.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V8A01016",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Austere Systems",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2121/austere-systems-ltd/",
-    "currentPrice": 37.51,
+    "currentPrice": 38.8,
     "listingDate": "2025-09-12",
     "issuePrice": 55,
     "qib": "124.9x",
@@ -7117,17 +7227,17 @@
     "retail": "1449.5x",
     "total": "1001.8x",
     "listingGain": "37.40%",
-    "currentGain": "-31.8%",
+    "currentGain": "-29.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE104201012",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Optivalue Tek Consulting",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2120/optivalue-tek-consulting-ltd/",
-    "currentPrice": 196.0,
+    "currentPrice": 194.0,
     "listingDate": "2025-09-10",
     "issuePrice": 84,
     "qib": "26.0x",
@@ -7135,17 +7245,17 @@
     "retail": "66.0x",
     "total": "60.0x",
     "listingGain": "23.30%",
-    "currentGain": "133.3%",
+    "currentGain": "131.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE15B101011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Goel Construction Company",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2119/goel-construction-co-ltd/",
-    "currentPrice": 625.0,
+    "currentPrice": 637.0,
     "listingDate": "2025-09-09",
     "issuePrice": 263,
     "qib": "64.1x",
@@ -7153,17 +7263,17 @@
     "retail": "114.4x",
     "total": "115.8x",
     "listingGain": "15.00%",
-    "currentGain": "137.6%",
+    "currentGain": "142.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZOM01013",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sattva Engineering",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2108/sattva-engineering-construction-ltd/",
-    "currentPrice": 46.0,
+    "currentPrice": 49.8,
     "listingDate": "2025-09-03",
     "issuePrice": 75,
     "qib": "46.5x",
@@ -7171,17 +7281,17 @@
     "retail": "164.2x",
     "total": "132.3x",
     "listingGain": "26.80%",
-    "currentGain": "-38.7%",
+    "currentGain": "-33.6%",
     "stockType": "SME",
     "isin": "INE14DW01018",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Current Infraprojects",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2105/current-infraprojects-ltd/",
-    "currentPrice": 88.0,
+    "currentPrice": 88.3,
     "listingDate": "2025-09-03",
     "issuePrice": 80,
     "qib": "86.2x",
@@ -7189,17 +7299,17 @@
     "retail": "448.1x",
     "total": "308.4x",
     "listingGain": "90.00%",
-    "currentGain": "10.0%",
+    "currentGain": "10.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CRQ01014",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Anondita Medicare",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2104/anondita-medicare-ltd/",
-    "currentPrice": 1025.75,
+    "currentPrice": 1015.35,
     "listingDate": "2025-09-01",
     "issuePrice": 145,
     "qib": "80.5x",
@@ -7207,12 +7317,12 @@
     "retail": "376.9x",
     "total": "277.5x",
     "listingGain": "90.00%",
-    "currentGain": "607.4%",
+    "currentGain": "600.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VTV01012",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "BLT Logistics",
@@ -7227,7 +7337,7 @@
     "listingGain": "21.30%",
     "currentGain": "-48.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W4K01013",
     "priceDate": "2026-11-19"
@@ -7235,7 +7345,7 @@
   {
     "companyName": "Flysbs Aviation",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2068/flysbs-aviation-ltd/",
-    "currentPrice": 576.95,
+    "currentPrice": 609.7,
     "listingDate": "2025-08-08",
     "issuePrice": 225,
     "qib": "101.9x",
@@ -7243,17 +7353,17 @@
     "retail": "380.0x",
     "total": "296.4x",
     "listingGain": "90.00%",
-    "currentGain": "156.4%",
+    "currentGain": "171.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VCK01011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Cash Ur Drive Marketing",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2066/cash-ur-drive-marketing-ltd/",
-    "currentPrice": 99.0,
+    "currentPrice": 92.95,
     "listingDate": "2025-08-07",
     "issuePrice": 130,
     "qib": "28.7x",
@@ -7261,17 +7371,17 @@
     "retail": "59.1x",
     "total": "54.3x",
     "listingGain": "19.20%",
-    "currentGain": "-23.8%",
+    "currentGain": "-28.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WL201014",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Shree Refrigerations",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2058/shree-refrigerations-ltd/",
-    "currentPrice": 271.9,
+    "currentPrice": 262.5,
     "listingDate": "2025-08-01",
     "issuePrice": 125,
     "qib": "88.8x",
@@ -7279,17 +7389,17 @@
     "retail": "259.3x",
     "total": "174.3x",
     "listingGain": "35.90%",
-    "currentGain": "117.5%",
+    "currentGain": "110.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0FMZ01045",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Patel Chem Specialities",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2055/patel-chem-specialities-ltd/",
-    "currentPrice": 138.65,
+    "currentPrice": 138.8,
     "listingDate": "2025-08-01",
     "issuePrice": 84,
     "qib": "55.9x",
@@ -7297,17 +7407,17 @@
     "retail": "230.0x",
     "total": "155.6x",
     "listingGain": "30.90%",
-    "currentGain": "65.1%",
+    "currentGain": "65.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE161701011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Monarch Surveyors",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2050/monarch-surveyors-and-engineering-consultants-ltd/",
-    "currentPrice": 240.05,
+    "currentPrice": 242.45,
     "listingDate": "2025-07-29",
     "issuePrice": 250,
     "qib": "94.3x",
@@ -7315,17 +7425,17 @@
     "retail": "346.8x",
     "total": "231.4x",
     "listingGain": "68.50%",
-    "currentGain": "-4.0%",
+    "currentGain": "-3.0%",
     "stockType": "SME",
     "isin": "INE0V0L01028",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Spunweb Nonwoven",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2038/spunweb-nonwoven-ltd/",
-    "currentPrice": 102.0,
+    "currentPrice": 104.0,
     "listingDate": "2025-07-21",
     "issuePrice": 96,
     "qib": "87.7x",
@@ -7333,17 +7443,17 @@
     "retail": "333.9x",
     "total": "233.3x",
     "listingGain": "57.30%",
-    "currentGain": "6.2%",
+    "currentGain": "8.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19QH01010",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "GLEN Industries",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2036/glen-industries-ltd/",
-    "currentPrice": 108.5,
+    "currentPrice": 104.0,
     "listingDate": "2025-07-15",
     "issuePrice": 97,
     "qib": "98.7x",
@@ -7351,17 +7461,17 @@
     "retail": "288.6x",
     "total": "242.3x",
     "listingGain": "61.90%",
-    "currentGain": "11.9%",
+    "currentGain": "7.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0UMC01019",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Meta Infotech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2023/meta-infotech-ltd/",
-    "currentPrice": 54.74,
+    "currentPrice": 57.04,
     "listingDate": "2025-07-11",
     "issuePrice": 161,
     "qib": "77.3x",
@@ -7369,17 +7479,17 @@
     "retail": "159.7x",
     "total": "155.3x",
     "listingGain": "39.80%",
-    "currentGain": "-66.0%",
+    "currentGain": "-64.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE162901016",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Cryogenic OGS",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2020/cryogenic-ogs-ltd/",
-    "currentPrice": 381.0,
+    "currentPrice": 369.3,
     "listingDate": "2025-07-10",
     "issuePrice": 47,
     "qib": "111.1x",
@@ -7387,17 +7497,17 @@
     "retail": "1029.4x",
     "total": "646.5x",
     "listingGain": "90.00%",
-    "currentGain": "710.6%",
+    "currentGain": "685.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TL001013",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Adcounty Media",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2013/adcounty-media-india-ltd/",
-    "currentPrice": 61.35,
+    "currentPrice": 62.03,
     "listingDate": "2025-07-04",
     "issuePrice": 85,
     "qib": "72.2x",
@@ -7405,17 +7515,17 @@
     "retail": "302.1x",
     "total": "251.7x",
     "listingGain": "52.90%",
-    "currentGain": "-27.8%",
+    "currentGain": "-27.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W1601012",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Neetu Yoshi",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2012/neetu-yoshi-ltd/",
-    "currentPrice": 185.75,
+    "currentPrice": 185.0,
     "listingDate": "2025-07-04",
     "issuePrice": 75,
     "qib": "51.2x",
@@ -7423,17 +7533,17 @@
     "retail": "121.0x",
     "total": "119.2x",
     "listingGain": "40.00%",
-    "currentGain": "147.7%",
+    "currentGain": "146.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0UZO01024",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Ace Alpha Tech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2004/ace-alpha-tech-ltd/",
-    "currentPrice": 138.55,
+    "currentPrice": 135.65,
     "listingDate": "2025-07-03",
     "issuePrice": 69,
     "qib": "35.2x",
@@ -7441,17 +7551,17 @@
     "retail": "121.0x",
     "total": "93.8x",
     "listingGain": "17.40%",
-    "currentGain": "100.8%",
+    "currentGain": "96.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0S9X01011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Suntech Infra Solutions",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2001/suntech-infra-solutions-ltd/",
-    "currentPrice": 37.5,
+    "currentPrice": 39.0,
     "listingDate": "2025-07-02",
     "issuePrice": 86,
     "qib": "65.2x",
@@ -7459,17 +7569,17 @@
     "retail": "199.4x",
     "total": "208.0x",
     "listingGain": "26.90%",
-    "currentGain": "-56.4%",
+    "currentGain": "-54.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SGZ01016",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Mayasheel Ventures",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1993/mayasheel-ventures-ltd/",
-    "currentPrice": 29.8,
+    "currentPrice": 28.5,
     "listingDate": "2025-06-27",
     "issuePrice": 47,
     "qib": "52.1x",
@@ -7477,17 +7587,17 @@
     "retail": "136.3x",
     "total": "216.5x",
     "listingGain": "23.40%",
-    "currentGain": "-36.6%",
+    "currentGain": "-39.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZTO01018",
-    "priceDate": "2026-11-26"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Influx Healthtech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1991/influx-healthtech-ltd/",
-    "currentPrice": 261.95,
+    "currentPrice": 254.9,
     "listingDate": "2025-06-25",
     "issuePrice": 96,
     "qib": "73.2x",
@@ -7495,17 +7605,17 @@
     "retail": "156.4x",
     "total": "187.3x",
     "listingGain": "38.00%",
-    "currentGain": "172.9%",
+    "currentGain": "165.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MYZ01012",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Eppeltone Engineers",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1990/eppeltone-engineers-ltd/",
-    "currentPrice": 114.0,
+    "currentPrice": 113.6,
     "listingDate": "2025-06-24",
     "issuePrice": 128,
     "qib": "70.2x",
@@ -7513,17 +7623,17 @@
     "retail": "329.5x",
     "total": "275.7x",
     "listingGain": "90.00%",
-    "currentGain": "-10.9%",
+    "currentGain": "-11.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11HF01010",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Patil Automation",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1989/patil-automation-ltd/",
-    "currentPrice": 305.0,
+    "currentPrice": 308.95,
     "listingDate": "2025-06-23",
     "issuePrice": 120,
     "qib": "44.0x",
@@ -7531,17 +7641,17 @@
     "retail": "59.5x",
     "total": "94.3x",
     "listingGain": "29.20%",
-    "currentGain": "154.2%",
+    "currentGain": "157.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE17GV01016",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Monolithisch India",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1987/monolithisch-india-ltd/",
-    "currentPrice": 1535.4,
+    "currentPrice": 1658.85,
     "listingDate": "2025-06-19",
     "issuePrice": 143,
     "qib": "68.7x",
@@ -7549,17 +7659,17 @@
     "retail": "125.8x",
     "total": "170.1x",
     "listingGain": "61.90%",
-    "currentGain": "973.7%",
+    "currentGain": "1060.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1DV401010",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sacheerome",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1983/sacheerome-ltd/",
-    "currentPrice": 362.0,
+    "currentPrice": 421.1,
     "listingDate": "2025-06-16",
     "issuePrice": 102,
     "qib": "91.9x",
@@ -7567,17 +7677,17 @@
     "retail": "239.6x",
     "total": "291.1x",
     "listingGain": "50.00%",
-    "currentGain": "254.9%",
+    "currentGain": "312.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1ARD01016",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Virtual Galaxy Infotech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1962/virtual-galaxy-infotech-ltd/",
-    "currentPrice": 109.85,
+    "currentPrice": 100.3,
     "listingDate": "2025-05-19",
     "issuePrice": 142,
     "qib": "68.2x",
@@ -7585,17 +7695,17 @@
     "retail": "178.1x",
     "total": "215.1x",
     "listingGain": "26.80%",
-    "currentGain": "-22.6%",
+    "currentGain": "-29.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VRH01015",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Srigee DLM",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1958/srigee-dlm-ltd/",
-    "currentPrice": 67.25,
+    "currentPrice": 67.63,
     "listingDate": "2025-05-12",
     "issuePrice": 99,
     "qib": "72.8x",
@@ -7603,17 +7713,17 @@
     "retail": "324.1x",
     "total": "456.8x",
     "listingGain": "90.00%",
-    "currentGain": "-32.1%",
+    "currentGain": "-31.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RJ901010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Tankup Engineers",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1950/tankup-engineers-ltd/",
-    "currentPrice": 1590.05,
+    "currentPrice": 1623.8,
     "listingDate": "2025-04-30",
     "issuePrice": 140,
     "qib": "22.3x",
@@ -7621,17 +7731,17 @@
     "retail": "59.6x",
     "total": "116.2x",
     "listingGain": "25.00%",
-    "currentGain": "1035.8%",
+    "currentGain": "1059.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0Z7N01017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Shri Ahimsa Naturals",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1928/shri-ahimsa-naturals-ltd/",
-    "currentPrice": 399.1,
+    "currentPrice": 399.5,
     "listingDate": "2025-04-02",
     "issuePrice": 119,
     "qib": "11.2x",
@@ -7639,12 +7749,12 @@
     "retail": "46.8x",
     "total": "58.4x",
     "listingGain": "17.60%",
-    "currentGain": "235.4%",
+    "currentGain": "235.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0DM401012",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Chamunda Electrical",
@@ -7659,7 +7769,7 @@
     "listingGain": "40.00%",
     "currentGain": "-22.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11HG01018",
     "priceDate": "2026-11-25"
@@ -7667,7 +7777,7 @@
   {
     "companyName": "EMA Partners India Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1865/ema-partners-india-ltd/",
-    "currentPrice": 92.1,
+    "currentPrice": 94.75,
     "listingDate": "2025-01-24",
     "issuePrice": 124,
     "qib": "78.4x",
@@ -7675,12 +7785,12 @@
     "retail": "222.4x",
     "total": "205.7x",
     "listingGain": "26.20%",
-    "currentGain": "-25.7%",
+    "currentGain": "-23.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZOL01023",
-    "priceDate": "2026-11-26"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Rikhav Securities Ltd.",
@@ -7696,14 +7806,14 @@
     "currentGain": "-41.9%",
     "stockType": "SME",
     "isin": "INE0CFH01028",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Kabra Jewels",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1859/kabra-jewels-ltd/",
-    "currentPrice": 217.4,
+    "currentPrice": 239.65,
     "listingDate": "2025-01-22",
     "issuePrice": 128,
     "qib": "77.0x",
@@ -7711,17 +7821,17 @@
     "retail": "479.8x",
     "total": "310.8x",
     "listingGain": "90.00%",
-    "currentGain": "69.8%",
+    "currentGain": "87.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XOW01017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sat Kartar Shopping",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1855/sat-kartar-shopping-ltd/",
-    "currentPrice": 143.4,
+    "currentPrice": 149.2,
     "listingDate": "2025-01-17",
     "issuePrice": 81,
     "qib": "67.2x",
@@ -7729,17 +7839,17 @@
     "retail": "348.7x",
     "total": "316.0x",
     "listingGain": "90.00%",
-    "currentGain": "77.0%",
+    "currentGain": "84.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0NB801022",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Delta Autocorp",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1844/delta-autocorp-ltd/",
-    "currentPrice": 35.6,
+    "currentPrice": 38.9,
     "listingDate": "2025-01-14",
     "issuePrice": 130,
     "qib": "92.1x",
@@ -7747,17 +7857,17 @@
     "retail": "405.5x",
     "total": "309.0x",
     "listingGain": "34.60%",
-    "currentGain": "-72.6%",
+    "currentGain": "-70.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XRN01019",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Fabtech Technologies Cleanrooms Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1838/fabtech-technologies-cleanrooms-ltd/",
-    "currentPrice": 136.6,
+    "currentPrice": 139.15,
     "listingDate": "2025-01-10",
     "issuePrice": 85,
     "qib": "119.0x",
@@ -7765,17 +7875,17 @@
     "retail": "950.1x",
     "total": "688.2x",
     "listingGain": "90.00%",
-    "currentGain": "60.7%",
+    "currentGain": "63.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0HF201011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Parmeshwar Metal Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1837/parmeshwar-metal-ltd/",
-    "currentPrice": 231.0,
+    "currentPrice": 230.45,
     "listingDate": "2025-01-09",
     "issuePrice": 61,
     "qib": "94.1x",
@@ -7783,17 +7893,17 @@
     "retail": "792.4x",
     "total": "564.0x",
     "listingGain": "38.50%",
-    "currentGain": "278.7%",
+    "currentGain": "277.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0QQJ01021",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Leo Dryfruits & Spices Trading Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1831/leo-dryfruits-spices-trading-ltd/",
-    "currentPrice": 58.99,
+    "currentPrice": 58.58,
     "listingDate": "2025-01-08",
     "issuePrice": 52,
     "qib": "35.6x",
@@ -7801,17 +7911,17 @@
     "retail": "207.0x",
     "total": "169.1x",
     "listingGain": "30.80%",
-    "currentGain": "13.4%",
+    "currentGain": "12.7%",
     "stockType": "SME",
     "isin": "INE0RH001011",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Anya Polytech Fertilizers",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1825/anya-polytech-fertilizers-ltd/",
-    "currentPrice": 15.25,
+    "currentPrice": 15.1,
     "listingDate": "2025-01-02",
     "issuePrice": 14,
     "qib": "80.1x",
@@ -7819,17 +7929,17 @@
     "retail": "427.5x",
     "total": "409.3x",
     "listingGain": "22.10%",
-    "currentGain": "8.9%",
+    "currentGain": "7.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SI601032",
-    "priceDate": "2026-11-26"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "ICICI Prudential Asset",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2049/icici-prudential-asset-management-company-ltd/",
-    "currentPrice": 2923.85,
+    "currentPrice": 2959.5,
     "listingDate": "2025-12-19",
     "issuePrice": 2165,
     "qib": "123.9x",
@@ -7837,17 +7947,17 @@
     "retail": "2.5x",
     "total": "39.2x",
     "listingGain": "20.10%",
-    "currentGain": "35.1%",
+    "currentGain": "36.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE346A01027",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Corona Remedies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1966/corona-remedies-ltd/",
-    "currentPrice": 2284.95,
+    "currentPrice": 2216.47,
     "listingDate": "2025-12-15",
     "issuePrice": 1062,
     "qib": "278.5x",
@@ -7855,17 +7965,17 @@
     "retail": "28.7x",
     "total": "137.0x",
     "listingGain": "38.40%",
-    "currentGain": "115.2%",
+    "currentGain": "108.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE02ZQ01018",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Meesho",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2253/meesho-ltd/",
-    "currentPrice": 263.2,
+    "currentPrice": 263.6,
     "listingDate": "2025-12-10",
     "issuePrice": 111,
     "qib": "120.2x",
@@ -7873,17 +7983,17 @@
     "retail": "19.1x",
     "total": "79.0x",
     "listingGain": "46.40%",
-    "currentGain": "137.1%",
+    "currentGain": "137.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VDM01015",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sudeep Pharma",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2025/sudeep-pharma-ltd/",
-    "currentPrice": 1297.1,
+    "currentPrice": 1312.6,
     "listingDate": "2025-11-28",
     "issuePrice": 593,
     "qib": "213.1x",
@@ -7891,17 +8001,17 @@
     "retail": "15.7x",
     "total": "93.7x",
     "listingGain": "23.10%",
-    "currentGain": "118.7%",
+    "currentGain": "121.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0QPI01025",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Tenneco Clean Air",
     "sourceUrl": "https://trendlyne.com/ipo/detail/2040/tenneco-clean-air-india-ltd/",
-    "currentPrice": 460.15,
+    "currentPrice": 454.55,
     "listingDate": "2025-11-19",
     "issuePrice": 397,
     "qib": "166.4x",
@@ -7909,17 +8019,17 @@
     "retail": "5.1x",
     "total": "58.8x",
     "listingGain": "27.20%",
-    "currentGain": "15.9%",
+    "currentGain": "14.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19RI01016",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Rubicon Research",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1645/rubicon-research-ltd/",
-    "currentPrice": 1866.8,
+    "currentPrice": 1948.7,
     "listingDate": "2025-10-16",
     "issuePrice": 485,
     "qib": "130.3x",
@@ -7927,17 +8037,17 @@
     "retail": "35.5x",
     "total": "103.9x",
     "listingGain": "27.80%",
-    "currentGain": "284.9%",
+    "currentGain": "301.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE506V01022",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "LG Electronics",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1809/lg-electronics-india-ltd/",
-    "currentPrice": 1760.5,
+    "currentPrice": 1765.4,
     "listingDate": "2025-10-14",
     "issuePrice": 1140,
     "qib": "166.5x",
@@ -7945,17 +8055,17 @@
     "retail": "3.5x",
     "total": "54.0x",
     "listingGain": "50.00%",
-    "currentGain": "54.4%",
+    "currentGain": "54.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE324D01010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Urban Company",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1959/urban-company-ltd/",
-    "currentPrice": 187.75,
+    "currentPrice": 182.58,
     "listingDate": "2025-09-17",
     "issuePrice": 103,
     "qib": "140.2x",
@@ -7963,17 +8073,17 @@
     "retail": "39.3x",
     "total": "103.6x",
     "listingGain": "57.50%",
-    "currentGain": "82.3%",
+    "currentGain": "77.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0CAZ01013",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Patel Retail",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1528/patel-retail-ltd/",
-    "currentPrice": 230.65,
+    "currentPrice": 236.38,
     "listingDate": "2025-08-26",
     "issuePrice": 255,
     "qib": "272.4x",
@@ -7981,17 +8091,17 @@
     "retail": "42.5x",
     "total": "95.7x",
     "listingGain": "17.60%",
-    "currentGain": "-9.5%",
+    "currentGain": "-7.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R8B01010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Regaal Resources",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1851/regaal-resources-ltd/",
-    "currentPrice": 96.42,
+    "currentPrice": 96.21,
     "listingDate": "2025-08-20",
     "issuePrice": 102,
     "qib": "191.0x",
@@ -7999,17 +8109,17 @@
     "retail": "57.8x",
     "total": "159.9x",
     "listingGain": "38.20%",
-    "currentGain": "-5.5%",
+    "currentGain": "-5.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MHO01029",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Highway Infrastructure",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1744/highway-infrastructure-ltd/",
-    "currentPrice": 86.0,
+    "currentPrice": 86.19,
     "listingDate": "2025-08-12",
     "issuePrice": 70,
     "qib": "420.6x",
@@ -8017,17 +8127,17 @@
     "retail": "155.6x",
     "total": "300.6x",
     "listingGain": "64.30%",
-    "currentGain": "22.9%",
+    "currentGain": "23.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00RL01028",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sri Lotus Developers",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1854/sri-lotus-developers-and-realty-ltd/",
-    "currentPrice": 219.45,
+    "currentPrice": 229.94,
     "listingDate": "2025-08-06",
     "issuePrice": 150,
     "qib": "163.9x",
@@ -8035,17 +8145,17 @@
     "retail": "20.3x",
     "total": "69.1x",
     "listingGain": "18.70%",
-    "currentGain": "46.3%",
+    "currentGain": "53.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9Q01010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Aditya Infotech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1755/aditya-infotech-ltd/",
-    "currentPrice": 4317.2,
+    "currentPrice": 4272.8,
     "listingDate": "2025-08-05",
     "issuePrice": 675,
     "qib": "133.2x",
@@ -8053,17 +8163,17 @@
     "retail": "50.9x",
     "total": "100.7x",
     "listingGain": "50.40%",
-    "currentGain": "539.6%",
+    "currentGain": "533.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE819V01029",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "GNG Electronics",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1820/gng-electronics-ltd/",
-    "currentPrice": 531.45,
+    "currentPrice": 519.1,
     "listingDate": "2025-07-30",
     "issuePrice": 237,
     "qib": "266.2x",
@@ -8071,17 +8181,17 @@
     "retail": "46.8x",
     "total": "147.9x",
     "listingGain": "49.80%",
-    "currentGain": "124.2%",
+    "currentGain": "119.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE18JU01028",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Anthem Biosciences",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1853/anthem-biosciences-ltd/",
-    "currentPrice": 1020.2,
+    "currentPrice": 1037.1,
     "listingDate": "2025-07-21",
     "issuePrice": 570,
     "qib": "182.7x",
@@ -8089,17 +8199,17 @@
     "retail": "5.6x",
     "total": "63.9x",
     "listingGain": "26.90%",
-    "currentGain": "79.0%",
+    "currentGain": "81.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0CZ201020",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sambhv Steel Tubes",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1753/sambhv-steel-tubes-ltd/",
-    "currentPrice": 177.5,
+    "currentPrice": 176.16,
     "listingDate": "2025-07-02",
     "issuePrice": 82,
     "qib": "62.3x",
@@ -8107,17 +8217,17 @@
     "retail": "8.0x",
     "total": "28.5x",
     "listingGain": "34.10%",
-    "currentGain": "116.5%",
+    "currentGain": "114.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE12NJ01018",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Globe Civil Projects",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1761/globe-civil-projects-ltd/",
-    "currentPrice": 36.21,
+    "currentPrice": 36.15,
     "listingDate": "2025-07-01",
     "issuePrice": 71,
     "qib": "99.8x",
@@ -8125,17 +8235,17 @@
     "retail": "53.7x",
     "total": "86.0x",
     "listingGain": "26.80%",
-    "currentGain": "-49.0%",
+    "currentGain": "-49.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V3U01015",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Ellenbarrie Industrial Gases",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1735/ellenbarrie-industrial-gases-ltd/",
-    "currentPrice": 280.8,
+    "currentPrice": 282.15,
     "listingDate": "2025-07-01",
     "issuePrice": 400,
     "qib": "64.2x",
@@ -8143,17 +8253,17 @@
     "retail": "2.1x",
     "total": "22.2x",
     "listingGain": "21.50%",
-    "currentGain": "-29.8%",
+    "currentGain": "-29.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE236E01022",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Stallion India Fluorochemicals Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1518/stallion-india-fluorochemicals-ltd/",
-    "currentPrice": 169.0,
+    "currentPrice": 177.4,
     "listingDate": "2025-01-23",
     "issuePrice": 90,
     "qib": "172.9x",
@@ -8161,17 +8271,17 @@
     "retail": "96.9x",
     "total": "188.4x",
     "listingGain": "33.30%",
-    "currentGain": "87.8%",
+    "currentGain": "97.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RYC01010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Laxmi Dental",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1718/laxmi-dental-ltd/",
-    "currentPrice": 189.2,
+    "currentPrice": 187.5,
     "listingDate": "2025-01-20",
     "issuePrice": 428,
     "qib": "110.4x",
@@ -8179,17 +8289,17 @@
     "retail": "76.2x",
     "total": "114.4x",
     "listingGain": "26.60%",
-    "currentGain": "-55.8%",
+    "currentGain": "-56.2%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WO601020",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Quadrant Future Tek",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1578/quadrant-future-tek-ltd/",
-    "currentPrice": 407.1,
+    "currentPrice": 402.25,
     "listingDate": "2025-01-14",
     "issuePrice": 290,
     "qib": "132.5x",
@@ -8197,17 +8307,17 @@
     "retail": "246.9x",
     "total": "186.7x",
     "listingGain": "27.60%",
-    "currentGain": "40.4%",
+    "currentGain": "38.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LRY01011",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Standard Glass Lining",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1839/standard-glass-lining-technology-ltd/",
-    "currentPrice": 377.85,
+    "currentPrice": 381.75,
     "listingDate": "2025-01-13",
     "issuePrice": 140,
     "qib": "331.6x",
@@ -8215,17 +8325,17 @@
     "retail": "65.0x",
     "total": "183.2x",
     "listingGain": "22.90%",
-    "currentGain": "169.9%",
+    "currentGain": "172.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0M4D01010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Indo Farm Equipment",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1366/indo-farm-equipment-ltd/",
-    "currentPrice": 119.1,
+    "currentPrice": 118.59,
     "listingDate": "2025-01-07",
     "issuePrice": 215,
     "qib": "242.4x",
@@ -8233,17 +8343,17 @@
     "retail": "104.9x",
     "total": "229.7x",
     "listingGain": "19.10%",
-    "currentGain": "-44.6%",
+    "currentGain": "-44.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE622H01018",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Identical Brains Studios Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1814/identical-brains-studios-ltd/",
-    "currentPrice": 15.25,
+    "currentPrice": 15.2,
     "listingDate": "2024-12-26",
     "issuePrice": 54,
     "qib": "99.7x",
@@ -8251,17 +8361,17 @@
     "retail": "721.7x",
     "total": "506.1x",
     "listingGain": "75.90%",
-    "currentGain": "-71.8%",
+    "currentGain": "-71.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TD101011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Yash Highvoltage Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1811/yash-highvoltage-ltd/",
-    "currentPrice": 1241.9,
+    "currentPrice": 1280.85,
     "listingDate": "2024-12-19",
     "issuePrice": 146,
     "qib": "65.7x",
@@ -8269,17 +8379,17 @@
     "retail": "201.3x",
     "total": "169.2x",
     "listingGain": "90.00%",
-    "currentGain": "750.6%",
+    "currentGain": "777.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00GK01023",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Purple United Sales Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1803/purple-united-sales-ltd/",
-    "currentPrice": 378.85,
+    "currentPrice": 361.35,
     "listingDate": "2024-12-18",
     "issuePrice": 126,
     "qib": "45.9x",
@@ -8287,17 +8397,17 @@
     "retail": "206.3x",
     "total": "148.9x",
     "listingGain": "57.90%",
-    "currentGain": "200.7%",
+    "currentGain": "186.8%",
     "stockType": "SME",
     "isin": "INE0P5R01014",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Jungle Camps India Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1806/jungle-camps-india-ltd/",
-    "currentPrice": 43.4,
+    "currentPrice": 42.99,
     "listingDate": "2024-12-17",
     "issuePrice": 72,
     "qib": "104.5x",
@@ -8305,12 +8415,12 @@
     "retail": "731.8x",
     "total": "460.0x",
     "listingGain": "90.00%",
-    "currentGain": "-39.7%",
+    "currentGain": "-40.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WCH01015",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Toss The Coin Ltd.",
@@ -8325,7 +8435,7 @@
     "listingGain": "90.00%",
     "currentGain": "-13.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XAY01012",
     "priceDate": "2026-11-30"
@@ -8333,7 +8443,7 @@
   {
     "companyName": "Dhanlaxmi Crop Science Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1802/dhanlaxmi-crop-science-ltd/",
-    "currentPrice": 31.0,
+    "currentPrice": 33.0,
     "listingDate": "2024-12-16",
     "issuePrice": 55,
     "qib": "96.3x",
@@ -8341,17 +8451,17 @@
     "retail": "738.4x",
     "total": "565.0x",
     "listingGain": "90.00%",
-    "currentGain": "-43.6%",
+    "currentGain": "-40.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9V01010",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Emerald Tyre Manufacturers Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1800/emerald-tyre-manufacturers-ltd/",
-    "currentPrice": 70.9,
+    "currentPrice": 74.9,
     "listingDate": "2024-12-12",
     "issuePrice": 95,
     "qib": "102.9x",
@@ -8359,17 +8469,17 @@
     "retail": "734.8x",
     "total": "488.5x",
     "listingGain": "90.00%",
-    "currentGain": "-25.4%",
+    "currentGain": "-21.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RHD01013",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Nisus Finance Services Co Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1799/nisus-finance-services-co-ltd/",
-    "currentPrice": 199.5,
+    "currentPrice": 200.2,
     "listingDate": "2024-12-11",
     "issuePrice": 180,
     "qib": "49.2x",
@@ -8377,17 +8487,17 @@
     "retail": "183.3x",
     "total": "177.6x",
     "listingGain": "25.00%",
-    "currentGain": "10.8%",
+    "currentGain": "11.2%",
     "stockType": "SME",
     "isin": "INE0DQN01013",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Ganesh Infraworld Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1797/ganesh-infraworld-ltd/",
-    "currentPrice": 78.95,
+    "currentPrice": 79.75,
     "listingDate": "2024-12-06",
     "issuePrice": 83,
     "qib": "80.6x",
@@ -8395,17 +8505,17 @@
     "retail": "357.2x",
     "total": "326.2x",
     "listingGain": "90.00%",
-    "currentGain": "-4.9%",
+    "currentGain": "-3.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TVT01024",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Apex Ecotech Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1791/apex-ecotech-ltd/",
-    "currentPrice": 178.55,
+    "currentPrice": 180.5,
     "listingDate": "2024-12-04",
     "issuePrice": 73,
     "qib": "71.8x",
@@ -8413,17 +8523,17 @@
     "retail": "433.4x",
     "total": "420.7x",
     "listingGain": "90.00%",
-    "currentGain": "144.6%",
+    "currentGain": "147.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0T4V01015",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Rajputana Biodiesel Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1789/rajputana-biodiesel-ltd/",
-    "currentPrice": 217.9,
+    "currentPrice": 218.05,
     "listingDate": "2024-12-03",
     "issuePrice": 130,
     "qib": "88.4x",
@@ -8431,17 +8541,17 @@
     "retail": "968.9x",
     "total": "645.8x",
     "listingGain": "90.00%",
-    "currentGain": "67.6%",
+    "currentGain": "67.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VHU01019",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "C2C Advanced Systems Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1786/c2c-advanced-systems-ltd/",
-    "currentPrice": 132.15,
+    "currentPrice": 125.35,
     "listingDate": "2024-12-03",
     "issuePrice": 226,
     "qib": "16.8x",
@@ -8449,17 +8559,17 @@
     "retail": "176.3x",
     "total": "116.6x",
     "listingGain": "90.00%",
-    "currentGain": "-41.5%",
+    "currentGain": "-44.5%",
     "stockType": "SME",
     "isin": "INE0U7V01015",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Rajesh Power Services Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1788/rajesh-power-services-ltd/",
-    "currentPrice": 759.15,
+    "currentPrice": 751.55,
     "listingDate": "2024-12-02",
     "issuePrice": 335,
     "qib": "24.5x",
@@ -8467,17 +8577,17 @@
     "retail": "42.4x",
     "total": "54.9x",
     "listingGain": "90.00%",
-    "currentGain": "126.6%",
+    "currentGain": "124.3%",
     "stockType": "SME",
     "isin": "INE0VN801010",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Danish Power Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1773/danish-power-ltd/",
-    "currentPrice": 944.05,
+    "currentPrice": 922.1,
     "listingDate": "2024-10-29",
     "issuePrice": 380,
     "qib": "54.7x",
@@ -8485,17 +8595,17 @@
     "retail": "104.2x",
     "total": "117.9x",
     "listingGain": "50.00%",
-    "currentGain": "148.4%",
+    "currentGain": "142.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YU901016",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Freshara Agro Exports Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1770/freshara-agro-exports-ltd/",
-    "currentPrice": 389.85,
+    "currentPrice": 386.45,
     "listingDate": "2024-10-24",
     "issuePrice": 116,
     "qib": "64.2x",
@@ -8503,17 +8613,17 @@
     "retail": "224.5x",
     "total": "206.0x",
     "listingGain": "16.40%",
-    "currentGain": "236.1%",
+    "currentGain": "233.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SFW01015",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Lakshya Powertech Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1769/lakshya-powertech-ltd/",
-    "currentPrice": 85.0,
+    "currentPrice": 81.7,
     "listingDate": "2024-10-23",
     "issuePrice": 180,
     "qib": "109.8x",
@@ -8521,17 +8631,17 @@
     "retail": "744.9x",
     "total": "533.9x",
     "listingGain": "90.00%",
-    "currentGain": "-52.8%",
+    "currentGain": "-54.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VZS01015",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Shiv Texchem Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1754/shiv-texchem-ltd/",
-    "currentPrice": 119.2,
+    "currentPrice": 120.0,
     "listingDate": "2024-10-15",
     "issuePrice": 166,
     "qib": "46.1x",
@@ -8539,17 +8649,17 @@
     "retail": "90.7x",
     "total": "145.7x",
     "listingGain": "44.00%",
-    "currentGain": "-28.2%",
+    "currentGain": "-27.7%",
     "stockType": "SME",
     "isin": "INE0YRO01015",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Divyadhan Recycling Industries Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1731/divyadhan-recycling-industries-ltd/",
-    "currentPrice": 33.45,
+    "currentPrice": 30.25,
     "listingDate": "2024-10-04",
     "issuePrice": 64,
     "qib": "15.6x",
@@ -8557,17 +8667,17 @@
     "retail": "43.0x",
     "total": "38.0x",
     "listingGain": "31.30%",
-    "currentGain": "-47.7%",
+    "currentGain": "-52.7%",
     "stockType": "SME",
     "isin": "INE0QYI01019",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Sahasra Electronic Solutions Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1728/sahasra-electronic-solutions-ltd/",
-    "currentPrice": 327.95,
+    "currentPrice": 326.9,
     "listingDate": "2024-10-04",
     "issuePrice": 283,
     "qib": "53.6x",
@@ -8575,17 +8685,17 @@
     "retail": "99.5x",
     "total": "113.6x",
     "listingGain": "90.00%",
-    "currentGain": "15.9%",
+    "currentGain": "15.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RBQ01018",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Techera Engineering India Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1723/techera-engineering-india-ltd/",
-    "currentPrice": 95.4,
+    "currentPrice": 94.1,
     "listingDate": "2024-10-03",
     "issuePrice": 82,
     "qib": "16.6x",
@@ -8593,11 +8703,11 @@
     "retail": "89.4x",
     "total": "65.3x",
     "listingGain": "52.40%",
-    "currentGain": "16.3%",
+    "currentGain": "14.8%",
     "stockType": "SME",
     "isin": "INE0JQS01019",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
@@ -8613,7 +8723,7 @@
     "listingGain": "36.40%",
     "currentGain": "-80.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SHE01019",
     "priceDate": "2026-11-27"
@@ -8621,7 +8731,7 @@
   {
     "companyName": "WOL 3D India Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1717/wol-3d-india-ltd/",
-    "currentPrice": 164.9,
+    "currentPrice": 151.25,
     "listingDate": "2024-09-30",
     "issuePrice": 150,
     "qib": "53.6x",
@@ -8629,12 +8739,12 @@
     "retail": "488.5x",
     "total": "347.0x",
     "listingGain": "20.00%",
-    "currentGain": "9.9%",
+    "currentGain": "0.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OO201011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Rappid Valves (India) Ltd.",
@@ -8650,14 +8760,14 @@
     "currentGain": "41.0%",
     "stockType": "SME",
     "isin": "INE0MVO01012",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceDate": "2026-11-27",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Paramount Speciality Forgings Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1705/paramount-speciality-forgings-ltd/",
-    "currentPrice": 24.9,
+    "currentPrice": 25.0,
     "listingDate": "2024-09-25",
     "issuePrice": 59,
     "qib": "11.1x",
@@ -8665,17 +8775,17 @@
     "retail": "54.9x",
     "total": "68.7x",
     "listingGain": "40.70%",
-    "currentGain": "-57.8%",
+    "currentGain": "-57.6%",
     "stockType": "SME",
     "isin": "INE0Q6001012",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Envirotech Systems Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1703/envirotech-systems-ltd/",
-    "currentPrice": 50.0,
+    "currentPrice": 50.25,
     "listingDate": "2024-09-24",
     "issuePrice": 56,
     "qib": "32.1x",
@@ -8683,17 +8793,17 @@
     "retail": "75.5x",
     "total": "75.7x",
     "listingGain": "90.00%",
-    "currentGain": "-10.7%",
+    "currentGain": "-10.3%",
     "stockType": "SME",
     "isin": "INE0SUH01015",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Osel Devcies Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1699/osel-devcies-ltd/",
-    "currentPrice": 314.65,
+    "currentPrice": 285.4,
     "listingDate": "2024-09-24",
     "issuePrice": 160,
     "qib": "42.2x",
@@ -8701,17 +8811,17 @@
     "retail": "273.6x",
     "total": "180.7x",
     "listingGain": "23.80%",
-    "currentGain": "96.7%",
+    "currentGain": "78.4%",
     "stockType": "SME",
     "isin": "INE0RMF01018",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Shubhshree Biofuels Energy Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1693/shubhshree-biofuels-energy-ltd/",
-    "currentPrice": 322.05,
+    "currentPrice": 300.5,
     "listingDate": "2024-09-16",
     "issuePrice": 119,
     "qib": "14.7x",
@@ -8719,17 +8829,17 @@
     "retail": "179.8x",
     "total": "119.4x",
     "listingGain": "58.80%",
-    "currentGain": "170.6%",
+    "currentGain": "152.5%",
     "stockType": "SME",
     "isin": "INE0UL701015",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-26",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "My Mudra Fincorp",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1689/my-mudra-fincorp-ltd/",
-    "currentPrice": 69.95,
+    "currentPrice": 69.8,
     "listingDate": "2024-09-12",
     "issuePrice": 110,
     "qib": "25.9x",
@@ -8737,17 +8847,17 @@
     "retail": "144.4x",
     "total": "95.3x",
     "listingGain": "18.20%",
-    "currentGain": "-36.4%",
+    "currentGain": "-36.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RVQ01016",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Namo eWaste Management Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1687/namo-ewaste-management-ltd/",
-    "currentPrice": 274.75,
+    "currentPrice": 277.15,
     "listingDate": "2024-09-11",
     "issuePrice": 85,
     "qib": "91.6x",
@@ -8755,17 +8865,17 @@
     "retail": "259.7x",
     "total": "209.9x",
     "listingGain": "90.00%",
-    "currentGain": "223.2%",
+    "currentGain": "226.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE08NZ01012",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Mach Conferences and Events Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1686/mach-conferences-and-events-ltd/",
-    "currentPrice": 199.05,
+    "currentPrice": 206.0,
     "listingDate": "2024-09-11",
     "issuePrice": 225,
     "qib": "146.7x",
@@ -8773,17 +8883,17 @@
     "retail": "136.5x",
     "total": "182.0x",
     "listingGain": "33.30%",
-    "currentGain": "-11.5%",
+    "currentGain": "-8.4%",
     "stockType": "SME",
     "isin": "INE0UYT01018",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Aeron Composite",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1671/aeron-composite-ltd/",
-    "currentPrice": 73.9,
+    "currentPrice": 72.0,
     "listingDate": "2024-09-04",
     "issuePrice": 125,
     "qib": "13.8x",
@@ -8791,17 +8901,17 @@
     "retail": "42.1x",
     "total": "35.8x",
     "listingGain": "20.00%",
-    "currentGain": "-40.9%",
+    "currentGain": "-42.4%",
     "stockType": "SME",
     "isin": "INE0WL801011",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Jay Bee Laminations Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1663/jay-bee-laminations-ltd/",
-    "currentPrice": 69.2,
+    "currentPrice": 70.0,
     "listingDate": "2024-09-03",
     "issuePrice": 146,
     "qib": "37.6x",
@@ -8809,17 +8919,17 @@
     "retail": "129.9x",
     "total": "110.3x",
     "listingGain": "90.00%",
-    "currentGain": "-52.6%",
+    "currentGain": "-52.1%",
     "stockType": "SME",
     "isin": "INE0SMY01017",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "Indian Phosphate Ltd.",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1661/indian-phosphate-ltd/",
-    "currentPrice": 70.7,
+    "currentPrice": 70.55,
     "listingDate": "2024-09-03",
     "issuePrice": 99,
     "qib": "95.8x",
@@ -8827,17 +8937,17 @@
     "retail": "355.3x",
     "total": "260.2x",
     "listingGain": "90.00%",
-    "currentGain": "-28.6%",
+    "currentGain": "-28.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0DHF01018",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Brace Port Logistics",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1654/brace-port-logistics-ltd/",
-    "currentPrice": 118.55,
+    "currentPrice": 107.05,
     "listingDate": "2024-08-26",
     "issuePrice": 80,
     "qib": "128.3x",
@@ -8845,17 +8955,17 @@
     "retail": "803.0x",
     "total": "617.3x",
     "listingGain": "90.00%",
-    "currentGain": "48.2%",
+    "currentGain": "33.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R4Z01018",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Forcas Studio",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1653/forcas-studio-ltd/",
-    "currentPrice": 184.4,
+    "currentPrice": 181.8,
     "listingDate": "2024-08-26",
     "issuePrice": 80,
     "qib": "109.1x",
@@ -8863,17 +8973,17 @@
     "retail": "552.3x",
     "total": "387.8x",
     "listingGain": "90.00%",
-    "currentGain": "130.5%",
+    "currentGain": "127.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U2501017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Positron Energy",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1649/positron-energy-ltd/",
-    "currentPrice": 270.0,
+    "currentPrice": 285.5,
     "listingDate": "2024-08-20",
     "issuePrice": 250,
     "qib": "122.8x",
@@ -8881,17 +8991,17 @@
     "retail": "467.7x",
     "total": "385.9x",
     "listingGain": "90.00%",
-    "currentGain": "8.0%",
+    "currentGain": "14.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0S3H01017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sunlite Recycling",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1648/sunlite-recycling-industries-ltd/",
-    "currentPrice": 420.3,
+    "currentPrice": 438.8,
     "listingDate": "2024-08-20",
     "issuePrice": 105,
     "qib": "57.8x",
@@ -8899,17 +9009,17 @@
     "retail": "334.0x",
     "total": "262.1x",
     "listingGain": "90.00%",
-    "currentGain": "300.3%",
+    "currentGain": "317.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U2N01013",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Aesthetik Engineers",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1644/aesthetik-engineers-ltd/",
-    "currentPrice": 77.0,
+    "currentPrice": 74.0,
     "listingDate": "2024-08-16",
     "issuePrice": 58,
     "qib": "109.9x",
@@ -8917,17 +9027,17 @@
     "retail": "633.4x",
     "total": "663.3x",
     "listingGain": "90.00%",
-    "currentGain": "32.8%",
+    "currentGain": "27.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TSF01011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Picturepost Studios",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1639/picturepost-studios-ltd/",
-    "currentPrice": 2.45,
+    "currentPrice": 2.7,
     "listingDate": "2024-08-09",
     "issuePrice": 24,
     "qib": "53.6x",
@@ -8935,17 +9045,17 @@
     "retail": "418.9x",
     "total": "251.5x",
     "listingGain": "25.00%",
-    "currentGain": "-89.8%",
+    "currentGain": "-88.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YAL01017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Afcom Holdings",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1638/afcom-holdings-ltd/",
-    "currentPrice": 1438.2,
+    "currentPrice": 1394.0,
     "listingDate": "2024-08-09",
     "issuePrice": 108,
     "qib": "186.2x",
@@ -8953,17 +9063,17 @@
     "retail": "202.8x",
     "total": "281.4x",
     "listingGain": "90.00%",
-    "currentGain": "1231.7%",
+    "currentGain": "1190.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OXY01013",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Dhariwalcorp",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1637/dhariwalcorp-ltd/",
-    "currentPrice": 21.8,
+    "currentPrice": 22.0,
     "listingDate": "2024-08-08",
     "issuePrice": 106,
     "qib": "39.8x",
@@ -8971,18 +9081,18 @@
     "retail": "251.8x",
     "total": "165.0x",
     "listingGain": "41.50%",
-    "currentGain": "-79.4%",
+    "currentGain": "-79.2%",
     "stockType": "SME",
     "dataIssue": "Current price and gain removed: the saved current price did not match the saved current gain. Needs re-checking from a source.",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YRN01025",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Ashapura Logistics",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1631/ashapura-logistics-ltd/",
-    "currentPrice": 59.0,
+    "currentPrice": 60.35,
     "listingDate": "2024-08-06",
     "issuePrice": 144,
     "qib": "68.2x",
@@ -8990,17 +9100,17 @@
     "retail": "231.4x",
     "total": "172.9x",
     "listingGain": "28.50%",
-    "currentGain": "-59.0%",
+    "currentGain": "-58.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LAA01017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Bulkcorp Intl",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1630/bulkcorp-international-ltd/",
-    "currentPrice": 72.45,
+    "currentPrice": 71.95,
     "listingDate": "2024-08-06",
     "issuePrice": 105,
     "qib": "55.4x",
@@ -9008,12 +9118,12 @@
     "retail": "481.7x",
     "total": "246.4x",
     "listingGain": "23.80%",
-    "currentGain": "-31.0%",
+    "currentGain": "-31.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SZ301012",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Rajputana Industries",
@@ -9028,7 +9138,7 @@
     "listingGain": "90.00%",
     "currentGain": "50.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0PCU01012",
     "priceDate": "2026-11-27"
@@ -9036,7 +9146,7 @@
   {
     "companyName": "Sathlokhar Synergys",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1628/sathlokhar-synergys-e-c-global-ltd/",
-    "currentPrice": 335.05,
+    "currentPrice": 334.55,
     "listingDate": "2024-08-06",
     "issuePrice": 140,
     "qib": "85.8x",
@@ -9044,12 +9154,12 @@
     "retail": "200.8x",
     "total": "185.0x",
     "listingGain": "85.70%",
-    "currentGain": "139.3%",
+    "currentGain": "139.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RFP01011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "S A Tech Software",
@@ -9064,15 +9174,15 @@
     "listingGain": "90.00%",
     "currentGain": "-37.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BSN01013",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Trom Industries",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1625/trom-industries-ltd/",
-    "currentPrice": 53.1,
+    "currentPrice": 52.25,
     "listingDate": "2024-08-01",
     "issuePrice": 115,
     "qib": "104.7x",
@@ -9080,17 +9190,17 @@
     "retail": "651.1x",
     "total": "430.3x",
     "listingGain": "90.00%",
-    "currentGain": "-53.8%",
+    "currentGain": "-54.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SYV01018",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Aprameya Engineering",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1109/aprameya-engineering-ltd/",
-    "currentPrice": 123.0,
+    "currentPrice": 117.25,
     "listingDate": "2024-08-01",
     "issuePrice": 58,
     "qib": "48.0x",
@@ -9098,17 +9208,17 @@
     "retail": "249.5x",
     "total": "179.1x",
     "listingGain": "24.10%",
-    "currentGain": "112.1%",
+    "currentGain": "102.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LQG01010",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Manglam Infra",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1624/manglam-infra-engineering-ltd/",
-    "currentPrice": 13.05,
+    "currentPrice": 12.8,
     "listingDate": "2024-07-31",
     "issuePrice": 56,
     "qib": "79.7x",
@@ -9116,12 +9226,12 @@
     "retail": "454.5x",
     "total": "337.4x",
     "listingGain": "90.00%",
-    "currentGain": "-76.7%",
+    "currentGain": "-77.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R3101011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Chetana Education",
@@ -9136,7 +9246,7 @@
     "listingGain": "16.40%",
     "currentGain": "-58.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U1T01012",
     "priceDate": "2026-11-27"
@@ -9144,7 +9254,7 @@
   {
     "companyName": "VVIP Infratech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1621/vvip-infratech-ltd/",
-    "currentPrice": 146.0,
+    "currentPrice": 145.5,
     "listingDate": "2024-07-30",
     "issuePrice": 93,
     "qib": "168.4x",
@@ -9152,17 +9262,17 @@
     "retail": "181.7x",
     "total": "220.0x",
     "listingGain": "90.00%",
-    "currentGain": "57.0%",
+    "currentGain": "56.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MNP01016",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "V L Infraprojects",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1620/v-l-infraprojects-ltd/",
-    "currentPrice": 20.9,
+    "currentPrice": 20.45,
     "listingDate": "2024-07-30",
     "issuePrice": 42,
     "qib": "107.5x",
@@ -9170,17 +9280,17 @@
     "retail": "1114.5x",
     "total": "588.0x",
     "listingGain": "90.00%",
-    "currentGain": "-50.2%",
+    "currentGain": "-51.3%",
     "stockType": "SME",
     "isin": "INE0QXL01015",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
     "companyName": "RNFI Services",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1618/rnfi-services-ltd/",
-    "currentPrice": 296.0,
+    "currentPrice": 304.95,
     "listingDate": "2024-07-29",
     "issuePrice": 105,
     "qib": "74.0x",
@@ -9188,12 +9298,12 @@
     "retail": "210.8x",
     "total": "212.6x",
     "listingGain": "90.00%",
-    "currentGain": "181.9%",
+    "currentGain": "190.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SA001017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Kataria Industries",
@@ -9208,7 +9318,7 @@
     "listingGain": "90.00%",
     "currentGain": "35.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SVY01018",
     "priceDate": "2026-11-27"
@@ -9216,7 +9326,7 @@
   {
     "companyName": "Macobs Technologies",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1615/macobs-technologies-ltd/",
-    "currentPrice": 195.25,
+    "currentPrice": 189.0,
     "listingDate": "2024-07-24",
     "issuePrice": 75,
     "qib": "40.8x",
@@ -9224,17 +9334,17 @@
     "retail": "202.5x",
     "total": "190.1x",
     "listingGain": "28.00%",
-    "currentGain": "160.3%",
+    "currentGain": "152.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R0J01010",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Aelea Commodities",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1614/aelea-commodities-ltd/",
-    "currentPrice": 105.75,
+    "currentPrice": 104.6,
     "listingDate": "2024-07-22",
     "issuePrice": 95,
     "qib": "104.2x",
@@ -9242,12 +9352,12 @@
     "retail": "164.9x",
     "total": "182.2x",
     "listingGain": "73.70%",
-    "currentGain": "11.3%",
+    "currentGain": "10.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0T3401029",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sati Poly Plast",
@@ -9262,7 +9372,7 @@
     "listingGain": "90.00%",
     "currentGain": "-72.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RPM01017",
     "priceDate": "2026-11-27"
@@ -9270,7 +9380,7 @@
   {
     "companyName": "Prizor Viztech",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1609/prizor-viztech-ltd/",
-    "currentPrice": 1472.8,
+    "currentPrice": 1409.6,
     "listingDate": "2024-07-22",
     "issuePrice": 87,
     "qib": "49.5x",
@@ -9278,17 +9388,17 @@
     "retail": "354.9x",
     "total": "204.9x",
     "listingGain": "90.00%",
-    "currentGain": "1592.9%",
+    "currentGain": "1520.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9N01017",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Sahaj Solar",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1610/sahaj-solar-ltd/",
-    "currentPrice": 86.05,
+    "currentPrice": 78.8,
     "listingDate": "2024-07-19",
     "issuePrice": 180,
     "qib": "112.5x",
@@ -9296,17 +9406,17 @@
     "retail": "702.2x",
     "total": "472.0x",
     "listingGain": "90.00%",
-    "currentGain": "-52.2%",
+    "currentGain": "-56.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0P4701011",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Effwa Infra & Research",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1601/effwa-infra-research-ltd/",
-    "currentPrice": 288.3,
+    "currentPrice": 289.65,
     "listingDate": "2024-07-12",
     "issuePrice": 82,
     "qib": "86.4x",
@@ -9314,17 +9424,17 @@
     "retail": "429.6x",
     "total": "291.1x",
     "listingGain": "90.00%",
-    "currentGain": "251.6%",
+    "currentGain": "253.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U9101019",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Ganesh Green Bharat",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1600/ganesh-green-bharat-ltd/",
-    "currentPrice": 154.7,
+    "currentPrice": 155.45,
     "listingDate": "2024-07-12",
     "issuePrice": 190,
     "qib": "80.8x",
@@ -9332,12 +9442,12 @@
     "retail": "231.5x",
     "total": "213.9x",
     "listingGain": "90.00%",
-    "currentGain": "-18.6%",
+    "currentGain": "-18.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R8C01018",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Ambey Laboratories",
@@ -9356,7 +9466,7 @@
   {
     "companyName": "Nephro Care",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1597/nephro-care-india-ltd/",
-    "currentPrice": 85.8,
+    "currentPrice": 83.9,
     "listingDate": "2024-07-05",
     "issuePrice": 90,
     "qib": "121.0x",
@@ -9364,17 +9474,17 @@
     "retail": "782.4x",
     "total": "666.6x",
     "listingGain": "90.00%",
-    "currentGain": "-4.7%",
+    "currentGain": "-6.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SUN01013",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Divine Power Energy",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1595/divine-power-energy-ltd/",
-    "currentPrice": 652.35,
+    "currentPrice": 657.85,
     "listingDate": "2024-07-02",
     "issuePrice": 40,
     "qib": "73.1x",
@@ -9382,17 +9492,17 @@
     "retail": "678.8x",
     "total": "369.1x",
     "listingGain": "287.50%",
-    "currentGain": "1530.9%",
+    "currentGain": "1544.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SCO01019",
-    "priceDate": "2026-11-27"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Petro Carbon",
     "sourceUrl": "https://trendlyne.com/ipo/detail/1593/petro-carbon-and-chemicals-ltd/",
-    "currentPrice": 383.05,
+    "currentPrice": 381.8,
     "listingDate": "2024-07-02",
     "issuePrice": 171,
     "qib": "49.1x",
@@ -9400,11 +9510,11 @@
     "retail": "96.7x",
     "total": "83.8x",
     "listingGain": "75.40%",
-    "currentGain": "124.0%",
+    "currentGain": "123.3%",
     "stockType": "SME",
     "isin": "INE998U01015",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
@@ -9430,10 +9540,10 @@
     "symbol": "MAXENGS",
     "listingPriceBasis": "Groww official listing price",
     "isin": "INE1W3F01014",
-    "currentPrice": 250.65,
-    "currentGain": "58.6%",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "currentPrice": 294.95,
+    "currentGain": "86.7%",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -9500,9 +9610,14 @@
         "date": "2026-11-27",
         "close": 250.65,
         "volume": 52800
+      },
+      {
+        "date": "2026-12-01",
+        "close": 294.95,
+        "volume": 237600
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
@@ -9528,10 +9643,10 @@
     "symbol": "JOHNSONCAB",
     "listingPriceBasis": "Groww official listing price",
     "isin": "INE1ZSR01011",
-    "currentPrice": 277.9,
-    "currentGain": "38.9%",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-30",
+    "currentPrice": 282.0,
+    "currentGain": "41.0%",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close"
   },
   {
@@ -9557,10 +9672,10 @@
     "symbol": "HGSINDIALT",
     "listingPriceBasis": "Groww official listing price",
     "isin": "INE813R01012",
-    "currentPrice": 185.0,
-    "currentGain": "54.2%",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
-    "priceDate": "2026-11-27",
+    "currentPrice": 164.75,
+    "currentGain": "37.3%",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
+    "priceDate": "2026-12-01",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -9627,9 +9742,14 @@
         "date": "2026-11-27",
         "close": 185.0,
         "volume": 106800
+      },
+      {
+        "date": "2026-12-01",
+        "close": 164.75,
+        "volume": 187200
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
@@ -9654,12 +9774,12 @@
     "listingPrice": 248.0,
     "symbol": "BLSPOLY",
     "listingPriceBasis": "Groww official listing price",
-    "currentPrice": 263.25,
-    "currentGain": "75.5%",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "currentPrice": 274.75,
+    "currentGain": "83.2%",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZCQ01019",
-    "priceDate": "2026-11-30",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-11-03",
@@ -9750,9 +9870,14 @@
         "date": "2026-11-30",
         "close": 263.25,
         "volume": 137635
+      },
+      {
+        "date": "2026-12-01",
+        "close": 274.75,
+        "volume": 4503339
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
@@ -9777,12 +9902,12 @@
     "listingPrice": 1358.0,
     "symbol": "JPL",
     "listingPriceBasis": "Groww official listing price",
-    "currentPrice": 1406.65,
-    "currentGain": "25.7%",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "currentPrice": 1403.1,
+    "currentGain": "25.4%",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BJO01010",
-    "priceDate": "2026-11-30"
+    "priceDate": "2026-12-01"
   },
   {
     "companyName": "Tonbo Imaging",
@@ -9803,12 +9928,12 @@
     "listingPrice": 1160.0,
     "symbol": "TONBO",
     "listingPriceBasis": "Groww official listing price",
-    "currentPrice": 1417.75,
-    "currentGain": "102.5%",
-    "priceUpdatedAt": "2026-12-01T10:09+05:30",
+    "currentPrice": 1487.6,
+    "currentGain": "112.5%",
+    "priceUpdatedAt": "2026-12-02T17:55+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LDG01026",
-    "priceDate": "2026-11-30",
+    "priceDate": "2026-12-01",
     "priceHistory": [
       {
         "date": "2026-10-23",
@@ -9934,9 +10059,14 @@
         "date": "2026-11-30",
         "close": 1417.75,
         "volume": 57997
+      },
+      {
+        "date": "2026-12-01",
+        "close": 1487.6,
+        "volume": 1249683
       }
     ],
-    "priceHistoryUpdatedAt": "2026-12-01T04:39:51+00:00",
+    "priceHistoryUpdatedAt": "2026-12-02T12:25:54+00:00",
     "priceHistorySource": "NSE/BSE official close"
   }
 ]
