@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-02T12:25:49+00:00",
+  "updatedAt": "2026-12-02T16:10:53+00:00",
   "ipos": [
     {
       "companyName": "Matangi Rubber",
@@ -10,10 +10,10 @@
       "applicationEnd": "03 Dec 2026",
       "issuePrice": null,
       "priceBand": "₹163 - ₹172",
-      "qib": "10.52x",
-      "hni": "32.82x",
-      "retail": "20.51x",
-      "total": "20.29x",
+      "qib": "10.61x",
+      "hni": "60.34x",
+      "retail": "30.54x",
+      "total": "31.23x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -21,10 +21,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/matangi-rubber-ipo",
-      "subscriptionUpdatedAt": "2026-12-02T13:35:58",
+      "subscriptionUpdatedAt": "2026-12-02T18:56:10",
       "allotmentDate": "2026-12-04",
-      "expectedListingDate": "2026-12-08",
-      "symbol": "MATANGI"
+      "expectedListingDate": "2026-12-08"
     },
     {
       "companyName": "Monomark Engineering",
@@ -33,10 +32,10 @@
       "applicationEnd": "04 Dec 2026",
       "issuePrice": null,
       "priceBand": "₹60 - ₹65",
-      "qib": "0.75x",
-      "hni": "5.17x",
-      "retail": "5.55x",
-      "total": "4.10x",
+      "qib": "0.77x",
+      "hni": "13.06x",
+      "retail": "10.09x",
+      "total": "8.07x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -44,10 +43,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/monomark-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-02T13:35:59",
+      "subscriptionUpdatedAt": "2026-12-02T18:56:11",
       "allotmentDate": "2026-12-07",
-      "expectedListingDate": "2026-12-09",
-      "symbol": "MONOMARK"
+      "expectedListingDate": "2026-12-09"
     },
     {
       "companyName": "Swara Baby Products",
@@ -56,10 +54,10 @@
       "applicationEnd": "04 Dec 2026",
       "issuePrice": null,
       "priceBand": "₹105 - ₹111",
-      "qib": "0.00x",
-      "hni": "0.01x",
-      "retail": "0.06x",
-      "total": "0.04x",
+      "qib": "0.42x",
+      "hni": "0.03x",
+      "retail": "0.09x",
+      "total": "0.17x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -67,10 +65,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/swara-baby-produts-ipo",
-      "subscriptionUpdatedAt": "2026-12-02T13:26:05",
+      "subscriptionUpdatedAt": "2026-12-02T18:56:11",
       "allotmentDate": "2026-12-07",
-      "expectedListingDate": "2026-12-09",
-      "symbol": "SWARA"
+      "expectedListingDate": "2026-12-09"
     },
     {
       "companyName": "A J Packaging",
@@ -88,8 +85,7 @@
       "stockType": "SME",
       "source": "Groww",
       "status": "Open",
-      "stage": "Apply",
-      "symbol": "AJPACK"
+      "stage": "Apply"
     },
     {
       "companyName": "Airpro Technology",
@@ -109,7 +105,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/airpro-technology-ipo",
-      "subscriptionUpdatedAt": "2026-12-02T08:12:12+00:00",
+      "subscriptionUpdatedAt": "2026-12-02T16:10:53+00:00",
       "allotmentDate": "2026-12-02",
       "expectedListingDate": "2026-12-04",
       "symbol": "AIRPRO"
@@ -132,7 +128,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/foodlink-fb-holdings-ipo",
-      "subscriptionUpdatedAt": "2026-12-02T08:12:12+00:00",
+      "subscriptionUpdatedAt": "2026-12-02T16:10:53+00:00",
       "allotmentDate": "2026-12-01",
       "expectedListingDate": "2026-12-03",
       "symbol": "FOODLINK"
