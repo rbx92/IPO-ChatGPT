@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-03T16:32:24+00:00",
+  "updatedAt": "2026-12-03T18:13:41+00:00",
   "ipos": [
     {
       "companyName": "Monomark Engineering",
@@ -21,10 +21,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/monomark-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T18:35:39",
+      "subscriptionUpdatedAt": "2026-12-03T18:56:00",
       "allotmentDate": "2026-12-07",
-      "expectedListingDate": "2026-12-09",
-      "symbol": "MONOMARK"
+      "expectedListingDate": "2026-12-09"
     },
     {
       "companyName": "Swara Baby Products",
@@ -44,10 +43,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/swara-baby-produts-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T18:26:30",
+      "subscriptionUpdatedAt": "2026-12-03T18:56:01",
       "allotmentDate": "2026-12-07",
-      "expectedListingDate": "2026-12-09",
-      "symbol": "SWARA"
+      "expectedListingDate": "2026-12-09"
     },
     {
       "companyName": "Encube Ethicals",
@@ -67,10 +65,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/encube-ethicals-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T18:35:40",
+      "subscriptionUpdatedAt": "2026-12-03T18:56:01",
       "allotmentDate": "2026-12-08",
-      "expectedListingDate": "2026-12-10",
-      "symbol": "ENCUBE"
+      "expectedListingDate": "2026-12-10"
     },
     {
       "companyName": "Vishwas Refoils Consumer",
@@ -90,10 +87,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/vishwas-refoils-consumer-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T18:35:41",
+      "subscriptionUpdatedAt": "2026-12-03T18:56:02",
       "allotmentDate": "2026-12-08",
-      "expectedListingDate": "2026-12-10",
-      "symbol": "VRCL"
+      "expectedListingDate": "2026-12-10"
     },
     {
       "companyName": "Matangi Rubber",
@@ -155,7 +151,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/airpro-technology-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T13:14:39+00:00",
+      "subscriptionUpdatedAt": "2026-12-03T18:13:41+00:00",
       "allotmentDate": "2026-12-02",
       "expectedListingDate": "2026-12-04",
       "symbol": "AIRPRO"
