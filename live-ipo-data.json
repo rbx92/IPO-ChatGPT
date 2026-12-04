@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-04T04:38:01+00:00",
+  "updatedAt": "2026-12-04T05:04:44+00:00",
   "ipos": [
     {
       "companyName": "Monomark Engineering",
@@ -21,7 +21,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/monomark-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T18:56:00",
+      "subscriptionUpdatedAt": "2026-12-04T10:26:29",
       "allotmentDate": "2026-12-07",
       "expectedListingDate": "2026-12-09"
     },
@@ -43,7 +43,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/swara-baby-produts-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T18:56:01",
+      "subscriptionUpdatedAt": "2026-12-04T10:26:30",
       "allotmentDate": "2026-12-07",
       "expectedListingDate": "2026-12-09"
     },
@@ -65,7 +65,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/encube-ethicals-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T18:56:01",
+      "subscriptionUpdatedAt": "2026-12-04T10:26:30",
       "allotmentDate": "2026-12-08",
       "expectedListingDate": "2026-12-10"
     },
@@ -141,7 +141,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/vishwas-refoils-consumer-ipo",
-      "subscriptionUpdatedAt": "2026-12-03T18:56:02",
+      "subscriptionUpdatedAt": "2026-12-04T10:26:31",
       "allotmentDate": "2026-12-08",
       "expectedListingDate": "2026-12-10"
     },
@@ -181,7 +181,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/matangi-rubber-ipo",
-      "subscriptionUpdatedAt": "2026-12-04T04:38:01+00:00",
+      "subscriptionUpdatedAt": "2026-12-04T05:04:44+00:00",
       "allotmentDate": "2026-12-04",
       "expectedListingDate": "2026-12-08",
       "symbol": "MATANGI"
@@ -204,7 +204,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "symbol": "AJPACK",
-      "subscriptionUpdatedAt": "2026-12-04T04:38:01+00:00"
+      "subscriptionUpdatedAt": "2026-12-04T05:04:44+00:00"
     },
     {
       "companyName": "Airpro Technology",
@@ -224,7 +224,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/airpro-technology-ipo",
-      "subscriptionUpdatedAt": "2026-12-04T04:38:01+00:00",
+      "subscriptionUpdatedAt": "2026-12-04T05:04:44+00:00",
       "allotmentDate": "2026-12-02",
       "expectedListingDate": "2026-12-04",
       "symbol": "AIRPRO"
