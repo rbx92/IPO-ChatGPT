@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-04T19:24:03+00:00",
+  "updatedAt": "2026-12-04T21:59:09+00:00",
   "ipos": [
     {
       "companyName": "Encube Ethicals",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/encube-ethicals-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:10",
       "allotmentDate": "2026-12-08",
-      "expectedListingDate": "2026-12-10"
+      "expectedListingDate": "2026-12-10",
+      "symbol": "ENCUBE"
     },
     {
       "companyName": "Integris Medtech",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/integris-medtech-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:11",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "INTEGRIS"
     },
     {
       "companyName": "Travelstack Tech",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/travelstack-tech-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:09",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "TRAVELPLUS"
     },
     {
       "companyName": "TMC Transformers",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/tmc-transformers-india-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:11",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "TMCINDIA"
     },
     {
       "companyName": "Vishwas Refoils Consumer",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/vishwas-refoils-consumer-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:12",
       "allotmentDate": "2026-12-08",
-      "expectedListingDate": "2026-12-10"
+      "expectedListingDate": "2026-12-10",
+      "symbol": "VRCL"
     },
     {
       "companyName": "Shree Balajee Tapes & Packaging",
@@ -133,7 +138,8 @@
       "sourceUrl": "https://groww.in/ipo/shree-balajee-tapes-packaging-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:12",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "SBTAPES"
     },
     {
       "companyName": "Monomark Engineering",
@@ -155,7 +161,8 @@
       "sourceUrl": "https://groww.in/ipo/monomark-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-04T19:24:03+00:00",
       "allotmentDate": "2026-12-07",
-      "expectedListingDate": "2026-12-09"
+      "expectedListingDate": "2026-12-09",
+      "symbol": "MONOMARK"
     },
     {
       "companyName": "Swara Baby Products",
@@ -177,7 +184,8 @@
       "sourceUrl": "https://groww.in/ipo/swara-baby-produts-ipo",
       "subscriptionUpdatedAt": "2026-12-04T19:24:03+00:00",
       "allotmentDate": "2026-12-07",
-      "expectedListingDate": "2026-12-09"
+      "expectedListingDate": "2026-12-09",
+      "symbol": "SWARA"
     },
     {
       "companyName": "Matangi Rubber",
@@ -225,7 +233,7 @@
     {
       "companyName": "Airpro Technology",
       "currentPrice": null,
-      "listingDate": "01 Dec 2026",
+      "listingDate": "2026-12-04",
       "applicationEnd": "01 Dec 2026",
       "issuePrice": 99.0,
       "priceBand": null,
@@ -233,17 +241,19 @@
       "hni": "1.15x",
       "retail": "2.35x",
       "total": "1.72x",
-      "listingGain": null,
+      "listingGain": "0.9%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/airpro-technology-ipo",
       "subscriptionUpdatedAt": "2026-12-04T19:24:03+00:00",
       "allotmentDate": "2026-12-02",
       "expectedListingDate": "2026-12-04",
-      "symbol": "AIRPRO"
+      "symbol": "AIRPRO",
+      "listingPrice": 99.9,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Foodlink F&B Holdings",
