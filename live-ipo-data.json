@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-04T21:59:09+00:00",
+  "updatedAt": "2026-12-05T01:50:04+00:00",
   "ipos": [
     {
       "companyName": "Encube Ethicals",
@@ -23,8 +23,7 @@
       "sourceUrl": "https://groww.in/ipo/encube-ethicals-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:10",
       "allotmentDate": "2026-12-08",
-      "expectedListingDate": "2026-12-10",
-      "symbol": "ENCUBE"
+      "expectedListingDate": "2026-12-10"
     },
     {
       "companyName": "Integris Medtech",
@@ -46,8 +45,7 @@
       "sourceUrl": "https://groww.in/ipo/integris-medtech-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:11",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11",
-      "symbol": "INTEGRIS"
+      "expectedListingDate": "2026-12-11"
     },
     {
       "companyName": "Travelstack Tech",
@@ -69,8 +67,7 @@
       "sourceUrl": "https://groww.in/ipo/travelstack-tech-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:09",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11",
-      "symbol": "TRAVELPLUS"
+      "expectedListingDate": "2026-12-11"
     },
     {
       "companyName": "TMC Transformers",
@@ -92,8 +89,7 @@
       "sourceUrl": "https://groww.in/ipo/tmc-transformers-india-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:11",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11",
-      "symbol": "TMCINDIA"
+      "expectedListingDate": "2026-12-11"
     },
     {
       "companyName": "Vishwas Refoils Consumer",
@@ -115,8 +111,7 @@
       "sourceUrl": "https://groww.in/ipo/vishwas-refoils-consumer-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:12",
       "allotmentDate": "2026-12-08",
-      "expectedListingDate": "2026-12-10",
-      "symbol": "VRCL"
+      "expectedListingDate": "2026-12-10"
     },
     {
       "companyName": "Shree Balajee Tapes & Packaging",
@@ -138,8 +133,7 @@
       "sourceUrl": "https://groww.in/ipo/shree-balajee-tapes-packaging-ipo",
       "subscriptionUpdatedAt": "2026-12-04T18:56:12",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11",
-      "symbol": "SBTAPES"
+      "expectedListingDate": "2026-12-11"
     },
     {
       "companyName": "Monomark Engineering",
@@ -159,7 +153,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/monomark-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-04T19:24:03+00:00",
+      "subscriptionUpdatedAt": "2026-12-05T01:50:04+00:00",
       "allotmentDate": "2026-12-07",
       "expectedListingDate": "2026-12-09",
       "symbol": "MONOMARK"
@@ -182,7 +176,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/swara-baby-produts-ipo",
-      "subscriptionUpdatedAt": "2026-12-04T19:24:03+00:00",
+      "subscriptionUpdatedAt": "2026-12-05T01:50:04+00:00",
       "allotmentDate": "2026-12-07",
       "expectedListingDate": "2026-12-09",
       "symbol": "SWARA"
@@ -205,7 +199,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/matangi-rubber-ipo",
-      "subscriptionUpdatedAt": "2026-12-04T19:24:03+00:00",
+      "subscriptionUpdatedAt": "2026-12-05T01:50:04+00:00",
       "allotmentDate": "2026-12-04",
       "expectedListingDate": "2026-12-08",
       "symbol": "MATANGI"
@@ -228,7 +222,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "symbol": "AJPACK",
-      "subscriptionUpdatedAt": "2026-12-04T19:24:03+00:00"
+      "subscriptionUpdatedAt": "2026-12-05T01:50:04+00:00"
     },
     {
       "companyName": "Airpro Technology",
