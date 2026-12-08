@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-08T00:26:28+00:00",
+  "updatedAt": "2026-12-08T03:29:58+00:00",
   "ipos": [
     {
       "companyName": "Integris Medtech",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/integris-medtech-ipo",
       "subscriptionUpdatedAt": "2026-12-07T18:56:07",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "INTEGRIS"
     },
     {
       "companyName": "Travelstack Tech",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/travelstack-tech-ipo",
       "subscriptionUpdatedAt": "2026-12-07T18:56:06",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "TRAVELPLUS"
     },
     {
       "companyName": "TMC Transformers",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/tmc-transformers-india-ipo",
       "subscriptionUpdatedAt": "2026-12-07T18:56:09",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "TMCINDIA"
     },
     {
       "companyName": "Gujarat Victory Forgings",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/gujarat-victory-forging-ipo",
       "subscriptionUpdatedAt": "2026-12-07T18:56:08",
       "allotmentDate": "2026-12-10",
-      "expectedListingDate": "2026-12-14"
+      "expectedListingDate": "2026-12-14",
+      "symbol": "GUJVICTORY"
     },
     {
       "companyName": "Shree Balajee Tapes & Packaging",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/shree-balajee-tapes-packaging-ipo",
       "subscriptionUpdatedAt": "2026-12-07T18:56:10",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "SBTAPES"
     },
     {
       "companyName": "Shreyas Fabtech",
@@ -133,7 +138,8 @@
       "sourceUrl": "https://groww.in/ipo/shreyas-fabtech-ipo",
       "subscriptionUpdatedAt": "2026-12-07T18:56:07",
       "allotmentDate": "2026-12-10",
-      "expectedListingDate": "2026-12-14"
+      "expectedListingDate": "2026-12-14",
+      "symbol": "SFABTECH"
     },
     {
       "companyName": "Encube Ethicals",
@@ -155,7 +161,8 @@
       "sourceUrl": "https://groww.in/ipo/encube-ethicals-ipo",
       "subscriptionUpdatedAt": "2026-12-08T00:26:28+00:00",
       "allotmentDate": "2026-12-08",
-      "expectedListingDate": "2026-12-10"
+      "expectedListingDate": "2026-12-10",
+      "symbol": "ENCUBE"
     },
     {
       "companyName": "Vishwas Refoils Consumer",
@@ -177,7 +184,8 @@
       "sourceUrl": "https://groww.in/ipo/vishwas-refoils-consumer-ipo",
       "subscriptionUpdatedAt": "2026-12-08T00:26:28+00:00",
       "allotmentDate": "2026-12-08",
-      "expectedListingDate": "2026-12-10"
+      "expectedListingDate": "2026-12-10",
+      "symbol": "VRCL"
     },
     {
       "companyName": "Monomark Engineering",
