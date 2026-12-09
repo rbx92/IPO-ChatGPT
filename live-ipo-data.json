@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-08T22:17:45+00:00",
+  "updatedAt": "2026-12-09T00:40:40+00:00",
   "ipos": [
     {
       "companyName": "Gujarat Victory Forgings",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/gujarat-victory-forging-ipo",
       "subscriptionUpdatedAt": "2026-12-08T18:56:37",
       "allotmentDate": "2026-12-10",
-      "expectedListingDate": "2026-12-14"
+      "expectedListingDate": "2026-12-14",
+      "symbol": "GUJVICTORY"
     },
     {
       "companyName": "Mehta Hitech Industries",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/mehta-hitech-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-08T18:56:36",
       "allotmentDate": "2026-12-11",
-      "expectedListingDate": "2026-12-15"
+      "expectedListingDate": "2026-12-15",
+      "symbol": "MEHTAHITEC"
     },
     {
       "companyName": "Milestone Gears",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/milestone-gears-ipo",
       "subscriptionUpdatedAt": "2026-12-08T18:56:34",
       "allotmentDate": "2026-12-11",
-      "expectedListingDate": "2026-12-15"
+      "expectedListingDate": "2026-12-15",
+      "symbol": "MILEGEARS"
     },
     {
       "companyName": "Shreyas Fabtech",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/shreyas-fabtech-ipo",
       "subscriptionUpdatedAt": "2026-12-08T18:56:35",
       "allotmentDate": "2026-12-10",
-      "expectedListingDate": "2026-12-14"
+      "expectedListingDate": "2026-12-14",
+      "symbol": "SFABTECH"
     },
     {
       "companyName": "Yogiraj Powertech",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/yogiraj-powertech-ipo",
       "subscriptionUpdatedAt": "2026-12-08T18:56:37",
       "allotmentDate": "2026-12-10",
-      "expectedListingDate": "2026-12-14"
+      "expectedListingDate": "2026-12-14",
+      "symbol": "YOGIRAJ"
     },
     {
       "companyName": "Integris Medtech",
@@ -133,7 +138,8 @@
       "sourceUrl": "https://groww.in/ipo/integris-medtech-ipo",
       "subscriptionUpdatedAt": "2026-12-08T22:17:45+00:00",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "INTEGRIS"
     },
     {
       "companyName": "Travelstack Tech",
@@ -155,7 +161,8 @@
       "sourceUrl": "https://groww.in/ipo/travelstack-tech-ipo",
       "subscriptionUpdatedAt": "2026-12-08T22:17:45+00:00",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "TRAVELPLUS"
     },
     {
       "companyName": "TMC Transformers",
@@ -177,7 +184,8 @@
       "sourceUrl": "https://groww.in/ipo/tmc-transformers-india-ipo",
       "subscriptionUpdatedAt": "2026-12-08T22:17:45+00:00",
       "allotmentDate": "2026-12-09",
-      "expectedListingDate": "2026-12-11"
+      "expectedListingDate": "2026-12-11",
+      "symbol": "TMCINDIA"
     },
     {
       "companyName": "Shree Balajee Tapes & Packaging",
@@ -297,45 +305,49 @@
     {
       "companyName": "Matangi Rubber",
       "currentPrice": null,
-      "listingDate": "03 Dec 2026",
+      "listingDate": "2026-12-08",
       "applicationEnd": "03 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 172.0,
       "priceBand": "₹163 - ₹172",
       "qib": "166.19x",
       "hni": "526.55x",
       "retail": "112.73x",
       "total": "216.68x",
-      "listingGain": null,
+      "listingGain": "0.0%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/matangi-rubber-ipo",
       "subscriptionUpdatedAt": "2026-12-08T08:14:51+00:00",
       "allotmentDate": "2026-12-04",
       "expectedListingDate": "2026-12-08",
-      "symbol": "MATANGI"
+      "symbol": "MATANGI",
+      "listingPrice": 172.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "A J Packaging",
       "currentPrice": null,
-      "listingDate": "03 Dec 2026",
+      "listingDate": "2026-12-08",
       "applicationEnd": "03 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 180.0,
       "priceBand": "₹175 - ₹180",
       "qib": "--",
       "hni": "--",
       "retail": "--",
       "total": "--",
-      "listingGain": null,
+      "listingGain": "11.1%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "symbol": "AJPACK",
-      "subscriptionUpdatedAt": "2026-12-07T08:34:56+00:00"
+      "subscriptionUpdatedAt": "2026-12-07T08:34:56+00:00",
+      "listingPrice": 200.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Airpro Technology",
