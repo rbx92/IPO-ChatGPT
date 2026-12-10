@@ -10152,7 +10152,11 @@
     "expectedListingDate": "2026-12-10",
     "symbol": "ENCUBE",
     "listingPrice": 945.0,
-    "listingPriceBasis": "Groww official listing price"
+    "listingPriceBasis": "Groww official listing price",
+    "currentPrice": 931,
+    "currentGain": "41.7%",
+    "priceUpdatedAt": "2026-12-10T05:00+00:00",
+    "priceSource": "Screener.in"
   },
   {
     "companyName": "Monomark Engineering",
