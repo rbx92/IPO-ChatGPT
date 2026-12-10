@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-10T01:04:27+00:00",
+  "updatedAt": "2026-12-10T01:24:48+00:00",
   "ipos": [
     {
       "companyName": "Mehta Hitech Industries",
@@ -171,7 +171,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/gujarat-victory-forging-ipo",
-      "subscriptionUpdatedAt": "2026-12-10T01:04:27+00:00",
+      "subscriptionUpdatedAt": "2026-12-10T01:24:48+00:00",
       "allotmentDate": "2026-12-10",
       "expectedListingDate": "2026-12-14"
     },
@@ -193,7 +193,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/shreyas-fabtech-ipo",
-      "subscriptionUpdatedAt": "2026-12-10T01:04:27+00:00",
+      "subscriptionUpdatedAt": "2026-12-10T01:24:48+00:00",
       "allotmentDate": "2026-12-10",
       "expectedListingDate": "2026-12-14"
     },
@@ -215,7 +215,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/yogiraj-powertech-ipo",
-      "subscriptionUpdatedAt": "2026-12-10T01:04:27+00:00",
+      "subscriptionUpdatedAt": "2026-12-10T01:24:48+00:00",
       "allotmentDate": "2026-12-10",
       "expectedListingDate": "2026-12-14"
     },
@@ -237,7 +237,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/integris-medtech-ipo",
-      "subscriptionUpdatedAt": "2026-12-10T01:04:27+00:00",
+      "subscriptionUpdatedAt": "2026-12-10T01:24:48+00:00",
       "allotmentDate": "2026-12-09",
       "expectedListingDate": "2026-12-11",
       "symbol": "INTEGRIS"
