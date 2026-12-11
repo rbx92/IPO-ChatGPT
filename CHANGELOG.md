@@ -2,6 +2,11 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 
+## 2.4.1 - 2026-12-11
+- Nightly installs the card-picture browser only when there are new pullback alerts.
+- Nightly saves everything in one commit at the end, so the site republishes once per run.
+- Removed unused dashboard code and an unused import.
+
 ## 2.4.0 - 2026-12-11
 - Dashboard: Buy zone section (00) at the top with every stock in the pullback zone; smaller hero; stat tiles jump to their section.
 - Filters button shows × while open and keeps one label.
