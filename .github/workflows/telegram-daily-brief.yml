@@ -2,21 +2,54 @@ name: Telegram - morning brief (8 AM IST, daily)
 
 # Two sections: pullback signal and anchor lock-in ending within 7 days.
 
+# Started by an outside timer (see docs/outside-timer.md) and by GitHub's own
+# schedule as a backup. Only the first successful run each day sends; the
+# others stop at the duplicate check. Run by hand with "force" to send again.
+
 on:
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Send even if today's brief was already sent"
+        type: boolean
+        default: false
   schedule:
     - cron: "20 2 * * *" # 07:50 IST; GitHub often starts a few minutes late, so it lands around 8
+
+permissions:
+  contents: read
+  actions: read
+
+concurrency:
+  group: morning-brief
+  cancel-in-progress: false
 
 jobs:
   brief:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
+      - name: Stop if today's brief was already sent
+        id: dedupe
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          if [ "$FORCE" = "true" ]; then echo "send=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          since=$(TZ=Asia/Kolkata date +%Y-%m-%dT00:00:00+05:30)
+          n=$(gh api -X GET "repos/$GITHUB_REPOSITORY/actions/workflows/telegram-daily-brief.yml/runs" \
+                -f status=success -f created=">=$since" -f per_page=20 \
+                --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID)] | length")
+          if [ "${n:-0}" -gt 0 ]; then echo "Already sent today; nothing to do."; echo "send=false" >> "$GITHUB_OUTPUT"
+          else echo "send=true" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v7
+        if: steps.dedupe.outputs.send == 'true'
       - uses: actions/setup-python@v7
+        if: steps.dedupe.outputs.send == 'true'
         with:
           python-version: "3.12"
       - name: Send the morning brief
+        if: steps.dedupe.outputs.send == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

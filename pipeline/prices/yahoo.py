@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
 from common.helpers import save_ipos  # noqa: E402
 from common.paths import IPOS as DATA, YAHOO_SYMBOLS as CACHE  # noqa: E402
 from common.rules import normalized_name, qualifies  # noqa: E402
-from prices.screener_history import is_candidate  # noqa: E402
+from common.signals import is_candidate  # noqa: E402
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                          "(KHTML, like Gecko) Chrome/124 Safari/537.36"}

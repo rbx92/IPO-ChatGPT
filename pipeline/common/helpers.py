@@ -50,11 +50,16 @@ def save_ipos(rows):
     """Write ipos.json and the data.js copy the website loads.
 
     Listing dates are always saved as YYYY-MM-DD so every reader parses them the same way.
+    Each row also gets "pullback": the buy-zone signal from common/signals.py, or null.
     """
+    from zoneinfo import ZoneInfo
+    from common.signals import signal  # imported here: signals imports this module
+    today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
     for row in rows:
         day = parse_date(row.get("listingDate"))
         if day:
             row["listingDate"] = day.isoformat()
+        row["pullback"] = signal(row, today)
     IPOS.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     DATA_JS.write_text("window.IPO_DATA = " + json.dumps(rows, ensure_ascii=False, separators=(",", ":")) + ";\n",
                        encoding="utf-8")

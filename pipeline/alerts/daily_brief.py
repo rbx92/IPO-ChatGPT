@@ -19,11 +19,11 @@ from zoneinfo import ZoneInfo
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
-from alerts.telegram import SITE, pullback, send  # noqa: E402
+from alerts.telegram import SITE, send  # noqa: E402
 from common.helpers import parse_date  # noqa: E402
 from common.paths import IPOS  # noqa: E402
 from common.rules import ELIGIBILITY_CONFIG, qualifies  # noqa: E402
-from prices.screener_history import is_candidate  # noqa: E402
+from common.signals import is_candidate, pullback  # noqa: E402
 
 LOCK = ELIGIBILITY_CONFIG["anchor_lock_in"]
 LOCK_WINDOW_DAYS = 7
