@@ -74,11 +74,11 @@ def main():
     rows = json.loads(DATA.read_text(encoding="utf-8"))
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     today = datetime.now(IST).date()
+    today_iso = today.isoformat()
     stamp = datetime.now().astimezone().isoformat(timespec="minutes")
-    today = datetime.now(IST).date().isoformat()
     # Backup only: skip stocks the official exchange close already priced today.
     targets = [r for r in rows if r.get("stockType") == "Mainboard" and qualifies(r)
-               and not str(r.get("priceUpdatedAt", "")).startswith(today)]
+               and not str(r.get("priceUpdatedAt", "")).startswith(today_iso)]
     print(f"Mainboard IPOs to price from Yahoo: {len(targets)}")
     updated, unmatched = 0, []
     try:

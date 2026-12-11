@@ -4,7 +4,7 @@
 Two fixed sections, in this order:
    Pullback signal      listed stocks inside the pullback buy zone
    Anchor lock-in       lock-in tranches ending within 7 days
-   Empty sections show one line. Ends with a summary line and the dashboard link.
+   Empty sections show one line. Opens with the price date (warns when stale). Ends with a summary line and the dashboard link.
 
 Needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID; without them it prints the brief.
 """
@@ -78,6 +78,18 @@ def lock_in_rows(listed_rows, today):
     return sorted(out)
 
 
+def price_line(listed, today):
+    """'Prices: 10 Dec close', with a warning when the nightly update has not caught up."""
+    days = [d for d in (day(r.get("priceDate")) for r in listed) if d]
+    if not days:
+        return "⚠ Price date unknown"
+    latest, expected = max(days), weekdays_back(today, 1)  # brief runs before the market closes
+    line = f"Prices: {latest.strftime('%d %b')} close"
+    if latest < expected:
+        line += f" ⚠ older than the last trading day ({expected.strftime('%d %b')}); the nightly update may be late"
+    return line
+
+
 def build(today):
     listed = [r for r in json.loads(IPOS.read_text(encoding="utf-8")) if qualifies(r)]
     pulls = []
@@ -89,7 +101,7 @@ def build(today):
     pulls.sort(key=lambda x: -x[1][0])
     locks = lock_in_rows(listed, today)
 
-    out = [f"<b>IPO Hub · {today.strftime('%a %d %b %Y')}</b>"]
+    out = [f"<b>IPO Hub · {today.strftime('%a %d %b %Y')}</b>", html.escape(price_line(listed, today))]
 
     out.append("\n<b>1. Pullback signal</b>  (buy zone 15–30% off high)")
     if pulls:

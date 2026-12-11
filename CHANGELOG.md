@@ -2,6 +2,15 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 
+## 2.4.0 - 2026-12-11
+- Dashboard: Buy zone section (00) at the top with every stock in the pullback zone; smaller hero; stat tiles jump to their section.
+- Filters button shows × while open and keeps one label.
+- data.js always loads fresh after an auto-refresh.
+- Morning brief opens with the price date and warns when prices are older than the last trading day.
+- Telegram message when the nightly update or the morning brief fails.
+- Fixed: Yahoo backup crashed on pullback candidates (nightly failed 10 Dec).
+- Fixed: listing dates always saved as YYYY-MM-DD; 6 recent cards showed "Listed" instead of the date.
+
 ## 2.3.0 - 2026-12-11
 - Chittorgarh as backup subscription source after every Groww refresh: newer QIB/NII/Retail/Total figures replace older Groww ones, and open IPOs Groww is missing are added.
 
