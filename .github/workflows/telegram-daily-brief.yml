@@ -1,7 +1,6 @@
 name: Telegram - morning brief (8 AM IST, daily)
 
-# Picture of the Open IPOs section, then the four-section brief:
-# listing today, open now, pullback signal, anchor lock-in ending within 7 days.
+# Two sections: pullback signal and anchor lock-in ending within 7 days.
 
 on:
   workflow_dispatch:
@@ -22,6 +21,5 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          python -m pip install --quiet requests playwright
-          python -m playwright install --with-deps chromium >/dev/null || echo "Browser install failed; text brief only."
+          python -m pip install --quiet requests
           python pipeline/alerts/daily_brief.py
