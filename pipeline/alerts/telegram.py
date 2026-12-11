@@ -119,6 +119,40 @@ def render_cards(names):
     return images
 
 
+def render_section(section_id, width=1320):
+    """PNG of one dashboard section (e.g. 'open') as it looks on the site, or None."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        print("Playwright not installed; no section picture.")
+        return None
+    handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(ROOT))
+    handler.log_message = lambda *a, **k: None
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            page = browser.new_page(viewport={"width": width, "height": 900}, device_scale_factor=2,
+                                    reduced_motion="reduce")
+            page.goto(f"http://127.0.0.1:{server.server_port}/index.html", wait_until="networkidle")
+            page.wait_for_function(f"document.querySelector('#{section_id}Cards .ipo, #{section_id}Cards .empty')")
+            page.evaluate("""() => { for (const s of ['.topbar','.steps']) {
+                const el = document.querySelector(s); if (el) el.style.display = 'none'; } }""")
+            box = page.locator(f"#{section_id}").bounding_box()
+            page.set_viewport_size({"width": width, "height": int(box["y"] + box["height"]) + 60})
+            page.evaluate("document.body.style.padding = '0 0 24px'")
+            page.wait_for_timeout(400)
+            image = page.locator(f"#{section_id}").screenshot(animations="disabled")
+            browser.close()
+            return image
+    except Exception as exc:  # never block the brief on rendering
+        print(f"Section picture failed ({exc}).")
+        return None
+    finally:
+        server.shutdown()
+
+
 def main():
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     rows = json.loads(IPOS.read_text(encoding="utf-8"))

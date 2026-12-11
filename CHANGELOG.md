@@ -2,6 +2,11 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 
+## 2.2.0 - 2026-12-11
+- Dashboard redesigned as a blueprint desk: top bar, headline, today-at-a-glance stats, numbered section tabs, restyled cards and filter drawer. Card content unchanged.
+- Fixed pullback check for listing dates written as '06 Nov 2026'.
+- Morning brief on Telegram, 8 AM IST Mon-Sat: Open IPOs picture plus listing today, open now, pullback signal and anchor lock-in sections.
+
 ## 2.1.0 (17 Nov 2026)
 
 **Dashboard**

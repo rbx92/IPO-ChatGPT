@@ -1,0 +1,27 @@
+name: Telegram - morning brief (8 AM IST, Mon-Sat)
+
+# Picture of the Open IPOs section, then the four-section brief:
+# listing today, open now, pullback signal, anchor lock-in ending within 7 days.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "20 2 * * 1-6" # 07:50 IST; GitHub often starts a few minutes late, so it lands around 8
+
+jobs:
+  brief:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Send the morning brief
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -m pip install --quiet requests playwright
+          python -m playwright install --with-deps chromium >/dev/null || echo "Browser install failed; text brief only."
+          python pipeline/alerts/daily_brief.py
