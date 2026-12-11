@@ -15,6 +15,7 @@ on:
   push:
     paths:
       - "pipeline/groww/subscriptions.py"
+      - "pipeline/groww/chittorgarh.py"
       - ".github/workflows/groww-subscriptions-hourly.yml"
 
 permissions:
@@ -38,6 +39,9 @@ jobs:
         run: python -m pip install --upgrade requests pandas lxml
       - name: Scrape open and upcoming IPOs from Groww
         run: python pipeline/groww/subscriptions.py
+      - name: Backup - newer or missing IPOs from Chittorgarh
+        if: always()
+        run: python pipeline/groww/chittorgarh.py
       - name: Commit refreshed feed
         run: |
           git config user.name "github-actions[bot]"
@@ -52,5 +56,6 @@ jobs:
             git rebase --abort 2>/dev/null || true
             git fetch -q origin main && git reset -q --hard origin/main
             python pipeline/groww/subscriptions.py
+            python pipeline/groww/chittorgarh.py
           done
           exit 1

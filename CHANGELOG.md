@@ -2,6 +2,9 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 
+## 2.3.0 - 2026-12-11
+- Chittorgarh as backup subscription source after every Groww refresh: newer QIB/NII/Retail/Total figures replace older Groww ones, and open IPOs Groww is missing are added.
+
 ## 2.2.0 - 2026-12-11
 - Dashboard redesigned as a blueprint desk: top bar, headline, today-at-a-glance stats, numbered section tabs, restyled cards and filter drawer. Card content unchanged.
 - Fixed pullback check for listing dates written as '06 Nov 2026'.
