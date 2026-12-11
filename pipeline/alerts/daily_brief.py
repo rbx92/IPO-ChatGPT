@@ -6,7 +6,11 @@ Two fixed sections, in this order:
    Anchor lock-in       lock-in tranches ending within 7 days
    Empty sections show one line. Opens with the price date (warns when stale). Ends with a summary line and the dashboard link.
 
+Sent as one picture card (dashboard style) with a short caption. If the picture
+cannot be drawn (no Playwright), the same brief goes out as a text message.
+
 Needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID; without them it prints the brief.
+  --preview FILE   save the picture to FILE instead of sending anything
 """
 import html
 import json
@@ -19,7 +23,8 @@ from zoneinfo import ZoneInfo
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
-from alerts.telegram import SITE, send  # noqa: E402
+from alerts.brief_card import card_html, render_brief  # noqa: E402
+from alerts.telegram import SITE  # noqa: E402
 from common.helpers import parse_date  # noqa: E402
 from common.paths import IPOS  # noqa: E402
 from common.rules import ELIGIBILITY_CONFIG, qualifies  # noqa: E402
@@ -90,7 +95,8 @@ def price_line(listed, today):
     return line
 
 
-def build(today):
+def gather(today):
+    """(listed rows, [(row, pullback)], lock-in rows) for today's brief."""
     listed = [r for r in json.loads(IPOS.read_text(encoding="utf-8")) if qualifies(r)]
     pulls = []
     for r in listed:
@@ -99,7 +105,11 @@ def build(today):
             if p:
                 pulls.append((r, p))
     pulls.sort(key=lambda x: -x[1][0])
-    locks = lock_in_rows(listed, today)
+    return listed, pulls, lock_in_rows(listed, today)
+
+
+def build(today, data=None):
+    listed, pulls, locks = data or gather(today)
 
     out = [f"<b>IPO Hub · {today.strftime('%a %d %b %Y')}</b>", html.escape(price_line(listed, today))]
 
@@ -133,23 +143,43 @@ def build(today):
 def main():
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
-    text = build(today)
+    data = gather(today)
+    text = build(today, data)
+    preview = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
 
-    picture = None  # Open IPOs picture removed at the user's request (Dec 2026)
-    caption = ""
-
+    picture = None
+    if preview or (token and chat):
+        listed, pulls, locks = data
+        price = price_line(listed, today)
+        picture = render_brief(card_html(today, pulls, locks, price, stale="⚠" in price,
+                                         window=LOCK_WINDOW_DAYS, site=SITE))
+    if preview:
+        if not picture:
+            sys.exit("Could not draw the picture.")
+        Path(preview).write_bytes(picture)
+        print(f"Saved {preview}")
+        return
     if not (token and chat):
-        print(("[picture of Open IPOs]\n" if picture else "") + text)
+        print(text)
         return
     if picture:
-        send(token, chat, caption, picture)
-        print("Sent: Open IPOs picture")
+        _, pulls, locks = data
+        caption = (f"<b>IPO Hub · {today.strftime('%a %d %b')}</b>\n"
+                   f"{len(pulls)} in buy zone · {len(locks)} lock-in ending soon\n"
+                   f'<a href="{SITE}">Open the dashboard</a>')
+        r = requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=60,
+                          data={"chat_id": chat, "caption": caption, "parse_mode": "HTML"},
+                          files={"photo": ("brief.png", picture, "image/png")})
+        if r.ok:
+            print("Sent: morning brief picture")
+            return
+        print(f"Picture refused (HTTP {r.status_code} {r.text[:200]}); sending text.")
     r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30,
                       json={"chat_id": chat, "text": text, "parse_mode": "HTML",
                             "disable_web_page_preview": True})
     if not r.ok:
         raise RuntimeError(f"Telegram refused the brief: HTTP {r.status_code} {r.text[:200]}")
-    print("Sent: morning brief")
+    print("Sent: morning brief (text)")
 
 
 if __name__ == "__main__":
