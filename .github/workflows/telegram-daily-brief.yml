@@ -1,6 +1,7 @@
 name: Telegram - morning brief (8 AM IST, daily)
 
-# Two sections: pullback signal and anchor lock-in ending within 7 days.
+# One picture card (text if the picture fails): pullback signal and anchor
+# lock-in ending within 7 days.
 
 # Started by an outside timer (see docs/outside-timer.md) and by GitHub's own
 # schedule as a backup. Only the first successful run each day sends; the
@@ -48,6 +49,12 @@ jobs:
         if: steps.dedupe.outputs.send == 'true'
         with:
           python-version: "3.12"
+      - name: Install the picture renderer (brief falls back to text if this fails)
+        if: steps.dedupe.outputs.send == 'true'
+        continue-on-error: true
+        run: |
+          python -m pip install --quiet playwright
+          python -m playwright install --with-deps chromium
       - name: Send the morning brief
         if: steps.dedupe.outputs.send == 'true'
         env:
