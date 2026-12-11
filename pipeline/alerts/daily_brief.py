@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Morning brief on Telegram, 8:00 AM IST Monday to Saturday.
+"""Morning brief on Telegram, 8:00 AM IST every day.
 
 1. A picture of the dashboard's Open IPOs section (rendered from index.html).
 2. A text brief in four fixed sections, in this order:

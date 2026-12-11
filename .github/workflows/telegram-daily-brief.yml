@@ -1,4 +1,4 @@
-name: Telegram - morning brief (8 AM IST, Mon-Sat)
+name: Telegram - morning brief (8 AM IST, daily)
 
 # Picture of the Open IPOs section, then the four-section brief:
 # listing today, open now, pullback signal, anchor lock-in ending within 7 days.
@@ -6,7 +6,7 @@ name: Telegram - morning brief (8 AM IST, Mon-Sat)
 on:
   workflow_dispatch:
   schedule:
-    - cron: "20 2 * * 1-6" # 07:50 IST; GitHub often starts a few minutes late, so it lands around 8
+    - cron: "20 2 * * *" # 07:50 IST; GitHub often starts a few minutes late, so it lands around 8
 
 jobs:
   brief:
