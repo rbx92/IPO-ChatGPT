@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-11T06:15:03+00:00",
+  "updatedAt": "2026-12-11T07:06:39+00:00",
   "ipos": [
     {
       "companyName": "Incred Holdings",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/incred-holdings-ipo",
       "subscriptionUpdatedAt": "2026-12-11T11:36:14",
       "allotmentDate": "2026-12-14",
-      "expectedListingDate": "2026-12-16"
+      "expectedListingDate": "2026-12-16",
+      "symbol": "INCRDFIN"
     },
     {
       "companyName": "Veritas Finance",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/veritas-finance-ipo",
       "subscriptionUpdatedAt": "2026-12-11T11:36:12",
       "allotmentDate": "2026-12-14",
-      "expectedListingDate": "2026-12-16"
+      "expectedListingDate": "2026-12-16",
+      "symbol": "VERITASFIN"
     },
     {
       "companyName": "Social Worth Technologies (Fibe)",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/social-worth-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-11T11:36:13",
       "allotmentDate": "2026-12-15",
-      "expectedListingDate": "2026-12-17"
+      "expectedListingDate": "2026-12-17",
+      "symbol": "FIBE"
     },
     {
       "companyName": "Lalbaba Engineering",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/lalbaba-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-11T11:36:15",
       "allotmentDate": "2026-12-15",
-      "expectedListingDate": "2026-12-17"
+      "expectedListingDate": "2026-12-17",
+      "symbol": "LALBABA"
     },
     {
       "companyName": "Oravel Stays (OYO)",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/oyo-ipo",
       "subscriptionUpdatedAt": "2026-12-11T11:36:11",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "PRISMOYO"
     },
     {
       "companyName": "Atomberg Technologies",
@@ -133,7 +138,8 @@
       "sourceUrl": "https://groww.in/ipo/atomberg-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-11T11:36:12",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "ATOMBERG"
     },
     {
       "companyName": "Aditya Creative",
@@ -155,7 +161,8 @@
       "sourceUrl": "https://groww.in/ipo/aditya-creative-ornaments-ipo",
       "subscriptionUpdatedAt": "2026-12-11T11:36:15",
       "allotmentDate": "2026-12-14",
-      "expectedListingDate": "2026-12-16"
+      "expectedListingDate": "2026-12-16",
+      "symbol": "ACOL"
     },
     {
       "companyName": "Sobo Films Holding",
@@ -175,7 +182,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-11T11:24:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "SOBO"
     },
     {
       "companyName": "Govindah Nutrition",
@@ -197,7 +205,8 @@
       "sourceUrl": "https://groww.in/ipo/govindah-nutrition-ipo",
       "subscriptionUpdatedAt": "2026-12-11T11:36:14",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "GOVIN"
     },
     {
       "companyName": "Mehta Hitech Industries",
@@ -219,7 +228,8 @@
       "sourceUrl": "https://groww.in/ipo/mehta-hitech-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-11T06:15:03+00:00",
       "allotmentDate": "2026-12-11",
-      "expectedListingDate": "2026-12-15"
+      "expectedListingDate": "2026-12-15",
+      "symbol": "MEHTAHITEC"
     },
     {
       "companyName": "Milestone Gears",
@@ -241,7 +251,8 @@
       "sourceUrl": "https://groww.in/ipo/milestone-gears-ipo",
       "subscriptionUpdatedAt": "2026-12-11T06:15:03+00:00",
       "allotmentDate": "2026-12-11",
-      "expectedListingDate": "2026-12-15"
+      "expectedListingDate": "2026-12-15",
+      "symbol": "MILEGEARS"
     },
     {
       "companyName": "Mother Agri Food",
@@ -263,7 +274,8 @@
       "sourceUrl": "https://groww.in/ipo/mother-agri-food-ipo",
       "subscriptionUpdatedAt": "2026-12-11T06:15:03+00:00",
       "allotmentDate": "2026-12-11",
-      "expectedListingDate": "2026-12-15"
+      "expectedListingDate": "2026-12-15",
+      "symbol": "MOTHERAGRI"
     },
     {
       "companyName": "Gujarat Victory Forgings",
@@ -337,76 +349,82 @@
     {
       "companyName": "Integris Medtech",
       "currentPrice": null,
-      "listingDate": "08 Dec 2026",
+      "listingDate": "2026-12-11",
       "applicationEnd": "08 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 473.0,
       "priceBand": "₹450 - ₹473",
       "qib": "1.53x",
       "hni": "2.72x",
       "retail": "1.82x",
       "total": "1.91x",
-      "listingGain": null,
+      "listingGain": "1.5%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/integris-medtech-ipo",
       "subscriptionUpdatedAt": "2026-12-10T09:43:20+00:00",
       "allotmentDate": "2026-12-09",
       "expectedListingDate": "2026-12-11",
-      "symbol": "INTEGRIS"
+      "symbol": "INTEGRIS",
+      "listingPrice": 480.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Travelstack Tech",
       "currentPrice": null,
-      "listingDate": "08 Dec 2026",
+      "listingDate": "2026-12-11",
       "applicationEnd": "08 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 175.0,
       "priceBand": "₹166 - ₹175",
       "qib": "1.42x",
       "hni": "0.11x",
       "retail": "0.60x",
       "total": "0.92x",
-      "listingGain": null,
+      "listingGain": "-0.6%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/travelstack-tech-ipo",
       "subscriptionUpdatedAt": "2026-12-09T05:50:52+00:00",
       "allotmentDate": "2026-12-09",
       "expectedListingDate": "2026-12-11",
-      "symbol": "TRAVELPLUS"
+      "symbol": "TRAVELPLUS",
+      "listingPrice": 173.9,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "TMC Transformers",
       "currentPrice": null,
-      "listingDate": "08 Dec 2026",
+      "listingDate": "2026-12-11",
       "applicationEnd": "08 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 642.0,
       "priceBand": "₹611 - ₹642",
       "qib": "1.88x",
       "hni": "5.02x",
       "retail": "4.72x",
       "total": "3.25x",
-      "listingGain": null,
+      "listingGain": "9.0%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/tmc-transformers-india-ipo",
       "subscriptionUpdatedAt": "2026-12-09T05:50:52+00:00",
       "allotmentDate": "2026-12-09",
       "expectedListingDate": "2026-12-11",
-      "symbol": "TMCINDIA"
+      "symbol": "TMCINDIA",
+      "listingPrice": 700.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Shree Balajee Tapes & Packaging",
       "currentPrice": null,
-      "listingDate": "08 Dec 2026",
+      "listingDate": "2026-12-11",
       "applicationEnd": "08 Dec 2026",
       "issuePrice": 114.0,
       "priceBand": null,
@@ -414,17 +432,19 @@
       "hni": "0.61x",
       "retail": "4.55x",
       "total": "2.49x",
-      "listingGain": null,
+      "listingGain": "0.0%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/shree-balajee-tapes-packaging-ipo",
       "subscriptionUpdatedAt": "2026-12-09T05:50:52+00:00",
       "allotmentDate": "2026-12-09",
       "expectedListingDate": "2026-12-11",
-      "symbol": "SBTAPES"
+      "symbol": "SBTAPES",
+      "listingPrice": 114.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Encube Ethicals",
