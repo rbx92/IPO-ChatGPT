@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Telegram alert when a stock enters the pullback buy zone.
 
-Same rule as the dashboard's pullback message (eligibility-rules.json,
-pullback_signal): QIB and listing-gain minimums, listed within the day limit,
-15-30% below its highest close so far, and not below its first day's close.
+Rule lives in common/signals.py, the same code that sets the dashboard's
+"pullback" field, so the alert and the card always agree.
 
 One message per stock per high: once alerted, the stock alerts again only
 after it makes a new high and falls back into the zone. Sent alerts are
@@ -30,44 +29,12 @@ from zoneinfo import ZoneInfo
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
-from common.helpers import load_json, parse_date  # noqa: E402
+from common.helpers import load_json  # noqa: E402
 from common.paths import DATA, IPOS, ROOT  # noqa: E402
-from common.rules import ELIGIBILITY_CONFIG  # noqa: E402
-from prices.screener_history import is_candidate  # noqa: E402
+from common.signals import is_candidate, pullback  # noqa: E402
 
 SENT = DATA / "alerts_sent.json"
-RULE = ELIGIBILITY_CONFIG["pullback_signal"]
 SITE = "https://rbx92.github.io/IPO-ChatGPT/"
-
-
-def pullback(row):
-    """(fall %, trading days since peak, peak date, volume note) or None."""
-    h = sorted((e for e in row.get("priceHistory") or [] if e.get("close")), key=lambda e: e["date"])
-    listed = parse_date(str(row.get("listingDate") or "").strip())
-    if len(h) < 2 or not listed:
-        return None
-    if abs((datetime.fromisoformat(h[0]["date"]).date() - listed).days) > 2:
-        return None  # history does not start at listing: first-day close unknown
-    peak = max(range(len(h)), key=lambda i: h[i]["close"])
-    days = len(h) - 1 - peak
-    last = h[-1]["close"]
-    fall = (h[peak]["close"] - last) / h[peak]["close"] * 100
-    if days < 1 or not RULE["min_fall_percent"] <= fall <= RULE["max_fall_percent"]:
-        return None
-    if RULE.get("require_above_listing_day_close") and last < h[0]["close"]:
-        return None
-    down = total = 0
-    for i in range(peak + 1, len(h)):
-        v = h[i].get("volume") or 0
-        total += v
-        if h[i]["close"] < h[i - 1]["close"]:
-            down += v
-    note = ""
-    if total:
-        share = round(down / total * 100)
-        kind = "heavy" if share >= 65 else "light" if share <= 45 else "mixed"
-        note = f"{kind.capitalize()} selling: {share}% of volume since the peak on down days"
-    return fall, days, h[peak]["date"], note
 
 
 def send(token, chat, text, image=None):
@@ -173,7 +140,6 @@ def main():
     preview = "--preview" in sys.argv
     images = render_cards([r["companyName"] for r, *_ in new]) if new else {}
     for row, fall, days, peak_date, note in new:
-        cmp_ = row.get("currentPrice")
         cmp_ = row.get("currentPrice")
         full = (f"{row['companyName']} ({row.get('stockType', '')}) entered the buy zone\n"
                 f"Down {fall:.0f}% from its high over {days} trading day{'s' if days != 1 else ''}"

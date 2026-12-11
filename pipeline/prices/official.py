@@ -197,7 +197,7 @@ def main():
     stamp = now.isoformat(timespec="minutes")
     days = sorted(k for k in closes if not k.startswith("_"))
     updated = 0
-    from prices.screener_history import is_candidate  # noqa: E402
+    from common.signals import is_candidate  # noqa: E402
     for row in targets:
         isin = isin_map.get(row["companyName"])
         if not isin:

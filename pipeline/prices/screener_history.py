@@ -21,7 +21,8 @@ from zoneinfo import ZoneInfo
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
 from common.helpers import number, parse_date, save_ipos  # noqa: E402
 from common.paths import IPOS as DATA, SCREENER_IDS as IDS, SCREENER_MAP as MAP  # noqa: E402
-from common.rules import ELIGIBILITY_CONFIG, multiple_value, percent_value  # noqa: E402
+from common.rules import ELIGIBILITY_CONFIG  # noqa: E402
+from common.signals import is_candidate  # noqa: E402
 from prices.screener_client import BASE, chart_identity, get, is_rate_limit as is_screener_rate_limit, resolve  # noqa: E402
 
 RULE = ELIGIBILITY_CONFIG["pullback_signal"]
@@ -30,18 +31,6 @@ HISTORY_KEYS = ("priceHistory", "priceHistoryUpdatedAt", "priceHistorySource")
 
 def load(path, default):
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else default
-
-
-def is_candidate(row, today):
-    qib = multiple_value(row.get("qib"))
-    gain = percent_value(row.get("listingGain"))
-    listed = parse_date(str(row.get("listingDate") or "").strip())
-    if qib is None or gain is None or listed is None:
-        return False
-    age = (today - listed).days
-    return (qib >= RULE["qib_min_multiple"]
-            and gain >= RULE["listing_gain_min_percent"]
-            and 0 <= age <= RULE["max_days_since_listing"])
 
 
 def closes_since(company_id, listed):

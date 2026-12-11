@@ -9,8 +9,19 @@ name: Nightly data update (listings, prices, pullbacks)
 #   6. Telegram alert for stocks that entered the pullback buy zone
 # Each stage commits on its own, so a later failure never loses earlier work.
 
+# Started by an outside timer (see docs/outside-timer.md) and by GitHub's own
+# schedule as a backup; a second run the same evening only re-checks prices.
+# Also runs when the signal code or the rules change, so the dashboard's
+# stored buy-zone signal is recomputed straight away.
+
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "pipeline/common/signals.py"
+      - "pipeline/common/helpers.py"
+      - "eligibility-rules.json"
   schedule:
     - cron: "10 14 * * 1-5" # 19:40 IST weekdays, after NSE/BSE publish closes (off the busy :00/:30 slots)
 
@@ -68,3 +79,14 @@ jobs:
           python pipeline/alerts/telegram.py
       - if: always()
         run: "bash pipeline/tools/commit_data.sh 'chore: record sent Telegram alerts'"
+      - name: Tell me on Telegram if this run failed
+        if: failure()
+        env:
+          TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          [ -n "$TOKEN" ] && [ -n "$CHAT" ] || exit 0
+          curl -sS -X POST "https://api.telegram.org/bot${TOKEN}/sendMessage" \
+            --data-urlencode "chat_id=${CHAT}" \
+            --data-urlencode "text=⚠ IPO Lens: '${{ github.workflow }}' failed. ${RUN_URL}" >/dev/null || true

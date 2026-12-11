@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
 from common.helpers import save_ipos  # noqa: E402
 from common.paths import IPOS as DATA, YAHOO_SYMBOLS as CACHE  # noqa: E402
 from common.rules import normalized_name, qualifies  # noqa: E402
-from prices.screener_history import is_candidate  # noqa: E402
+from common.signals import is_candidate  # noqa: E402
 
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                          "(KHTML, like Gecko) Chrome/124 Safari/537.36"}
@@ -74,11 +74,11 @@ def main():
     rows = json.loads(DATA.read_text(encoding="utf-8"))
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
     today = datetime.now(IST).date()
+    today_iso = today.isoformat()
     stamp = datetime.now().astimezone().isoformat(timespec="minutes")
-    today = datetime.now(IST).date().isoformat()
     # Backup only: skip stocks the official exchange close already priced today.
     targets = [r for r in rows if r.get("stockType") == "Mainboard" and qualifies(r)
-               and not str(r.get("priceUpdatedAt", "")).startswith(today)]
+               and not str(r.get("priceUpdatedAt", "")).startswith(today_iso)]
     print(f"Mainboard IPOs to price from Yahoo: {len(targets)}")
     updated, unmatched = 0, []
     try:
