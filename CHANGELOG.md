@@ -2,6 +2,9 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 
+## 2.5.0 - 2026-12-11
+- Open IPOs on phones (650 px and narrower): compact list rows grouped by "Closes today" / "Closing later", highest QIB first, with QIB large on the right. Desktop keeps the cards. Rainbow glow and shortlist heart kept.
+
 ## 2.4.1 - 2026-12-11
 - Nightly installs the card-picture browser only when there are new pullback alerts.
 - Nightly saves everything in one commit at the end, so the site republishes once per run.
