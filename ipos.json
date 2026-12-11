@@ -235,7 +235,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "EIMS",
     "isin": "INE0YUW01020",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "VANS Electroengineerings",
@@ -478,7 +479,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "VANS",
     "isin": "INE2SO401011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Acme Universal Safezone 9",
@@ -497,7 +499,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "ACMEUNIV",
     "isin": "INE1KUL01020",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Roopa Screen",
@@ -755,7 +758,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ROOPA",
     "isin": "INE2BTZ01011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Robokidz Eduventures",
@@ -1028,7 +1032,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ROBOKIDZ",
     "isin": "INE1W8R01018",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "SpectraA Technology Solutions",
@@ -1295,7 +1300,8 @@
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "isin": "INE0GAN01010",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Maharaja Speedex",
@@ -1313,7 +1319,8 @@
     "isin": "INE0SVD01012",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Amtech Esters",
@@ -1332,7 +1339,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "AMTECH",
     "isin": "INE0RMA01019",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Qualiance International",
@@ -1640,7 +1648,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "QUALIANCE",
     "isin": "INE1XJ401012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Ashutosh Fibre",
@@ -1968,7 +1977,8 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Shanti Inorganics",
@@ -2296,7 +2306,8 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Kwick Forensic Solutions",
@@ -2648,7 +2659,8 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Technocrats Plasma Systems",
@@ -2666,7 +2678,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19QK01022",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Credent Connect N Care",
@@ -2685,7 +2698,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "CREDENT",
     "isin": "INE1KPX01025",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "LAPL Automotive",
@@ -2704,7 +2718,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "LAPL",
     "isin": "INE0X9I01023",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "G V Electricals",
@@ -2723,7 +2738,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "GVELECTRIC",
     "isin": "INE1ZGR01024",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Aegeus Technologies",
@@ -2742,7 +2758,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "AEGEUS",
     "isin": "INE0WR901013",
-    "priceDate": "2026-12-07"
+    "priceDate": "2026-12-07",
+    "pullback": null
   },
   {
     "companyName": "Anawil Wire Engineering",
@@ -2760,7 +2777,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1J5V01013",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Poojaa Precision Engg",
@@ -2778,7 +2796,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE288301026",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Shree Balaji Mala Textiles",
@@ -2796,7 +2815,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1N3Y01016",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Millworks Technologies",
@@ -2814,7 +2834,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SRC01010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Devson Catalyst",
@@ -2832,7 +2853,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2KRP01017",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "IC Electricals Company",
@@ -2850,7 +2872,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XE501015",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Kratikal Tech",
@@ -2868,7 +2891,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1L0M01019",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Avience Biomedicals",
@@ -2886,7 +2910,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9I01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Horizon Reclaim",
@@ -2904,7 +2929,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SEO01013",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Susan Electricals",
@@ -2922,7 +2948,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2L0V01019",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Merritronix",
@@ -2940,7 +2967,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1RQS01010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Q-Line Biotech",
@@ -2958,7 +2986,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1G2W01011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Vegorama Punjabi Angithi",
@@ -2976,7 +3005,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1L3801017",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Goldline Pharmaceutical",
@@ -2994,7 +3024,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CLW01015",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Recode Studios",
@@ -3012,7 +3043,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2B6701015",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Adisoft Technologies",
@@ -3030,7 +3062,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE20PL01012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Apsis Aerocom",
@@ -3048,7 +3081,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1OOJ01011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Msafe Equipments",
@@ -3066,7 +3100,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2B5L01011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "KRM Ayurveda",
@@ -3084,7 +3119,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1MTV01019",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Avana Electrosystems",
@@ -3102,7 +3138,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1KU201016",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Defrail Technologies",
@@ -3120,7 +3157,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZE201010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "E to E Transportation",
@@ -3138,7 +3176,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CEJ01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Orient Cables",
@@ -3391,7 +3430,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ORIENTCABL",
     "isin": "INE0J1N01028",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Moneyview",
@@ -3649,7 +3689,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "MONEYVIEW",
     "isin": "INE0PTN01011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Adroit Industries",
@@ -3912,7 +3953,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ADROITIND",
     "isin": "INE505M01015",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "SS Retail",
@@ -4200,7 +4242,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "SSRETAIL",
     "isin": "INE1EQW01028",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Jindal Supreme",
@@ -4488,7 +4531,14 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "JSIPL",
     "isin": "INE1DLO01028",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": {
+      "fall": 17.1,
+      "days": 43,
+      "peakDate": "2026-10-07",
+      "note": "Heavy selling: 85% of volume since the peak on down days",
+      "asOf": "2026-12-11"
+    }
   },
   {
     "companyName": "Rentomojo",
@@ -4507,7 +4557,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "RENTOMOJO",
     "isin": "INE08T701025",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Steamhouse",
@@ -4525,7 +4576,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0FRO01022",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Lcc Projects",
@@ -4833,7 +4885,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "LCCPROJECT",
     "isin": "INE1FPN01026",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Karamtara Engineering",
@@ -5141,7 +5194,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "KARAMTARA",
     "isin": "INE590T01012",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Pranav Constructions",
@@ -5459,7 +5513,8 @@
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "PRANAV",
     "isin": "INE0H4201019",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Deepa Jewellers",
@@ -5478,7 +5533,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "DEEPA",
     "isin": "INE1M2N01020",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Priority Jewels",
@@ -5497,7 +5553,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "PRIORITY",
     "isin": "INE15EH01014",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "ESDS Software Solution",
@@ -5845,7 +5902,8 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Lumino Industries",
@@ -6198,7 +6256,8 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "HyTech Engineers",
@@ -6216,7 +6275,8 @@
     "isin": "INE0LEG01024",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Augmont Enterprises",
@@ -6235,7 +6295,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "AUGMONT",
     "isin": "INE16W401027",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Tempsens Instruments",
@@ -6254,7 +6315,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "TEMPSENS",
     "isin": "INE1KZI01025",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Gaja Alternative Asset",
@@ -6272,7 +6334,8 @@
     "isin": "INE18UN01038",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Lalithaa Jewellery Mart",
@@ -6291,7 +6354,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "LALITHAA",
     "isin": "INE0K9O01026",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Shiprocket",
@@ -6310,7 +6374,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "SHIPROCKET",
     "isin": "INE0FOO01011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Behari Lal Engineering",
@@ -6329,7 +6394,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "BLEL",
     "isin": "INE1EEM01017",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Milky Mist Dairy Food",
@@ -6348,7 +6414,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "MILKYMIST",
     "isin": "INE00IT01020",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Dhoot Transmission",
@@ -6367,7 +6434,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "DHOOTTRANS",
     "isin": "INE01NH01023",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Molbio Diagnostics",
@@ -6386,7 +6454,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "MOLBIO",
     "isin": "INE869T01028",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Technocraft Ventures",
@@ -6405,7 +6474,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "TECHNOCRAF",
     "isin": "INE1D0W01018",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Ardee Industries",
@@ -6424,7 +6494,8 @@
     "priceSource": "NSE/BSE official close",
     "symbol": "ARDEE",
     "isin": "INE0XNF01022",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "MV Electrosystems",
@@ -6442,7 +6513,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OWZ01020",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "IndoMIM",
@@ -6460,7 +6532,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE084101034",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Caliber Mining and Logistics",
@@ -6478,7 +6551,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11XY01018",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Laser Power and Infra",
@@ -6496,7 +6570,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE17IR01028",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Kusumgar",
@@ -6514,7 +6589,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ISX01025",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Advit Jewels",
@@ -6532,7 +6608,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SJO01012",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "CMR Green Technologies",
@@ -6550,7 +6627,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00WV01027",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Bharat Coking Coal",
@@ -6568,7 +6646,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE05XR01022",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Dhara Rail Projects",
@@ -6586,7 +6665,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2HJL01019",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Shyam Dhani Industries",
@@ -6604,7 +6684,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CRP01016",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Exim Routes",
@@ -6622,7 +6703,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19I001020",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "HRS Aluglaze",
@@ -6640,7 +6722,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1E1V01017",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "K V Toys",
@@ -6658,7 +6741,8 @@
     "isin": "INE1IE301018",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Luxury Time",
@@ -6676,7 +6760,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CJB01013",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Ravelcare",
@@ -6694,7 +6779,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W4D01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Exato Technologies",
@@ -6712,7 +6798,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1E4401010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Gallard Steel",
@@ -6730,7 +6817,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BUQ01012",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Workmates Core2Cloud Solution",
@@ -6748,7 +6836,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1I1301016",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Sheel Biotech",
@@ -6766,7 +6855,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YJV01017",
-    "priceDate": "2026-12-04"
+    "priceDate": "2026-12-04",
+    "pullback": null
   },
   {
     "companyName": "Infinity Infoway",
@@ -6784,7 +6874,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE16XA01017",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Suba Hotels",
@@ -6802,7 +6893,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RYR01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Chatterbox Technologies",
@@ -6820,7 +6912,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1B4801017",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "TechD Cybersecurity",
@@ -6838,7 +6931,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0Y5H01014",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "L T Elevator",
@@ -6856,7 +6950,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TJ801010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Airfloa Rail Technology",
@@ -6874,7 +6969,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XBS01012",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Karbonsteel Engineering",
@@ -6892,7 +6988,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V8A01016",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Austere Systems",
@@ -6910,7 +7007,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE104201012",
-    "priceDate": "2026-12-07"
+    "priceDate": "2026-12-07",
+    "pullback": null
   },
   {
     "companyName": "Optivalue Tek Consulting",
@@ -6928,7 +7026,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE15B101011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Goel Construction Company",
@@ -6946,7 +7045,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZOM01013",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Sattva Engineering",
@@ -6964,7 +7064,8 @@
     "isin": "INE14DW01018",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-08",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Current Infraprojects",
@@ -6982,7 +7083,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CRQ01014",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Anondita Medicare",
@@ -7000,7 +7102,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VTV01012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "BLT Logistics",
@@ -7018,7 +7121,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W4K01013",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Flysbs Aviation",
@@ -7036,7 +7140,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VCK01011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Cash Ur Drive Marketing",
@@ -7054,7 +7159,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WL201014",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Shree Refrigerations",
@@ -7072,7 +7178,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0FMZ01045",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Patel Chem Specialities",
@@ -7090,7 +7197,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE161701011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Monarch Surveyors",
@@ -7108,7 +7216,8 @@
     "isin": "INE0V0L01028",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Spunweb Nonwoven",
@@ -7126,7 +7235,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19QH01010",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "GLEN Industries",
@@ -7144,7 +7254,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0UMC01019",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Meta Infotech",
@@ -7162,7 +7273,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE162901016",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Cryogenic OGS",
@@ -7180,7 +7292,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TL001013",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Adcounty Media",
@@ -7198,7 +7311,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W1601012",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Neetu Yoshi",
@@ -7216,7 +7330,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0UZO01024",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Ace Alpha Tech",
@@ -7234,7 +7349,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0S9X01011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Suntech Infra Solutions",
@@ -7252,7 +7368,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SGZ01016",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Mayasheel Ventures",
@@ -7270,7 +7387,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZTO01018",
-    "priceDate": "2026-12-08"
+    "priceDate": "2026-12-08",
+    "pullback": null
   },
   {
     "companyName": "Influx Healthtech",
@@ -7288,7 +7406,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MYZ01012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Eppeltone Engineers",
@@ -7306,7 +7425,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11HF01010",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Patil Automation",
@@ -7324,7 +7444,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE17GV01016",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Monolithisch India",
@@ -7342,7 +7463,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1DV401010",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Sacheerome",
@@ -7360,7 +7482,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1ARD01016",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Virtual Galaxy Infotech",
@@ -7378,7 +7501,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VRH01015",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Srigee DLM",
@@ -7396,7 +7520,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RJ901010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Tankup Engineers",
@@ -7414,7 +7539,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0Z7N01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Shri Ahimsa Naturals",
@@ -7432,7 +7558,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0DM401012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Chamunda Electrical",
@@ -7450,7 +7577,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11HG01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "EMA Partners India Ltd.",
@@ -7468,7 +7596,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZOL01023",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Rikhav Securities Ltd.",
@@ -7486,7 +7615,8 @@
     "isin": "INE0CFH01028",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Kabra Jewels",
@@ -7504,7 +7634,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XOW01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Sat Kartar Shopping",
@@ -7522,7 +7653,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0NB801022",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Delta Autocorp",
@@ -7540,7 +7672,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XRN01019",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Fabtech Technologies Cleanrooms Ltd.",
@@ -7558,7 +7691,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0HF201011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Parmeshwar Metal Ltd.",
@@ -7576,7 +7710,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0QQJ01021",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Leo Dryfruits & Spices Trading Ltd.",
@@ -7594,7 +7729,8 @@
     "isin": "INE0RH001011",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Anya Polytech Fertilizers",
@@ -7612,7 +7748,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SI601032",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "ICICI Prudential Asset",
@@ -7630,7 +7767,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE346A01027",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Corona Remedies",
@@ -7648,7 +7786,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE02ZQ01018",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Meesho",
@@ -7666,7 +7805,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VDM01015",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Sudeep Pharma",
@@ -7684,7 +7824,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0QPI01025",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Tenneco Clean Air",
@@ -7702,7 +7843,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19RI01016",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Rubicon Research",
@@ -7720,7 +7862,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE506V01022",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "LG Electronics",
@@ -7738,7 +7881,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE324D01010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Urban Company",
@@ -7756,7 +7900,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0CAZ01013",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Patel Retail",
@@ -7774,7 +7919,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R8B01010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Regaal Resources",
@@ -7792,7 +7938,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MHO01029",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Highway Infrastructure",
@@ -7810,7 +7957,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00RL01028",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Sri Lotus Developers",
@@ -7828,7 +7976,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9Q01010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Aditya Infotech",
@@ -7846,7 +7995,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE819V01029",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "GNG Electronics",
@@ -7864,7 +8014,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE18JU01028",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Anthem Biosciences",
@@ -7882,7 +8033,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0CZ201020",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Sambhv Steel Tubes",
@@ -7900,7 +8052,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE12NJ01018",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Globe Civil Projects",
@@ -7918,7 +8071,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V3U01015",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Ellenbarrie Industrial Gases",
@@ -7936,7 +8090,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE236E01022",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Stallion India Fluorochemicals Ltd.",
@@ -7954,7 +8109,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RYC01010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Laxmi Dental",
@@ -7972,7 +8128,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WO601020",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Quadrant Future Tek",
@@ -7990,7 +8147,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LRY01011",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Standard Glass Lining",
@@ -8008,7 +8166,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0M4D01010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Indo Farm Equipment",
@@ -8026,7 +8185,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE622H01018",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Identical Brains Studios Ltd.",
@@ -8044,7 +8204,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TD101011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Yash Highvoltage Ltd.",
@@ -8062,7 +8223,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00GK01023",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Purple United Sales Ltd.",
@@ -8080,7 +8242,8 @@
     "isin": "INE0P5R01014",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Jungle Camps India Ltd.",
@@ -8098,7 +8261,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WCH01015",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Toss The Coin Ltd.",
@@ -8116,7 +8280,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XAY01012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Dhanlaxmi Crop Science Ltd.",
@@ -8134,7 +8299,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9V01010",
-    "priceDate": "2026-12-08"
+    "priceDate": "2026-12-08",
+    "pullback": null
   },
   {
     "companyName": "Emerald Tyre Manufacturers Ltd.",
@@ -8152,7 +8318,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RHD01013",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Nisus Finance Services Co Ltd.",
@@ -8170,7 +8337,8 @@
     "isin": "INE0DQN01013",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Ganesh Infraworld Ltd.",
@@ -8188,7 +8356,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TVT01024",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Apex Ecotech Ltd.",
@@ -8206,7 +8375,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0T4V01015",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Rajputana Biodiesel Ltd.",
@@ -8224,7 +8394,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VHU01019",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "C2C Advanced Systems Ltd.",
@@ -8242,7 +8413,8 @@
     "isin": "INE0U7V01015",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Rajesh Power Services Ltd.",
@@ -8260,7 +8432,8 @@
     "isin": "INE0VN801010",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Danish Power Ltd.",
@@ -8278,7 +8451,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YU901016",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Freshara Agro Exports Ltd.",
@@ -8296,7 +8470,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SFW01015",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Lakshya Powertech Ltd.",
@@ -8314,7 +8489,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VZS01015",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Shiv Texchem Ltd.",
@@ -8332,7 +8508,8 @@
     "isin": "INE0YRO01015",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Divyadhan Recycling Industries Ltd.",
@@ -8350,7 +8527,8 @@
     "isin": "INE0QYI01019",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-02",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Sahasra Electronic Solutions Ltd.",
@@ -8368,7 +8546,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RBQ01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Techera Engineering India Ltd.",
@@ -8386,7 +8565,8 @@
     "isin": "INE0JQS01019",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Thinking Hats Entertainment Solutions Ltd.",
@@ -8404,7 +8584,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SHE01019",
-    "priceDate": "2026-12-04"
+    "priceDate": "2026-12-04",
+    "pullback": null
   },
   {
     "companyName": "WOL 3D India Ltd.",
@@ -8422,7 +8603,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OO201011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Rappid Valves (India) Ltd.",
@@ -8440,7 +8622,8 @@
     "isin": "INE0MVO01012",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Paramount Speciality Forgings Ltd.",
@@ -8458,7 +8641,8 @@
     "isin": "INE0Q6001012",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Envirotech Systems Ltd.",
@@ -8476,7 +8660,8 @@
     "isin": "INE0SUH01015",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Osel Devcies Ltd.",
@@ -8494,7 +8679,8 @@
     "isin": "INE0RMF01018",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Shubhshree Biofuels Energy Ltd.",
@@ -8512,7 +8698,8 @@
     "isin": "INE0UL701015",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "My Mudra Fincorp",
@@ -8530,7 +8717,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RVQ01016",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Namo eWaste Management Ltd.",
@@ -8548,7 +8736,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE08NZ01012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Mach Conferences and Events Ltd.",
@@ -8566,7 +8755,8 @@
     "isin": "INE0UYT01018",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Aeron Composite",
@@ -8584,7 +8774,8 @@
     "isin": "INE0WL801011",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Jay Bee Laminations Ltd.",
@@ -8602,7 +8793,8 @@
     "isin": "INE0SMY01017",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Indian Phosphate Ltd.",
@@ -8620,7 +8812,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0DHF01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Brace Port Logistics",
@@ -8638,7 +8831,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R4Z01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Forcas Studio",
@@ -8656,7 +8850,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U2501017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Positron Energy",
@@ -8674,7 +8869,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0S3H01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Sunlite Recycling",
@@ -8692,7 +8888,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U2N01013",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Aesthetik Engineers",
@@ -8710,7 +8907,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TSF01011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Picturepost Studios",
@@ -8728,7 +8926,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YAL01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Afcom Holdings",
@@ -8746,7 +8945,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OXY01013",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Dhariwalcorp",
@@ -8765,7 +8965,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YRN01025",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Ashapura Logistics",
@@ -8783,7 +8984,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LAA01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Bulkcorp Intl",
@@ -8801,7 +9003,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SZ301012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Rajputana Industries",
@@ -8819,7 +9022,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0PCU01012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Sathlokhar Synergys",
@@ -8837,7 +9041,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RFP01011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "S A Tech Software",
@@ -8855,7 +9060,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BSN01013",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Trom Industries",
@@ -8873,7 +9079,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SYV01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Aprameya Engineering",
@@ -8891,7 +9098,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LQG01010",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Manglam Infra",
@@ -8909,7 +9117,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R3101011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Chetana Education",
@@ -8927,7 +9136,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U1T01012",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "VVIP Infratech",
@@ -8945,7 +9155,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MNP01016",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "V L Infraprojects",
@@ -8963,7 +9174,8 @@
     "isin": "INE0QXL01015",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "RNFI Services",
@@ -8981,7 +9193,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SA001017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Kataria Industries",
@@ -8999,7 +9212,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SVY01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Macobs Technologies",
@@ -9017,7 +9231,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R0J01010",
-    "priceDate": "2026-12-04"
+    "priceDate": "2026-12-04",
+    "pullback": null
   },
   {
     "companyName": "Aelea Commodities",
@@ -9035,7 +9250,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0T3401029",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Sati Poly Plast",
@@ -9053,7 +9269,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RPM01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Prizor Viztech",
@@ -9071,7 +9288,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9N01017",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Sahaj Solar",
@@ -9089,7 +9307,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0P4701011",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Effwa Infra & Research",
@@ -9107,7 +9326,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U9101019",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Ganesh Green Bharat",
@@ -9125,7 +9345,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R8C01018",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Ambey Laboratories",
@@ -9139,7 +9360,8 @@
     "total": "148.9x",
     "listingGain": "25.00%",
     "currentGain": "-61.60%",
-    "stockType": "SME"
+    "stockType": "SME",
+    "pullback": null
   },
   {
     "companyName": "Nephro Care",
@@ -9157,7 +9379,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SUN01013",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Divine Power Energy",
@@ -9175,7 +9398,8 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SCO01019",
-    "priceDate": "2026-12-09"
+    "priceDate": "2026-12-09",
+    "pullback": null
   },
   {
     "companyName": "Petro Carbon",
@@ -9193,11 +9417,12 @@
     "isin": "INE998U01015",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-09",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Maxwell Engineering",
-    "listingDate": "06 Nov 2026",
+    "listingDate": "2026-11-06",
     "applicationEnd": "03 Nov 2026",
     "issuePrice": 158.0,
     "priceBand": "₹150 - ₹158",
@@ -9326,11 +9551,12 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Johnsoncab Electricals",
-    "listingDate": "06 Nov 2026",
+    "listingDate": "2026-11-06",
     "applicationEnd": "03 Nov 2026",
     "issuePrice": 200.0,
     "priceBand": "₹190 - ₹200",
@@ -9355,11 +9581,12 @@
     "currentGain": "31.8%",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "HGS India",
-    "listingDate": "06 Nov 2026",
+    "listingDate": "2026-11-06",
     "applicationEnd": "03 Nov 2026",
     "issuePrice": 120.0,
     "priceBand": "₹114 - ₹120",
@@ -9488,11 +9715,18 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": {
+      "fall": 24.5,
+      "days": 14,
+      "peakDate": "2026-11-16",
+      "note": "Mixed selling: 51% of volume since the peak on down days",
+      "asOf": "2026-12-11"
+    }
   },
   {
     "companyName": "BLS Polymers",
-    "listingDate": "03 Nov 2026",
+    "listingDate": "2026-11-03",
     "applicationEnd": "29 Oct 2026",
     "issuePrice": 150.0,
     "priceBand": "₹142 - ₹150",
@@ -9651,11 +9885,12 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Jio Platforms",
-    "listingDate": "28 Oct 2026",
+    "listingDate": "2026-10-28",
     "applicationEnd": "23 Oct 2026",
     "issuePrice": 1119.0,
     "priceBand": "₹1065 - ₹1119",
@@ -9680,11 +9915,12 @@
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BJO01010",
-    "priceDate": "2026-12-10"
+    "priceDate": "2026-12-10",
+    "pullback": null
   },
   {
     "companyName": "Tonbo Imaging",
-    "listingDate": "23 Oct 2026",
+    "listingDate": "2026-10-23",
     "applicationEnd": "19 Oct 2026",
     "issuePrice": 700.0,
     "qib": "293.56x",
@@ -9875,7 +10111,8 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Encube Ethicals",
@@ -9913,7 +10150,8 @@
       }
     ],
     "priceHistoryUpdatedAt": "2026-12-11T07:06:43+00:00",
-    "priceHistorySource": "NSE/BSE official close"
+    "priceHistorySource": "NSE/BSE official close",
+    "pullback": null
   },
   {
     "companyName": "Monomark Engineering",
@@ -9942,6 +10180,7 @@
     "currentGain": "23.7%",
     "priceUpdatedAt": "2026-12-11T12:36+05:30",
     "priceDate": "2026-12-10",
-    "priceSource": "NSE/BSE official close"
+    "priceSource": "NSE/BSE official close",
+    "pullback": null
   }
 ]
