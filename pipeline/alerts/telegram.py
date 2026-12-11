@@ -15,6 +15,7 @@ back to a text message.
 Needs repository secrets TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID; without
 them it prints what it would send and exits quietly.
 --preview sends the current zone stocks without recording them (for testing).
+--count-new prints how many new alerts there are and sends nothing.
 """
 import functools
 import http.server
@@ -136,6 +137,10 @@ def main():
         if sent.get(row["companyName"]) == peak_date and "--preview" not in sys.argv:
             continue  # already alerted for this high
         new.append((row, fall, days, peak_date, note))
+
+    if "--count-new" in sys.argv:  # used by the nightly job to skip the browser install
+        print(len(new))
+        return
 
     preview = "--preview" in sys.argv
     images = render_cards([r["companyName"] for r, *_ in new]) if new else {}

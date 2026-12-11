@@ -7,7 +7,6 @@ handled separately by the nightly price steps in pipeline/prices/.
 import json
 import os
 import re
-import sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from io import StringIO
