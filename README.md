@@ -1,6 +1,6 @@
 # IPO Lens: Indian IPO dashboard
 
-Version 2.4.1 (see `CHANGELOG.md`). Live at https://rbx92.github.io/IPO-ChatGPT/
+Version 2.5.0 (see `CHANGELOG.md`). Live at https://rbx92.github.io/IPO-ChatGPT/
 
 A static dashboard on GitHub Pages. GitHub Actions update the data; the page
 refreshes itself every 15 minutes.

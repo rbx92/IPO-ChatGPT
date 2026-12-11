@@ -13,6 +13,7 @@ on:
     - cron: "30,35,40,45,50,55 10 * * 1-5"
     - cron: "0,5,10,15,20,25 11 * * 1-5"
   push:
+    branches: [main] # data jobs only save to main; on other branches they fail to push
     paths:
       - "pipeline/groww/subscriptions.py"
       - "pipeline/groww/chittorgarh.py"
