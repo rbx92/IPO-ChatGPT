@@ -10,6 +10,9 @@ Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 - Telegram message when the nightly update or the morning brief fails.
 - Fixed: Yahoo backup crashed on pullback candidates (nightly failed 10 Dec).
 - Fixed: listing dates always saved as YYYY-MM-DD; 6 recent cards showed "Listed" instead of the date.
+- Pullback signal worked out once (pipeline/common/signals.py) and stored on each row; dashboard, alerts and brief read the same answer. Nightly reruns when the rule changes.
+- Preset chips (Any, 10x, 50x, 100x, 200x) under the subscription sliders.
+- Outside timer support (docs/outside-timer.md); the morning brief sends only once a day however many times it starts.
 
 ## 2.3.0 - 2026-12-11
 - Chittorgarh as backup subscription source after every Groww refresh: newer QIB/NII/Retail/Total figures replace older Groww ones, and open IPOs Groww is missing are added.
