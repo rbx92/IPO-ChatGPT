@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-12T06:47:44+00:00",
+  "updatedAt": "2026-12-12T07:03:00+00:00",
   "ipos": [
     {
       "companyName": "Social Worth Technologies (Fibe)",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/social-worth-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-11T18:56:26",
       "allotmentDate": "2026-12-15",
-      "expectedListingDate": "2026-12-17"
+      "expectedListingDate": "2026-12-17",
+      "symbol": "FIBE"
     },
     {
       "companyName": "Lalbaba Engineering",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/lalbaba-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-11T18:56:27",
       "allotmentDate": "2026-12-15",
-      "expectedListingDate": "2026-12-17"
+      "expectedListingDate": "2026-12-17",
+      "symbol": "LALBABA"
     },
     {
       "companyName": "Oravel Stays (OYO)",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/oyo-ipo",
       "subscriptionUpdatedAt": "2026-12-11T18:56:24",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "PRISMOYO"
     },
     {
       "companyName": "Atomberg Technologies",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/atomberg-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-11T18:56:25",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "ATOMBERG"
     },
     {
       "companyName": "Govindah Nutrition",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/govindah-nutrition-ipo",
       "subscriptionUpdatedAt": "2026-12-11T18:56:27",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "GOVIN"
     },
     {
       "companyName": "Incred Holdings",
