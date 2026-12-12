@@ -4,6 +4,7 @@ card_html() builds the page; render_brief() turns it into a PNG with Playwright
 (None when Playwright or the browser is missing, so the brief falls back to text).
 """
 import html
+import io
 from collections import defaultdict
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700"
@@ -146,6 +147,23 @@ def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=Fal
 <div class="sec"><div class="sh"><i>04</i><h2>Anchor lock-in</h2><small>ending within {window} days</small></div>{lock_html}</div>
 <div class="foot"><span>{_e(host)}</span><span>08:00 IST</span></div>
 </div></div></body></html>"""
+
+
+def bundle_pdf(images):
+    """One PDF with a page per PNG, in order; None if it cannot be made."""
+    try:
+        from PIL import Image
+    except ImportError:
+        print("Pillow not installed; sending the brief as text.")
+        return None
+    try:
+        pages = [Image.open(io.BytesIO(b)).convert("RGB") for b in images]
+        out = io.BytesIO()
+        pages[0].save(out, format="PDF", save_all=True, append_images=pages[1:], resolution=200)
+        return out.getvalue()
+    except Exception as exc:  # never block the brief on the PDF
+        print(f"PDF failed ({exc}); sending text.")
+        return None
 
 
 def render_brief(page_html):

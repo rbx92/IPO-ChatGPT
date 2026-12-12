@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Morning brief on Telegram, 8:00 AM IST every day.
 
+Sent as one PDF document, one page per picture, in this order:
 1. A picture of the dashboard's Open IPOs section (skipped when nothing is open).
 2. One picture card (dashboard style) in four fixed sections, in this order:
    01 Listing today     qualifying IPOs (QIB >= rule minimum) listing today
@@ -11,7 +12,7 @@
    If the card cannot be drawn (no Playwright), the same brief goes out as a text message.
 
 Needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID; without them it prints the brief.
-  --preview FILE   save the card to FILE (and the Open IPOs picture beside it as FILE-open.png); sends nothing
+  --preview FILE   save the PDF to FILE; sends nothing
   --no-picture     skip the Open IPOs picture
 """
 import html
@@ -25,8 +26,8 @@ from zoneinfo import ZoneInfo
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
-from alerts.brief_card import card_html, render_brief  # noqa: E402
-from alerts.telegram import SITE, render_section  # noqa: E402
+from alerts.brief_card import bundle_pdf, card_html, render_brief  # noqa: E402
+from alerts.telegram import SITE, render_cards, render_section  # noqa: E402
 from common.helpers import parse_date  # noqa: E402
 from common.paths import FEED, IPOS  # noqa: E402
 from common.rules import ELIGIBILITY_CONFIG, is_excluded_company, multiple_value, qualifies  # noqa: E402
@@ -190,10 +191,10 @@ def card_items(today, d):
     return listing, opened
 
 
-def send_photo(token, chat, image, caption, name):
-    return requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=60,
+def send_document(token, chat, pdf, caption, name):
+    return requests.post(f"https://api.telegram.org/bot{token}/sendDocument", timeout=90,
                          data={"chat_id": chat, "caption": caption, "parse_mode": "HTML"},
-                         files={"photo": (name, image, "image/png")})
+                         files={"document": (name, pdf, "application/pdf")})
 
 
 def main():
@@ -203,47 +204,44 @@ def main():
     text = build(today, d)
     preview = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
     sending = bool(token and chat)
-
-    open_pic = None
-    if d["open"] and "--no-picture" not in sys.argv and (preview or sending):
-        open_pic = render_section("open")
-
-    card = None
-    if preview or sending:
-        price = price_line(d["listed"], today)
-        listing, opened = card_items(today, d)
-        card = render_brief(card_html(today, listing, opened, d["pulls"], d["locks"], price,
-                                      qib_min=QIB_MIN, stale="⚠" in price,
-                                      window=LOCK_WINDOW_DAYS, site=SITE))
-    if preview:
-        if not card:
-            sys.exit("Could not draw the card.")
-        path = Path(preview)
-        path.write_bytes(card)
-        print(f"Saved {path}")
-        if open_pic:
-            open_path = path.with_name(path.stem + "-open.png")
-            open_path.write_bytes(open_pic)
-            print(f"Saved {open_path}")
-        return
-    if not sending:
+    if not (preview or sending):
         print(text)
         return
 
-    caption_open = f"Open IPOs today · {today.strftime('%d %b')}"
-    if open_pic:
-        r = send_photo(token, chat, open_pic, caption_open, "open.png")
-        print("Sent: Open IPOs picture" if r.ok else f"Open IPOs picture refused (HTTP {r.status_code}); continuing.")
-
+    # One PDF, one page per picture, in this order: Open IPOs, brief card, each pullback stock.
+    pages = []
+    if d["open"] and "--no-picture" not in sys.argv:
+        open_pic = render_section("open")
+        if open_pic:
+            pages.append(open_pic)
+    price = price_line(d["listed"], today)
+    listing, opened = card_items(today, d)
+    card = render_brief(card_html(today, listing, opened, d["pulls"], d["locks"], price,
+                                  qib_min=QIB_MIN, stale="⚠" in price,
+                                  window=LOCK_WINDOW_DAYS, site=SITE))
     if card:
+        pages.append(card)
+    names = [r["companyName"] for r, _ in d["pulls"]]
+    stock_cards = render_cards(names) if names else {}
+    pages += [stock_cards[n] for n in names if n in stock_cards]
+    pdf = bundle_pdf(pages) if pages else None
+
+    if preview:
+        if not pdf:
+            sys.exit("Could not make the PDF.")
+        Path(preview).write_bytes(pdf)
+        print(f"Saved {preview} ({len(pages)} pages)")
+        return
+
+    if pdf:
         caption = (f"<b>IPO Hub · {today.strftime('%a %d %b')}</b>\n"
                    f"{summary(d)}\n"
                    f'<a href="{SITE}">Open the dashboard</a>')
-        r = send_photo(token, chat, card, caption, "brief.png")
+        r = send_document(token, chat, pdf, caption, f"ipo-lens-{today.isoformat()}.pdf")
         if r.ok:
-            print("Sent: morning brief card")
+            print(f"Sent: morning brief PDF ({len(pages)} pages)")
             return
-        print(f"Card refused (HTTP {r.status_code} {r.text[:200]}); sending text.")
+        print(f"PDF refused (HTTP {r.status_code} {r.text[:200]}); sending text.")
     r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30,
                       json={"chat_id": chat, "text": text, "parse_mode": "HTML",
                             "disable_web_page_preview": True})
