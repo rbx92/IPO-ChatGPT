@@ -2,7 +2,7 @@
 """Morning brief on Telegram, 8:00 AM IST every day.
 
 Sent as one PDF document, one page per picture, in this order:
-1. A picture of the dashboard's Open IPOs section (skipped when nothing is open).
+1. Open IPOs (skipped when nothing is open).
 2. One picture card (dashboard style) in four fixed sections, in this order:
    01 Listing today     qualifying IPOs (QIB >= rule minimum) listing today
    02 Open now          every open IPO; orange when QIB >= 10x
@@ -26,8 +26,8 @@ from zoneinfo import ZoneInfo
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
-from alerts.brief_card import bundle_pdf, card_html, render_brief  # noqa: E402
-from alerts.telegram import SITE, render_cards, render_section  # noqa: E402
+from alerts.brief_card import bundle_pdf, card_sheet, open_pages, pullback_pages  # noqa: E402
+from alerts.telegram import SITE  # noqa: E402
 from common.helpers import parse_date  # noqa: E402
 from common.paths import FEED, IPOS  # noqa: E402
 from common.rules import ELIGIBILITY_CONFIG, is_excluded_company, multiple_value, qualifies  # noqa: E402
@@ -209,21 +209,16 @@ def main():
         return
 
     # One PDF, one page per picture, in this order: Open IPOs, brief card, each pullback stock.
-    pages = []  # (label, picture), in order; each is one page after the cover
-    if d["open"] and "--no-picture" not in sys.argv:
-        open_pic = render_section("open")
-        if open_pic:
-            pages.append(("Open IPOs", open_pic))
+    # Each entry is one page after the cover: (label, sheet html, zoom), all in the same style.
     price = price_line(d["listed"], today)
     listing, opened = card_items(today, d)
-    card = render_brief(card_html(today, listing, opened, d["pulls"], d["locks"], price,
-                                  qib_min=QIB_MIN, stale="⚠" in price,
-                                  window=LOCK_WINDOW_DAYS, site=SITE))
-    if card:
-        pages.append(("Morning brief", card))
-    names = [r["companyName"] for r, _ in d["pulls"]]
-    stock_cards = render_cards(names) if names else {}
-    pages += [(f"Pullback · {n}", stock_cards[n]) for n in names if n in stock_cards]
+    pages = []
+    if opened and "--no-picture" not in sys.argv:
+        pages += [("Open IPOs", sheet, 1.15) for sheet in open_pages(opened)]
+    pages.append(("Morning brief", card_sheet(today, listing, opened, d["pulls"], d["locks"], price,
+                                              qib_min=QIB_MIN, stale="⚠" in price,
+                                              window=LOCK_WINDOW_DAYS, site=SITE), 0.8))
+    pages += [("Pullback", sheet, 1.15) for sheet in pullback_pages(d["pulls"])]
     counts = [("Listing today", len(d["listing"])), ("Open now", len(d["open"])),
               ("In buy zone", len(d["pulls"])), ("Lock-in ending", len(d["locks"]))]
     pdf = bundle_pdf(pages, today=today, price=price, counts=counts, site=SITE) if pages else None

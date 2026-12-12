@@ -3,7 +3,6 @@
 card_html() builds the page; render_brief() turns it into a PNG with Playwright
 (None when Playwright or the browser is missing, so the brief falls back to text).
 """
-import base64
 import html
 from collections import defaultdict
 
@@ -124,7 +123,7 @@ def _items(items, empty):
                    f'<div class="vals">{_e(detail)}</div></div>' for name, detail, hot in items)
 
 
-def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=False, window=7, site=""):
+def card_sheet(today, listing, opened, pulls, locks, price, qib_min=10, stale=False, window=7, site=""):
     listing_html = _items(listing, "No qualifying IPO lists today.")
     open_html = _items(opened, "No IPO is open today.")
     pull_html = "".join(_pull(r, p) for r, p in pulls) or \
@@ -134,8 +133,7 @@ def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=Fal
     if stale:
         price_html += "<br>⚠ stale · nightly update late"
     host = site.replace("https://", "").rstrip("/")
-    return f"""<!DOCTYPE html><html><head><meta charset="utf-8">
-<link rel="stylesheet" href="{FONTS}"><style>{CSS}</style></head><body><div id="card"><div class="sheet">
+    return f"""<div class="sheet">
 <div class="head"><div><div class="kicker">IPO Hub · Morning brief</div>
   <div class="date">{today.strftime('%a %d %b %Y')}</div></div>
   <div class="price{' stale' if stale else ''}">{price_html}</div></div>
@@ -146,21 +144,53 @@ def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=Fal
 <div class="sec"><div class="sh"><i>03</i><h2>Pullback signal</h2><small>{ZONE_MIN}–{ZONE_MAX}% off the high</small></div>{pull_html}</div>
 <div class="sec"><div class="sh"><i>04</i><h2>Anchor lock-in</h2><small>ending within {window} days</small></div>{lock_html}</div>
 <div class="foot"><span>{_e(host)}</span><span>08:00 IST</span></div>
-</div></div></body></html>"""
+</div>"""
+
+
+def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=False, window=7, site=""):
+    """The brief as one picture page (the Telegram card)."""
+    sheet = card_sheet(today, listing, opened, pulls, locks, price, qib_min, stale, window, site)
+    return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}">'
+            f'<style>{CSS}</style></head><body><div id="card">{sheet}</div></body></html>')
+
+
+def _section(title, num, note, body):
+    return (f'<div class="sheet"><div class="sec"><div class="sh"><i>{num}</i><h2>{_e(title)}</h2>'
+            f'<small>{_e(note)}</small></div>{body}</div></div>')
+
+
+def _chunks(seq, size):
+    return [seq[i:i + size] for i in range(0, len(seq), size)]
+
+
+def open_pages(rows, per_page=10):
+    """Open IPOs as brief-style pages (rows are (name, detail, highlight)); none when nothing is open."""
+    chunks = _chunks(rows, per_page)
+    return [_section("Open now", "02", f"{len(rows)} open" + (f" · part {i}" if len(chunks) > 1 else ""),
+                     _items(chunk, "")) for i, chunk in enumerate(chunks, start=1)]
+
+
+def pullback_pages(pulls, per_page=4):
+    """Pullback stocks as brief-style pages, one block per stock (pulls are (row, pullback))."""
+    chunks = _chunks(pulls, per_page)
+    return [_section("Pullback signal", "03", f"{ZONE_MIN}–{ZONE_MAX}% off the high",
+                     "".join(_pull(r, p) for r, p in chunk)) for chunk in chunks]
 
 
 PDF_CSS = """
 @page{size:A4;margin:0}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{background:var(--bg);font-family:var(--body);color:var(--ink)}
+body{background:var(--bg);font-family:var(--body);color:var(--ink);width:auto}
+.fit{width:600px;margin:0 auto}
+.fit .sheet{width:100%}
 .pg{position:relative;width:210mm;height:297mm;overflow:hidden;background:var(--bg);
  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
  background-size:24px 24px;page-break-after:always;break-after:page}
 .pg:last-child{page-break-after:auto;break-after:auto}
-.bar{position:absolute;left:0;right:0;top:0;height:13mm;display:flex;justify-content:space-between;align-items:center;
+.pghead{position:absolute;left:0;right:0;top:0;height:13mm;display:flex;justify-content:space-between;align-items:center;
  padding:0 12mm;background:var(--ink);color:#fff;font:600 10px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
-.bar b{color:var(--orange);font-weight:600}
-.bar span:last-child{color:#c9ccd1}
+.pghead b{color:var(--orange);font-weight:600}
+.pghead span:last-child{color:#c9ccd1}
 .body{position:absolute;top:13mm;bottom:12mm;left:12mm;right:12mm;display:flex;align-items:center;justify-content:center}
 .body img{max-width:100%;max-height:100%;width:auto;height:auto;border:1px solid var(--line);background:#fff;box-shadow:0 1px 0 #fff inset}
 .ft{position:absolute;left:12mm;right:12mm;bottom:5mm;display:flex;justify-content:space-between;font:400 9px/1 var(--mono);color:var(--graphite)}
@@ -188,13 +218,12 @@ body{background:var(--bg);font-family:var(--body);color:var(--ink)}
 
 def _pdf_doc(pages, *, today, price, counts, site):
     """HTML for the PDF: a dashboard-style cover, then one A4 page per picture."""
-    root = CSS[CSS.index(":root"):CSS.index("body{")]  # same colours and fonts as the card
     stale = "⚠" in price
     tiles = "".join(f'<div class="tile {cls}"><b>{n}</b><span>{_e(label)}</span></div>'
                     for (label, n), cls in zip(counts, ("g", "o", "g", "a")))
     total = len(pages) + 1
     rows = "".join(f'<div class="row"><i>{i:02d}</i><span>{_e(label)}</span><em>p. {i + 1}</em></div>'
-                   for i, (label, _) in enumerate(pages, start=1))
+                   for i, (label, _, _) in enumerate(pages, start=1))
     cover = f"""<section class="pg cover">
   <div class="head"><div><div class="kicker">IPO Hub · Morning brief</div>
     <div class="date">{today.strftime('%a %d %b %Y')}</div></div>
@@ -204,21 +233,20 @@ def _pdf_doc(pages, *, today, price, counts, site):
   <div class="ft"><span>{_e(site.replace('https://', '').rstrip('/'))}</span><span>1 / {total}</span></div>
 </section>"""
     body = []
-    for i, (label, png) in enumerate(pages, start=2):
-        src = "data:image/png;base64," + base64.b64encode(png).decode("ascii")
+    for i, (label, sheet, zoom) in enumerate(pages, start=2):
         body.append(f"""<section class="pg">
-  <div class="bar"><span><b>IPO Hub</b> · {_e(label)}</span><span>{i} / {total}</span></div>
-  <div class="body"><img src="{src}" alt=""></div>
+  <div class="pghead"><span><b>IPO Hub</b> · {_e(label)}</span><span>{i} / {total}</span></div>
+  <div class="body"><div class="fit" style="zoom:{zoom}">{sheet}</div></div>
   <div class="ft"><span>{_e(site.replace('https://', '').rstrip('/'))}</span><span>08:00 IST</span></div>
 </section>""")
     return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}">'
-            f"<style>{root}{PDF_CSS}</style></head><body>{cover}{''.join(body)}</body></html>")
+            f"<style>{CSS}{PDF_CSS}</style></head><body>{cover}{''.join(body)}</body></html>")
 
 
 def bundle_pdf(pages, *, today, price, counts, site):
     """One PDF: a cover with the headline counts and contents, then one page per picture.
 
-    pages: [(label, png bytes)] in order. counts: [(label, number)] for the four cover tiles.
+    pages: [(label, sheet html, zoom)] in order. counts: [(label, number)] for the four cover tiles.
     Returns PDF bytes, or None if it cannot be made.
     """
     try:
