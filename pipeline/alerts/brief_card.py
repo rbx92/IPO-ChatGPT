@@ -3,8 +3,8 @@
 card_html() builds the page; render_brief() turns it into a PNG with Playwright
 (None when Playwright or the browser is missing, so the brief falls back to text).
 """
+import base64
 import html
-import io
 from collections import defaultdict
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700"
@@ -149,18 +149,96 @@ def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=Fal
 </div></div></body></html>"""
 
 
-def bundle_pdf(images):
-    """One PDF with a page per PNG, in order; None if it cannot be made."""
+PDF_CSS = """
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:var(--bg);font-family:var(--body);color:var(--ink)}
+.pg{position:relative;width:210mm;height:297mm;overflow:hidden;background:var(--bg);
+ background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+ background-size:24px 24px;page-break-after:always;break-after:page}
+.pg:last-child{page-break-after:auto;break-after:auto}
+.bar{position:absolute;left:0;right:0;top:0;height:13mm;display:flex;justify-content:space-between;align-items:center;
+ padding:0 12mm;background:var(--ink);color:#fff;font:600 10px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.bar b{color:var(--orange);font-weight:600}
+.bar span:last-child{color:#c9ccd1}
+.body{position:absolute;top:13mm;bottom:12mm;left:12mm;right:12mm;display:flex;align-items:center;justify-content:center}
+.body img{max-width:100%;max-height:100%;width:auto;height:auto;border:1px solid var(--line);background:#fff;box-shadow:0 1px 0 #fff inset}
+.ft{position:absolute;left:12mm;right:12mm;bottom:5mm;display:flex;justify-content:space-between;font:400 9px/1 var(--mono);color:var(--graphite)}
+.cover{display:flex;flex-direction:column}
+.cover .head{display:flex;justify-content:space-between;align-items:flex-end;padding:16mm 14mm 10mm;border-bottom:2px solid var(--ink);background:var(--panel)}
+.cover .date{font:700 58px/1 var(--disp);text-transform:uppercase;letter-spacing:.01em;margin-top:8px}
+.cover .price{margin-left:16px;font:500 11px/1.4 var(--mono);color:var(--graphite);text-align:right;border:1px solid var(--line);padding:6px 8px;background:#fff;white-space:nowrap}
+.cover .price.stale{color:var(--amber);border-color:var(--amber);background:#fff6e8}
+.cover .tiles{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);border-bottom:1px solid var(--line)}
+.cover .tile{padding:14px 14mm;display:flex;align-items:baseline;gap:14px}
+.cover .tile:nth-child(2n){border-left:1px solid var(--line)}
+.cover .tile:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.cover .tile b{font:700 64px/1 var(--disp)}
+.cover .tile span{font:600 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--graphite)}
+.cover .tile.g b{color:var(--green)} .cover .tile.a b{color:var(--amber)} .cover .tile.o b{color:var(--orange)}
+.cover .toc{padding:12mm 14mm 0;background:var(--panel);flex:1}
+.cover .toc h3{font:600 14px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--graphite);margin-bottom:12px}
+.cover .row{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);padding:10px 14px;margin-bottom:6px}
+.cover .row i{font:600 12px/1 var(--mono);font-style:normal;color:#fff;background:var(--ink);padding:4px 6px}
+.cover .row span{font:600 15px/1.2 var(--body)}
+.cover .row em{margin-left:auto;font:500 11px/1 var(--mono);font-style:normal;color:var(--graphite)}
+.cover .ft{position:static;margin:auto 14mm 8mm;border-top:2px solid var(--ink);padding-top:10px}
+"""
+
+
+def _pdf_doc(pages, *, today, price, counts, site):
+    """HTML for the PDF: a dashboard-style cover, then one A4 page per picture."""
+    root = CSS[CSS.index(":root"):CSS.index("body{")]  # same colours and fonts as the card
+    stale = "⚠" in price
+    tiles = "".join(f'<div class="tile {cls}"><b>{n}</b><span>{_e(label)}</span></div>'
+                    for (label, n), cls in zip(counts, ("g", "o", "g", "a")))
+    total = len(pages) + 1
+    rows = "".join(f'<div class="row"><i>{i:02d}</i><span>{_e(label)}</span><em>p. {i + 1}</em></div>'
+                   for i, (label, _) in enumerate(pages, start=1))
+    cover = f"""<section class="pg cover">
+  <div class="head"><div><div class="kicker">IPO Hub · Morning brief</div>
+    <div class="date">{today.strftime('%a %d %b %Y')}</div></div>
+    <div class="price{' stale' if stale else ''}">{_e(price.split(' ⚠')[0])}{'<br>⚠ stale · nightly update late' if stale else ''}</div></div>
+  <div class="tiles">{tiles}</div>
+  <div class="toc"><h3>In this brief</h3>{rows}</div>
+  <div class="ft"><span>{_e(site.replace('https://', '').rstrip('/'))}</span><span>1 / {total}</span></div>
+</section>"""
+    body = []
+    for i, (label, png) in enumerate(pages, start=2):
+        src = "data:image/png;base64," + base64.b64encode(png).decode("ascii")
+        body.append(f"""<section class="pg">
+  <div class="bar"><span><b>IPO Hub</b> · {_e(label)}</span><span>{i} / {total}</span></div>
+  <div class="body"><img src="{src}" alt=""></div>
+  <div class="ft"><span>{_e(site.replace('https://', '').rstrip('/'))}</span><span>08:00 IST</span></div>
+</section>""")
+    return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}">'
+            f"<style>{root}{PDF_CSS}</style></head><body>{cover}{''.join(body)}</body></html>")
+
+
+def bundle_pdf(pages, *, today, price, counts, site):
+    """One PDF: a cover with the headline counts and contents, then one page per picture.
+
+    pages: [(label, png bytes)] in order. counts: [(label, number)] for the four cover tiles.
+    Returns PDF bytes, or None if it cannot be made.
+    """
     try:
-        from PIL import Image
+        from playwright.sync_api import sync_playwright
     except ImportError:
-        print("Pillow not installed; sending the brief as text.")
+        print("Playwright not installed; sending the brief as text.")
         return None
     try:
-        pages = [Image.open(io.BytesIO(b)).convert("RGB") for b in images]
-        out = io.BytesIO()
-        pages[0].save(out, format="PDF", save_all=True, append_images=pages[1:], resolution=200)
-        return out.getvalue()
+        doc = _pdf_doc(pages, today=today, price=price, counts=counts, site=site)
+        with sync_playwright() as p:
+            browser = p.chromium.launch()
+            page = browser.new_page()
+            try:
+                page.set_content(doc, wait_until="networkidle", timeout=15000)
+            except Exception:  # fonts slow or blocked: use the fallback fonts
+                pass
+            page.evaluate("document.fonts && document.fonts.ready")
+            pdf = page.pdf(prefer_css_page_size=True, print_background=True)
+            browser.close()
+            return pdf
     except Exception as exc:  # never block the brief on the PDF
         print(f"PDF failed ({exc}); sending text.")
         return None

@@ -209,22 +209,24 @@ def main():
         return
 
     # One PDF, one page per picture, in this order: Open IPOs, brief card, each pullback stock.
-    pages = []
+    pages = []  # (label, picture), in order; each is one page after the cover
     if d["open"] and "--no-picture" not in sys.argv:
         open_pic = render_section("open")
         if open_pic:
-            pages.append(open_pic)
+            pages.append(("Open IPOs", open_pic))
     price = price_line(d["listed"], today)
     listing, opened = card_items(today, d)
     card = render_brief(card_html(today, listing, opened, d["pulls"], d["locks"], price,
                                   qib_min=QIB_MIN, stale="⚠" in price,
                                   window=LOCK_WINDOW_DAYS, site=SITE))
     if card:
-        pages.append(card)
+        pages.append(("Morning brief", card))
     names = [r["companyName"] for r, _ in d["pulls"]]
     stock_cards = render_cards(names) if names else {}
-    pages += [stock_cards[n] for n in names if n in stock_cards]
-    pdf = bundle_pdf(pages) if pages else None
+    pages += [(f"Pullback · {n}", stock_cards[n]) for n in names if n in stock_cards]
+    counts = [("Listing today", len(d["listing"])), ("Open now", len(d["open"])),
+              ("In buy zone", len(d["pulls"])), ("Lock-in ending", len(d["locks"]))]
+    pdf = bundle_pdf(pages, today=today, price=price, counts=counts, site=SITE) if pages else None
 
     if preview:
         if not pdf:
