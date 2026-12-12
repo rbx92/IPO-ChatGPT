@@ -2,6 +2,10 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 
+## 2.7.0 - 2026-12-12
+- Morning brief is back to four sections: Listing today and Open now are added to the picture card, before Pullback signal and Anchor lock-in. The Open IPOs picture is sent first, as a separate photo, when any IPO is open. `--no-picture` skips it.
+- Brief summary line: listing · open (✨ at QIB ≥ 10x) · in buy zone · lock-in.
+
 ## 2.6.0 - 2026-12-11
 - Morning brief on Telegram is now one picture card in the dashboard style: buy-zone count and lock-in count tiles, each pullback stock with a 0–30% fall bar, lock-ins grouped by end date with a days-to-go block. Short caption with the dashboard link. Falls back to the text brief if the picture cannot be drawn or sent.
 - `daily_brief.py --preview FILE` saves the picture without sending.

@@ -1,7 +1,8 @@
 name: Telegram - morning brief (8 AM IST, daily)
 
-# One picture card (text if the picture fails): pullback signal and anchor
-# lock-in ending within 7 days.
+# Open IPOs picture (when any IPO is open), then one picture card: listing today,
+# open now, pullback signal and anchor lock-in ending within 7 days (text if the
+# card fails).
 
 # Started by an outside timer (see docs/outside-timer.md) and by GitHub's own
 # schedule as a backup. Only the first successful run each day sends; the

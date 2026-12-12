@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 """Morning brief on Telegram, 8:00 AM IST every day.
 
-Two fixed sections, in this order:
-   Pullback signal      listed stocks inside the pullback buy zone
-   Anchor lock-in       lock-in tranches ending within 7 days
-   Empty sections show one line. Opens with the price date (warns when stale). Ends with a summary line and the dashboard link.
-
-Sent as one picture card (dashboard style) with a short caption. If the picture
-cannot be drawn (no Playwright), the same brief goes out as a text message.
+1. A picture of the dashboard's Open IPOs section (skipped when nothing is open).
+2. One picture card (dashboard style) in four fixed sections, in this order:
+   01 Listing today     qualifying IPOs (QIB >= rule minimum) listing today
+   02 Open now          every open IPO; orange when QIB >= 10x
+   03 Pullback signal   listed stocks inside the pullback buy zone
+   04 Anchor lock-in    lock-in tranches ending within 7 days
+   Empty sections show one line. The card has a short caption with the summary and the dashboard link.
+   If the card cannot be drawn (no Playwright), the same brief goes out as a text message.
 
 Needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID; without them it prints the brief.
-  --preview FILE   save the picture to FILE instead of sending anything
+  --preview FILE   save the card to FILE (and the Open IPOs picture beside it as FILE-open.png); sends nothing
+  --no-picture     skip the Open IPOs picture
 """
 import html
 import json
@@ -24,12 +26,13 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
 from alerts.brief_card import card_html, render_brief  # noqa: E402
-from alerts.telegram import SITE  # noqa: E402
+from alerts.telegram import SITE, render_section  # noqa: E402
 from common.helpers import parse_date  # noqa: E402
-from common.paths import IPOS  # noqa: E402
-from common.rules import ELIGIBILITY_CONFIG, qualifies  # noqa: E402
+from common.paths import FEED, IPOS  # noqa: E402
+from common.rules import ELIGIBILITY_CONFIG, is_excluded_company, multiple_value, qualifies  # noqa: E402
 from common.signals import is_candidate, pullback  # noqa: E402
 
+QIB_MIN = ELIGIBILITY_CONFIG["qib_min_multiple"]
 LOCK = ELIGIBILITY_CONFIG["anchor_lock_in"]
 LOCK_WINDOW_DAYS = 7
 NAME_W = 16
@@ -67,6 +70,10 @@ def weekdays_back(d, n):
     return d
 
 
+def qib(r):
+    return multiple_value(r.get("qib")) or 0
+
+
 def lock_in_rows(listed_rows, today):
     out = []
     for row in listed_rows:
@@ -96,8 +103,16 @@ def price_line(listed, today):
 
 
 def gather(today):
-    """(listed rows, [(row, pullback)], lock-in rows) for today's brief."""
+    """Everything today's brief shows: listed rows, listing today, open now, pullbacks, lock-ins."""
+    feed = json.loads(FEED.read_text(encoding="utf-8")).get("ipos", [])
     listed = [r for r in json.loads(IPOS.read_text(encoding="utf-8")) if qualifies(r)]
+    listing = [r for r in feed
+               if day(r.get("expectedListingDate")) == today
+               and qib(r) >= QIB_MIN and not is_excluded_company(r.get("companyName"))]
+    opened = [r for r in feed
+              if str(r.get("status")) == "Open" and str(r.get("stage")) == "Apply"
+              and not is_excluded_company(r.get("companyName"))]
+    opened.sort(key=qib, reverse=True)
     pulls = []
     for r in listed:
         if is_candidate(r, today):
@@ -105,31 +120,54 @@ def gather(today):
             if p:
                 pulls.append((r, p))
     pulls.sort(key=lambda x: -x[1][0])
-    return listed, pulls, lock_in_rows(listed, today)
+    return {"listed": listed, "listing": listing, "open": opened,
+            "pulls": pulls, "locks": lock_in_rows(listed, today)}
 
 
-def build(today, data=None):
-    listed, pulls, locks = data or gather(today)
+def summary(d):
+    sparkle = sum(qib(r) >= QIB_MIN for r in d["open"])
+    return (f"{len(d['listing'])} listing · {len(d['open'])} open ({sparkle} ✨) · "
+            f"{len(d['pulls'])} in buy zone · {len(d['locks'])} lock-in")
 
-    out = [f"<b>IPO Hub · {today.strftime('%a %d %b %Y')}</b>", html.escape(price_line(listed, today))]
 
-    out.append("\n<b>1. Pullback signal</b>  (buy zone 15–30% off high)")
-    if pulls:
+def build(today, d):
+    """Text version of the brief (used when the picture cannot be sent)."""
+    out = [f"<b>IPO Hub · {today.strftime('%a %d %b %Y')}</b>", html.escape(price_line(d["listed"], today))]
+
+    out.append("\n<b>1. Listing today</b>")
+    if d["listing"]:
+        out.append(table(["Company", "Type", "QIB", "Total"],
+                         [[short(r["companyName"]), "SME" if "SME" in str(r.get("stockType")) else "Main",
+                           r.get("qib") or "–", r.get("total") or "–"] for r in d["listing"]]))
+    else:
+        out.append("No qualifying IPO lists today.")
+
+    out.append(f"\n<b>2. Open now</b>  ✨ = QIB ≥ {QIB_MIN:g}x")
+    if d["open"]:
+        out.append(table(["Company", "QIB", "Total", "Closes"],
+                         [[("✨" if qib(r) >= QIB_MIN else "") + short(r["companyName"]),
+                           r.get("qib") or "–", r.get("total") or "–",
+                           (day(r.get("applicationEnd")) or today).strftime("%d %b")] for r in d["open"]]))
+    else:
+        out.append("No IPO is open today.")
+
+    out.append("\n<b>3. Pullback signal</b>  (buy zone 15–30% off high)")
+    if d["pulls"]:
         out.append(table(["Company", "Fall", "Days", "CMP"],
                          [[short(r["companyName"]), f"{p[0]:.0f}%", p[1],
-                           f"₹{r['currentPrice']:g}" if r.get("currentPrice") else "–"] for r, p in pulls]))
+                           f"₹{r['currentPrice']:g}" if r.get("currentPrice") else "–"] for r, p in d["pulls"]]))
     else:
         out.append("No stock is in the buy zone.")
 
-    out.append(f"\n<b>2. Anchor lock-in ending within {LOCK_WINDOW_DAYS} days</b>")
-    if locks:
+    out.append(f"\n<b>4. Anchor lock-in ending within {LOCK_WINDOW_DAYS} days</b>")
+    if d["locks"]:
         out.append(table(["Company", "Lot", "Ends", "In"],
                          [[short(n), lab, end.strftime("%d %b"), "today" if left == 0 else f"{left}d"]
-                          for left, n, lab, end in locks]))
+                          for left, n, lab, end in d["locks"]]))
     else:
         out.append(f"No anchor lock-in ends in the next {LOCK_WINDOW_DAYS} days.")
 
-    out.append(f"\n{len(pulls)} in buy zone · {len(locks)} lock-in ending soon")
+    out.append(f"\n{summary(d)}")
     out.append(f'<a href="{SITE}">Open the dashboard</a>')
     text = "\n".join(out)
     if len(text) > 4000:  # Telegram limit is 4096
@@ -140,40 +178,72 @@ def build(today, data=None):
     return text
 
 
+def card_items(today, d):
+    """Listing and open rows as (name, detail, highlight) for the picture card."""
+    listing = [(r["companyName"],
+                f"{'SME' if 'SME' in str(r.get('stockType')) else 'Main'} · QIB {r.get('qib') or '–'} · "
+                f"Total {r.get('total') or '–'}", False) for r in d["listing"]]
+    opened = [(r["companyName"],
+               f"QIB {r.get('qib') or '–'} · Total {r.get('total') or '–'} · "
+               f"closes {(day(r.get('applicationEnd')) or today).strftime('%d %b')}",
+               qib(r) >= QIB_MIN) for r in d["open"]]
+    return listing, opened
+
+
+def send_photo(token, chat, image, caption, name):
+    return requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=60,
+                         data={"chat_id": chat, "caption": caption, "parse_mode": "HTML"},
+                         files={"photo": (name, image, "image/png")})
+
+
 def main():
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
-    data = gather(today)
-    text = build(today, data)
+    d = gather(today)
+    text = build(today, d)
     preview = sys.argv[sys.argv.index("--preview") + 1] if "--preview" in sys.argv else None
+    sending = bool(token and chat)
 
-    picture = None
-    if preview or (token and chat):
-        listed, pulls, locks = data
-        price = price_line(listed, today)
-        picture = render_brief(card_html(today, pulls, locks, price, stale="⚠" in price,
-                                         window=LOCK_WINDOW_DAYS, site=SITE))
+    open_pic = None
+    if d["open"] and "--no-picture" not in sys.argv and (preview or sending):
+        open_pic = render_section("open")
+
+    card = None
+    if preview or sending:
+        price = price_line(d["listed"], today)
+        listing, opened = card_items(today, d)
+        card = render_brief(card_html(today, listing, opened, d["pulls"], d["locks"], price,
+                                      qib_min=QIB_MIN, stale="⚠" in price,
+                                      window=LOCK_WINDOW_DAYS, site=SITE))
     if preview:
-        if not picture:
-            sys.exit("Could not draw the picture.")
-        Path(preview).write_bytes(picture)
-        print(f"Saved {preview}")
+        if not card:
+            sys.exit("Could not draw the card.")
+        path = Path(preview)
+        path.write_bytes(card)
+        print(f"Saved {path}")
+        if open_pic:
+            open_path = path.with_name(path.stem + "-open.png")
+            open_path.write_bytes(open_pic)
+            print(f"Saved {open_path}")
         return
-    if not (token and chat):
+    if not sending:
         print(text)
         return
-    if picture:
-        _, pulls, locks = data
+
+    caption_open = f"Open IPOs today · {today.strftime('%d %b')}"
+    if open_pic:
+        r = send_photo(token, chat, open_pic, caption_open, "open.png")
+        print("Sent: Open IPOs picture" if r.ok else f"Open IPOs picture refused (HTTP {r.status_code}); continuing.")
+
+    if card:
         caption = (f"<b>IPO Hub · {today.strftime('%a %d %b')}</b>\n"
-                   f"{len(pulls)} in buy zone · {len(locks)} lock-in ending soon\n"
+                   f"{summary(d)}\n"
                    f'<a href="{SITE}">Open the dashboard</a>')
-        r = requests.post(f"https://api.telegram.org/bot{token}/sendPhoto", timeout=60,
-                          data={"chat_id": chat, "caption": caption, "parse_mode": "HTML"},
-                          files={"photo": ("brief.png", picture, "image/png")})
+        r = send_photo(token, chat, card, caption, "brief.png")
         if r.ok:
-            print("Sent: morning brief picture")
+            print("Sent: morning brief card")
             return
-        print(f"Picture refused (HTTP {r.status_code} {r.text[:200]}); sending text.")
+        print(f"Card refused (HTTP {r.status_code} {r.text[:200]}); sending text.")
     r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30,
                       json={"chat_id": chat, "text": text, "parse_mode": "HTML",
                             "disable_web_page_preview": True})

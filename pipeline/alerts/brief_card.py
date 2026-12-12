@@ -63,6 +63,11 @@ body{background:var(--bg);font-family:var(--body);color:var(--ink);width:WIDTHpx
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font:500 13px/1 var(--body);border:1px solid var(--line);padding:6px 8px;background:var(--panel)}
 .chip em{font:600 10px/1 var(--mono);font-style:normal;color:var(--graphite);margin-left:6px;letter-spacing:.04em}
+.ipo-row{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);background:#fff;padding:10px 14px}
+.ipo-row+.ipo-row{margin-top:6px}
+.ipo-row.hot{border-left:4px solid var(--orange)}
+.ipo-row .nm{font:600 15px/1.2 var(--body)}
+.ipo-row .vals{font:500 11px/1.4 var(--mono);color:var(--graphite);text-align:right}
 .empty{border:1px dashed var(--line);padding:14px;font:400 13px/1.4 var(--body);color:var(--muted);text-align:center;background:#fff}
 .foot{display:flex;justify-content:space-between;padding:10px 20px;border-top:2px solid var(--ink);font:400 11px/1 var(--mono);color:var(--graphite)}
 """.replace("WIDTH", str(WIDTH))
@@ -110,7 +115,17 @@ def _locks(locks):
     return "".join(out)
 
 
-def card_html(today, pulls, locks, price, stale=False, window=7, site=""):
+def _items(items, empty):
+    """Compact rows for (name, detail, highlight) tuples; one dashed line when there are none."""
+    if not items:
+        return f'<div class="empty">{_e(empty)}</div>'
+    return "".join(f'<div class="ipo-row{" hot" if hot else ""}"><div class="nm">{_e(name)}</div>'
+                   f'<div class="vals">{_e(detail)}</div></div>' for name, detail, hot in items)
+
+
+def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=False, window=7, site=""):
+    listing_html = _items(listing, "No qualifying IPO lists today.")
+    open_html = _items(opened, "No IPO is open today.")
     pull_html = "".join(_pull(r, p) for r, p in pulls) or \
         '<div class="empty">No stock is in the buy zone today.</div>'
     lock_html = _locks(locks) or f'<div class="empty">No anchor lock-in ends in the next {window} days.</div>'
@@ -125,8 +140,10 @@ def card_html(today, pulls, locks, price, stale=False, window=7, site=""):
   <div class="price{' stale' if stale else ''}">{price_html}</div></div>
 <div class="tiles"><div class="tile g"><b>{len(pulls)}</b><span>in buy zone</span></div>
   <div class="tile a"><b>{len(locks)}</b><span>lock-in ending<br>within {window} days</span></div></div>
-<div class="sec"><div class="sh"><i>01</i><h2>Pullback signal</h2><small>{ZONE_MIN}–{ZONE_MAX}% off the high</small></div>{pull_html}</div>
-<div class="sec"><div class="sh"><i>02</i><h2>Anchor lock-in</h2><small>ending within {window} days</small></div>{lock_html}</div>
+<div class="sec"><div class="sh"><i>01</i><h2>Listing today</h2><small>QIB ≥ {qib_min:g}x</small></div>{listing_html}</div>
+<div class="sec"><div class="sh"><i>02</i><h2>Open now</h2><small>orange = QIB ≥ {qib_min:g}x</small></div>{open_html}</div>
+<div class="sec"><div class="sh"><i>03</i><h2>Pullback signal</h2><small>{ZONE_MIN}–{ZONE_MAX}% off the high</small></div>{pull_html}</div>
+<div class="sec"><div class="sh"><i>04</i><h2>Anchor lock-in</h2><small>ending within {window} days</small></div>{lock_html}</div>
 <div class="foot"><span>{_e(host)}</span><span>08:00 IST</span></div>
 </div></div></body></html>"""
 
