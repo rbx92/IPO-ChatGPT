@@ -4,7 +4,6 @@ card_html() builds the page; render_brief() turns it into a PNG with Playwright
 (None when Playwright or the browser is missing, so the brief falls back to text).
 """
 import html
-import io
 from collections import defaultdict
 
 FONTS = ("https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700"
@@ -124,7 +123,7 @@ def _items(items, empty):
                    f'<div class="vals">{_e(detail)}</div></div>' for name, detail, hot in items)
 
 
-def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=False, window=7, site=""):
+def card_sheet(today, listing, opened, pulls, locks, price, qib_min=10, stale=False, window=7, site=""):
     listing_html = _items(listing, "No qualifying IPO lists today.")
     open_html = _items(opened, "No IPO is open today.")
     pull_html = "".join(_pull(r, p) for r, p in pulls) or \
@@ -134,8 +133,7 @@ def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=Fal
     if stale:
         price_html += "<br>⚠ stale · nightly update late"
     host = site.replace("https://", "").rstrip("/")
-    return f"""<!DOCTYPE html><html><head><meta charset="utf-8">
-<link rel="stylesheet" href="{FONTS}"><style>{CSS}</style></head><body><div id="card"><div class="sheet">
+    return f"""<div class="sheet">
 <div class="head"><div><div class="kicker">IPO Hub · Morning brief</div>
   <div class="date">{today.strftime('%a %d %b %Y')}</div></div>
   <div class="price{' stale' if stale else ''}">{price_html}</div></div>
@@ -146,45 +144,50 @@ def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=Fal
 <div class="sec"><div class="sh"><i>03</i><h2>Pullback signal</h2><small>{ZONE_MIN}–{ZONE_MAX}% off the high</small></div>{pull_html}</div>
 <div class="sec"><div class="sh"><i>04</i><h2>Anchor lock-in</h2><small>ending within {window} days</small></div>{lock_html}</div>
 <div class="foot"><span>{_e(host)}</span><span>08:00 IST</span></div>
-</div></div></body></html>"""
+</div>"""
 
 
-def bundle_pdf(images):
-    """One PDF with a page per PNG, in order; None if it cannot be made."""
-    try:
-        from PIL import Image
-    except ImportError:
-        print("Pillow not installed; sending the brief as text.")
-        return None
-    try:
-        pages = [Image.open(io.BytesIO(b)).convert("RGB") for b in images]
-        out = io.BytesIO()
-        pages[0].save(out, format="PDF", save_all=True, append_images=pages[1:], resolution=200)
-        return out.getvalue()
-    except Exception as exc:  # never block the brief on the PDF
-        print(f"PDF failed ({exc}); sending text.")
-        return None
+def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=False, window=7, site=""):
+    """The brief as one picture page (the Telegram card)."""
+    sheet = card_sheet(today, listing, opened, pulls, locks, price, qib_min, stale, window, site)
+    return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}">'
+            f'<style>{CSS}</style></head><body><div id="card">{sheet}</div></body></html>')
 
 
-def render_brief(page_html):
-    """PNG bytes of the card, or None if it cannot be drawn."""
+PDF_CSS = """
+@page{size:A4;margin:0}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:var(--bg);width:auto}
+.pg{position:relative;width:210mm;height:297mm;overflow:hidden;background:var(--bg);
+ background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+ background-size:24px 24px}
+.pg .body{position:absolute;top:10mm;left:0;right:0;display:flex;justify-content:center}
+.fit{width:600px}
+"""
+
+
+def brief_pdf(sheet, *, site, zoom=0.8):
+    """The whole brief on one A4 page, in the card's own style. PDF bytes, or None if it cannot be made."""
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
         print("Playwright not installed; sending the brief as text.")
         return None
     try:
+        doc = (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}">'
+               f"<style>{CSS}{PDF_CSS}</style></head><body><section class=\"pg\"><div class=\"body\">"
+               f'<div class="fit" style="zoom:{zoom}">{sheet}</div></div></section></body></html>')
         with sync_playwright() as p:
             browser = p.chromium.launch()
-            page = browser.new_page(viewport={"width": WIDTH, "height": 800}, device_scale_factor=2)
+            page = browser.new_page()
             try:
-                page.set_content(page_html, wait_until="networkidle", timeout=15000)
-            except Exception:  # fonts slow or blocked: draw with the fallback fonts
+                page.set_content(doc, wait_until="networkidle", timeout=15000)
+            except Exception:  # fonts slow or blocked: use the fallback fonts
                 pass
             page.evaluate("document.fonts && document.fonts.ready")
-            image = page.locator("#card").screenshot()
+            pdf = page.pdf(prefer_css_page_size=True, print_background=True)
             browser.close()
-            return image
-    except Exception as exc:  # never block the brief on drawing
-        print(f"Brief picture failed ({exc}); sending text.")
+            return pdf
+    except Exception as exc:  # never block the brief on the PDF
+        print(f"PDF failed ({exc}); sending text.")
         return None

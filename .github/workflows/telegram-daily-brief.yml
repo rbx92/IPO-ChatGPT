@@ -62,7 +62,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          python -m pip install --quiet requests pillow
+          python -m pip install --quiet requests
           python pipeline/alerts/daily_brief.py
       - name: Tell me on Telegram if this run failed
         if: failure()
