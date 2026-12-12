@@ -13,7 +13,6 @@ Sent as one PDF document, one page per picture, in this order:
 
 Needs TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID; without them it prints the brief.
   --preview FILE   save the PDF to FILE; sends nothing
-  --no-picture     skip the Open IPOs picture
 """
 import html
 import json
@@ -26,7 +25,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # pipeline/
-from alerts.brief_card import bundle_pdf, card_sheet, open_pages, pullback_pages  # noqa: E402
+from alerts.brief_card import brief_pdf, card_sheet  # noqa: E402
 from alerts.telegram import SITE  # noqa: E402
 from common.helpers import parse_date  # noqa: E402
 from common.paths import FEED, IPOS  # noqa: E402
@@ -208,26 +207,17 @@ def main():
         print(text)
         return
 
-    # One PDF, one page per picture, in this order: Open IPOs, brief card, each pullback stock.
-    # Each entry is one page after the cover: (label, sheet html, zoom), all in the same style.
     price = price_line(d["listed"], today)
     listing, opened = card_items(today, d)
-    pages = []
-    if opened and "--no-picture" not in sys.argv:
-        pages += [("Open IPOs", sheet, 1.15) for sheet in open_pages(opened)]
-    pages.append(("Morning brief", card_sheet(today, listing, opened, d["pulls"], d["locks"], price,
-                                              qib_min=QIB_MIN, stale="⚠" in price,
-                                              window=LOCK_WINDOW_DAYS, site=SITE), 0.8))
-    pages += [("Pullback", sheet, 1.15) for sheet in pullback_pages(d["pulls"])]
-    counts = [("Listing today", len(d["listing"])), ("Open now", len(d["open"])),
-              ("In buy zone", len(d["pulls"])), ("Lock-in ending", len(d["locks"]))]
-    pdf = bundle_pdf(pages, today=today, price=price, counts=counts, site=SITE) if pages else None
+    sheet = card_sheet(today, listing, opened, d["pulls"], d["locks"], price,
+                       qib_min=QIB_MIN, stale="⚠" in price, window=LOCK_WINDOW_DAYS, site=SITE)
+    pdf = brief_pdf(sheet, site=SITE)
 
     if preview:
         if not pdf:
             sys.exit("Could not make the PDF.")
         Path(preview).write_bytes(pdf)
-        print(f"Saved {preview} ({len(pages)} pages)")
+        print(f"Saved {preview}")
         return
 
     if pdf:
@@ -236,7 +226,7 @@ def main():
                    f'<a href="{SITE}">Open the dashboard</a>')
         r = send_document(token, chat, pdf, caption, f"ipo-lens-{today.isoformat()}.pdf")
         if r.ok:
-            print(f"Sent: morning brief PDF ({len(pages)} pages)")
+            print("Sent: morning brief PDF")
             return
         print(f"PDF refused (HTTP {r.status_code} {r.text[:200]}); sending text.")
     r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", timeout=30,

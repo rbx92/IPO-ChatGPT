@@ -154,108 +154,29 @@ def card_html(today, listing, opened, pulls, locks, price, qib_min=10, stale=Fal
             f'<style>{CSS}</style></head><body><div id="card">{sheet}</div></body></html>')
 
 
-def _section(title, num, note, body):
-    return (f'<div class="sheet"><div class="sec"><div class="sh"><i>{num}</i><h2>{_e(title)}</h2>'
-            f'<small>{_e(note)}</small></div>{body}</div></div>')
-
-
-def _chunks(seq, size):
-    return [seq[i:i + size] for i in range(0, len(seq), size)]
-
-
-def open_pages(rows, per_page=10):
-    """Open IPOs as brief-style pages (rows are (name, detail, highlight)); none when nothing is open."""
-    chunks = _chunks(rows, per_page)
-    return [_section("Open now", "02", f"{len(rows)} open" + (f" · part {i}" if len(chunks) > 1 else ""),
-                     _items(chunk, "")) for i, chunk in enumerate(chunks, start=1)]
-
-
-def pullback_pages(pulls, per_page=4):
-    """Pullback stocks as brief-style pages, one block per stock (pulls are (row, pullback))."""
-    chunks = _chunks(pulls, per_page)
-    return [_section("Pullback signal", "03", f"{ZONE_MIN}–{ZONE_MAX}% off the high",
-                     "".join(_pull(r, p) for r, p in chunk)) for chunk in chunks]
-
-
 PDF_CSS = """
 @page{size:A4;margin:0}
-*{box-sizing:border-box;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-body{background:var(--bg);font-family:var(--body);color:var(--ink);width:auto}
-.fit{width:600px;margin:0 auto}
-.fit .sheet{width:100%}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{background:var(--bg);width:auto}
 .pg{position:relative;width:210mm;height:297mm;overflow:hidden;background:var(--bg);
  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
- background-size:24px 24px;page-break-after:always;break-after:page}
-.pg:last-child{page-break-after:auto;break-after:auto}
-.pghead{position:absolute;left:0;right:0;top:0;height:13mm;display:flex;justify-content:space-between;align-items:center;
- padding:0 12mm;background:var(--ink);color:#fff;font:600 10px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase}
-.pghead b{color:var(--orange);font-weight:600}
-.pghead span:last-child{color:#c9ccd1}
-.body{position:absolute;top:13mm;bottom:12mm;left:12mm;right:12mm;display:flex;align-items:center;justify-content:center}
-.body img{max-width:100%;max-height:100%;width:auto;height:auto;border:1px solid var(--line);background:#fff;box-shadow:0 1px 0 #fff inset}
-.ft{position:absolute;left:12mm;right:12mm;bottom:5mm;display:flex;justify-content:space-between;font:400 9px/1 var(--mono);color:var(--graphite)}
-.cover{display:flex;flex-direction:column}
-.cover .head{display:flex;justify-content:space-between;align-items:flex-end;padding:16mm 14mm 10mm;border-bottom:2px solid var(--ink);background:var(--panel)}
-.cover .date{font:700 58px/1 var(--disp);text-transform:uppercase;letter-spacing:.01em;margin-top:8px}
-.cover .price{margin-left:16px;font:500 11px/1.4 var(--mono);color:var(--graphite);text-align:right;border:1px solid var(--line);padding:6px 8px;background:#fff;white-space:nowrap}
-.cover .price.stale{color:var(--amber);border-color:var(--amber);background:#fff6e8}
-.cover .tiles{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);border-bottom:1px solid var(--line)}
-.cover .tile{padding:14px 14mm;display:flex;align-items:baseline;gap:14px}
-.cover .tile:nth-child(2n){border-left:1px solid var(--line)}
-.cover .tile:nth-child(-n+2){border-bottom:1px solid var(--line)}
-.cover .tile b{font:700 64px/1 var(--disp)}
-.cover .tile span{font:600 11px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--graphite)}
-.cover .tile.g b{color:var(--green)} .cover .tile.a b{color:var(--amber)} .cover .tile.o b{color:var(--orange)}
-.cover .toc{padding:12mm 14mm 0;background:var(--panel);flex:1}
-.cover .toc h3{font:600 14px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--graphite);margin-bottom:12px}
-.cover .row{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid var(--line);padding:10px 14px;margin-bottom:6px}
-.cover .row i{font:600 12px/1 var(--mono);font-style:normal;color:#fff;background:var(--ink);padding:4px 6px}
-.cover .row span{font:600 15px/1.2 var(--body)}
-.cover .row em{margin-left:auto;font:500 11px/1 var(--mono);font-style:normal;color:var(--graphite)}
-.cover .ft{position:static;margin:auto 14mm 8mm;border-top:2px solid var(--ink);padding-top:10px}
+ background-size:24px 24px}
+.pg .body{position:absolute;top:10mm;left:0;right:0;display:flex;justify-content:center}
+.fit{width:600px}
 """
 
 
-def _pdf_doc(pages, *, today, price, counts, site):
-    """HTML for the PDF: a dashboard-style cover, then one A4 page per picture."""
-    stale = "⚠" in price
-    tiles = "".join(f'<div class="tile {cls}"><b>{n}</b><span>{_e(label)}</span></div>'
-                    for (label, n), cls in zip(counts, ("g", "o", "g", "a")))
-    total = len(pages) + 1
-    rows = "".join(f'<div class="row"><i>{i:02d}</i><span>{_e(label)}</span><em>p. {i + 1}</em></div>'
-                   for i, (label, _, _) in enumerate(pages, start=1))
-    cover = f"""<section class="pg cover">
-  <div class="head"><div><div class="kicker">IPO Hub · Morning brief</div>
-    <div class="date">{today.strftime('%a %d %b %Y')}</div></div>
-    <div class="price{' stale' if stale else ''}">{_e(price.split(' ⚠')[0])}{'<br>⚠ stale · nightly update late' if stale else ''}</div></div>
-  <div class="tiles">{tiles}</div>
-  <div class="toc"><h3>In this brief</h3>{rows}</div>
-  <div class="ft"><span>{_e(site.replace('https://', '').rstrip('/'))}</span><span>1 / {total}</span></div>
-</section>"""
-    body = []
-    for i, (label, sheet, zoom) in enumerate(pages, start=2):
-        body.append(f"""<section class="pg">
-  <div class="pghead"><span><b>IPO Hub</b> · {_e(label)}</span><span>{i} / {total}</span></div>
-  <div class="body"><div class="fit" style="zoom:{zoom}">{sheet}</div></div>
-  <div class="ft"><span>{_e(site.replace('https://', '').rstrip('/'))}</span><span>08:00 IST</span></div>
-</section>""")
-    return (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}">'
-            f"<style>{CSS}{PDF_CSS}</style></head><body>{cover}{''.join(body)}</body></html>")
-
-
-def bundle_pdf(pages, *, today, price, counts, site):
-    """One PDF: a cover with the headline counts and contents, then one page per picture.
-
-    pages: [(label, sheet html, zoom)] in order. counts: [(label, number)] for the four cover tiles.
-    Returns PDF bytes, or None if it cannot be made.
-    """
+def brief_pdf(sheet, *, site, zoom=0.8):
+    """The whole brief on one A4 page, in the card's own style. PDF bytes, or None if it cannot be made."""
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
         print("Playwright not installed; sending the brief as text.")
         return None
     try:
-        doc = _pdf_doc(pages, today=today, price=price, counts=counts, site=site)
+        doc = (f'<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTS}">'
+               f"<style>{CSS}{PDF_CSS}</style></head><body><section class=\"pg\"><div class=\"body\">"
+               f'<div class="fit" style="zoom:{zoom}">{sheet}</div></div></section></body></html>')
         with sync_playwright() as p:
             browser = p.chromium.launch()
             page = browser.new_page()
@@ -269,28 +190,4 @@ def bundle_pdf(pages, *, today, price, counts, site):
             return pdf
     except Exception as exc:  # never block the brief on the PDF
         print(f"PDF failed ({exc}); sending text.")
-        return None
-
-
-def render_brief(page_html):
-    """PNG bytes of the card, or None if it cannot be drawn."""
-    try:
-        from playwright.sync_api import sync_playwright
-    except ImportError:
-        print("Playwright not installed; sending the brief as text.")
-        return None
-    try:
-        with sync_playwright() as p:
-            browser = p.chromium.launch()
-            page = browser.new_page(viewport={"width": WIDTH, "height": 800}, device_scale_factor=2)
-            try:
-                page.set_content(page_html, wait_until="networkidle", timeout=15000)
-            except Exception:  # fonts slow or blocked: draw with the fallback fonts
-                pass
-            page.evaluate("document.fonts && document.fonts.ready")
-            image = page.locator("#card").screenshot()
-            browser.close()
-            return image
-    except Exception as exc:  # never block the brief on drawing
-        print(f"Brief picture failed ({exc}); sending text.")
         return None
