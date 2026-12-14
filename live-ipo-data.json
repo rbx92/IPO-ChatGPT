@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-14T12:47:41+00:00",
+  "updatedAt": "2026-12-14T13:47:35+00:00",
   "ipos": [
     {
       "companyName": "Oravel Stays (OYO)",
@@ -21,7 +21,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/oyo-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T18:06:25",
+      "subscriptionUpdatedAt": "2026-12-14T18:56:01",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18"
     },
@@ -43,7 +43,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/atomberg-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T18:06:26",
+      "subscriptionUpdatedAt": "2026-12-14T18:56:02",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18"
     },
@@ -65,7 +65,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/govindah-nutrition-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T18:06:27",
+      "subscriptionUpdatedAt": "2026-12-14T18:56:02",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18"
     },
@@ -133,7 +133,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/incred-holdings-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
+      "subscriptionUpdatedAt": "2026-12-14T13:47:35+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "INCRDFIN",
@@ -157,7 +157,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/veritas-finance-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
+      "subscriptionUpdatedAt": "2026-12-14T13:47:35+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "VERITASFIN",
@@ -181,7 +181,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/aditya-creative-ornaments-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
+      "subscriptionUpdatedAt": "2026-12-14T13:47:35+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "ACOL",
