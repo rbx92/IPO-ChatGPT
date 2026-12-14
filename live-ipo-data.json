@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-14T12:15:48+00:00",
+  "updatedAt": "2026-12-14T12:47:41+00:00",
   "ipos": [
     {
       "companyName": "Oravel Stays (OYO)",
@@ -10,10 +10,10 @@
       "applicationEnd": "15 Dec 2026",
       "issuePrice": null,
       "priceBand": "₹12 - ₹13",
-      "qib": "0.89x",
-      "hni": "0.44x",
-      "retail": "1.46x",
-      "total": "0.87x",
+      "qib": "0.82x",
+      "hni": "0.40x",
+      "retail": "1.33x",
+      "total": "0.80x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -21,10 +21,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/oyo-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T17:44:00",
+      "subscriptionUpdatedAt": "2026-12-14T18:06:25",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2026-12-18"
     },
     {
       "companyName": "Atomberg Technologies",
@@ -34,9 +33,9 @@
       "issuePrice": null,
       "priceBand": "₹120 - ₹127",
       "qib": "1.08x",
-      "hni": "35.29x",
-      "retail": "30.63x",
-      "total": "15.73x",
+      "hni": "39.37x",
+      "retail": "30.38x",
+      "total": "16.79x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -44,10 +43,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/atomberg-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T17:44:00",
+      "subscriptionUpdatedAt": "2026-12-14T18:06:26",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2026-12-18"
     },
     {
       "companyName": "Govindah Nutrition",
@@ -67,7 +65,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/govindah-nutrition-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T17:35:58",
+      "subscriptionUpdatedAt": "2026-12-14T18:06:27",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18"
     },
@@ -89,7 +87,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/social-worth-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T17:45:00",
+      "subscriptionUpdatedAt": "2026-12-14T17:55:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
       "subscriptionSource": "Chittorgarh"
@@ -112,7 +110,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/lalbaba-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T17:44:00",
+      "subscriptionUpdatedAt": "2026-12-14T17:53:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
       "subscriptionSource": "Chittorgarh"
@@ -135,7 +133,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/incred-holdings-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T12:15:48+00:00",
+      "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "INCRDFIN",
@@ -159,7 +157,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/veritas-finance-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T12:15:48+00:00",
+      "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "VERITASFIN",
@@ -183,7 +181,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/aditya-creative-ornaments-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T12:15:48+00:00",
+      "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "ACOL",
@@ -206,7 +204,7 @@
       "source": "Groww",
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
-      "subscriptionUpdatedAt": "2026-12-14T12:15:48+00:00",
+      "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
       "subscriptionSource": "Chittorgarh",
       "symbol": "SOBO"
     },
@@ -228,7 +226,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/mehta-hitech-industries-ipo",
-      "subscriptionUpdatedAt": "2026-12-14T12:15:48+00:00",
+      "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
       "allotmentDate": "2026-12-11",
       "expectedListingDate": "2026-12-15",
       "symbol": "MEHTAHITEC"
