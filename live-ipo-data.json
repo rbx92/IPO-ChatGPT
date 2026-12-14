@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-14T13:47:35+00:00",
+  "updatedAt": "2026-12-14T14:15:30+00:00",
   "ipos": [
     {
       "companyName": "Oravel Stays (OYO)",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/oyo-ipo",
       "subscriptionUpdatedAt": "2026-12-14T18:56:01",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "PRISMOYO"
     },
     {
       "companyName": "Atomberg Technologies",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/atomberg-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-14T18:56:02",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "ATOMBERG"
     },
     {
       "companyName": "Govindah Nutrition",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/govindah-nutrition-ipo",
       "subscriptionUpdatedAt": "2026-12-14T18:56:02",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "GOVIN"
     },
     {
       "companyName": "Social Worth Technologies (Fibe)",
@@ -90,7 +93,8 @@
       "subscriptionUpdatedAt": "2026-12-14T17:55:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "FIBE"
     },
     {
       "companyName": "Lalbaba Engineering",
@@ -113,7 +117,8 @@
       "subscriptionUpdatedAt": "2026-12-14T17:53:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "LALBABA"
     },
     {
       "companyName": "Incred Holdings",
@@ -280,53 +285,57 @@
     {
       "companyName": "Gujarat Victory Forgings",
       "currentPrice": null,
-      "listingDate": "09 Dec 2026",
+      "listingDate": "2026-12-14",
       "applicationEnd": "09 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 152.0,
       "priceBand": "₹142 - ₹152",
       "qib": "1.45x",
       "hni": "5.89x",
       "retail": "2.53x",
       "total": "2.94x",
-      "listingGain": null,
+      "listingGain": "0.0%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/gujarat-victory-forging-ipo",
       "subscriptionUpdatedAt": "2026-12-11T06:15:03+00:00",
       "allotmentDate": "2026-12-10",
       "expectedListingDate": "2026-12-14",
-      "symbol": "GUJVICTORY"
+      "symbol": "GUJVICTORY",
+      "listingPrice": 152.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Shreyas Fabtech",
       "currentPrice": null,
-      "listingDate": "09 Dec 2026",
+      "listingDate": "2026-12-14",
       "applicationEnd": "09 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 70.0,
       "priceBand": "₹66 - ₹70",
       "qib": "3.52x",
       "hni": "13.46x",
       "retail": "5.42x",
       "total": "7.09x",
-      "listingGain": null,
+      "listingGain": "14.2%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/shreyas-fabtech-ipo",
       "subscriptionUpdatedAt": "2026-12-11T06:15:03+00:00",
       "allotmentDate": "2026-12-10",
       "expectedListingDate": "2026-12-14",
-      "symbol": "SFABTECH"
+      "symbol": "SFABTECH",
+      "listingPrice": 79.95,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Yogiraj Powertech",
       "currentPrice": null,
-      "listingDate": "09 Dec 2026",
+      "listingDate": "2026-12-14",
       "applicationEnd": "09 Dec 2026",
       "issuePrice": 81.0,
       "priceBand": null,
@@ -334,17 +343,19 @@
       "hni": "0.61x",
       "retail": "2.92x",
       "total": "1.71x",
-      "listingGain": null,
+      "listingGain": "0.0%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/yogiraj-powertech-ipo",
       "subscriptionUpdatedAt": "2026-12-10T09:43:20+00:00",
       "allotmentDate": "2026-12-10",
       "expectedListingDate": "2026-12-14",
-      "symbol": "YOGIRAJ"
+      "symbol": "YOGIRAJ",
+      "listingPrice": 81.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Integris Medtech",
