@@ -2,6 +2,10 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 
+## 2.8.0 - 2026-12-14
+- Filters: the Listing gain and Current gain sliders are replaced by one **Gain gap** slider (current gain − listing gain, in percentage points). It sets a maximum: negative means the stock now trades below its listing-day gain. Quick picks: Any, ≤ 0, ≤ −15, ≤ −30, ≤ −50.
+- Sort: new "Gain gap: Most negative first" option.
+
 ## 2.7.0 - 2026-12-12
 - Morning brief is back to four sections: Listing today and Open now are added to the picture card, before Pullback signal and Anchor lock-in. The Open IPOs picture is sent first, as a separate photo, when any IPO is open. `--no-picture` skips it.
 - Brief summary line: listing · open (✨ at QIB ≥ 10x) · in buy zone · lock-in.
