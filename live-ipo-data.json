@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-15T11:15:56+00:00",
+  "updatedAt": "2026-12-15T11:24:26+00:00",
   "ipos": [
     {
       "companyName": "Oravel Stays (OYO)",
@@ -24,7 +24,8 @@
       "subscriptionUpdatedAt": "2026-12-15T16:44:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "PRISMOYO"
     },
     {
       "companyName": "Atomberg Technologies",
@@ -47,7 +48,8 @@
       "subscriptionUpdatedAt": "2026-12-15T16:44:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "ATOMBERG"
     },
     {
       "companyName": "Govindah Nutrition",
@@ -69,7 +71,8 @@
       "sourceUrl": "https://groww.in/ipo/govindah-nutrition-ipo",
       "subscriptionUpdatedAt": "2026-12-15T16:36:19",
       "allotmentDate": "2026-12-16",
-      "expectedListingDate": "2026-12-18"
+      "expectedListingDate": "2026-12-18",
+      "symbol": "GOVIN"
     },
     {
       "companyName": "Dasra Healthcare",
@@ -91,7 +94,8 @@
       "sourceUrl": "https://groww.in/ipo/dasra-healthcare-ipo",
       "subscriptionUpdatedAt": "2026-12-15T16:36:19",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22"
+      "expectedListingDate": "2026-12-22",
+      "symbol": "DASRA"
     },
     {
       "companyName": "Meta Tech Ventures",
@@ -111,7 +115,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-15T16:24:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "METATECH"
     },
     {
       "companyName": "Paptech Corp",
@@ -133,7 +138,8 @@
       "sourceUrl": "https://groww.in/ipo/paptech-corp-ipo",
       "subscriptionUpdatedAt": "2026-12-15T16:26:09",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22"
+      "expectedListingDate": "2026-12-22",
+      "symbol": "PAPTECH"
     },
     {
       "companyName": "Social Worth Technologies (Fibe)",
@@ -279,71 +285,77 @@
     {
       "companyName": "Mehta Hitech Industries",
       "currentPrice": null,
-      "listingDate": "10 Dec 2026",
+      "listingDate": "2026-12-15",
       "applicationEnd": "10 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 240.0,
       "priceBand": "₹225 - ₹240",
       "qib": "65.14x",
       "hni": "227.48x",
       "retail": "33.58x",
       "total": "82.05x",
-      "listingGain": null,
+      "listingGain": "12.5%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/mehta-hitech-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
       "allotmentDate": "2026-12-11",
       "expectedListingDate": "2026-12-15",
-      "symbol": "MEHTAHITEC"
+      "symbol": "MEHTAHITEC",
+      "listingPrice": 270.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Milestone Gears",
       "currentPrice": null,
-      "listingDate": "10 Dec 2026",
+      "listingDate": "2026-12-15",
       "applicationEnd": "10 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 222.0,
       "priceBand": "₹211 - ₹222",
       "qib": "2.72x",
       "hni": "0.29x",
       "retail": "0.31x",
       "total": "1.00x",
-      "listingGain": null,
+      "listingGain": "2.3%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/milestone-gears-ipo",
       "subscriptionUpdatedAt": "2026-12-11T06:15:03+00:00",
       "allotmentDate": "2026-12-11",
       "expectedListingDate": "2026-12-15",
-      "symbol": "MILEGEARS"
+      "symbol": "MILEGEARS",
+      "listingPrice": 227.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Mother Agri Food",
       "currentPrice": null,
-      "listingDate": "10 Dec 2026",
+      "listingDate": "2026-12-15",
       "applicationEnd": "10 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 42.0,
       "priceBand": "₹40 - ₹42",
       "qib": "1.80x",
       "hni": "5.58x",
       "retail": "3.39x",
       "total": "3.57x",
-      "listingGain": null,
+      "listingGain": "7.1%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/mother-agri-food-ipo",
       "subscriptionUpdatedAt": "2026-12-11T06:15:03+00:00",
       "allotmentDate": "2026-12-11",
       "expectedListingDate": "2026-12-15",
-      "symbol": "MOTHERAGRI"
+      "symbol": "MOTHERAGRI",
+      "listingPrice": 45.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Gujarat Victory Forgings",
