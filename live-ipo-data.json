@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-15T14:15:33+00:00",
+  "updatedAt": "2026-12-15T14:47:37+00:00",
   "ipos": [
     {
       "companyName": "Dasra Healthcare",
@@ -21,10 +21,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/dasra-healthcare-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T18:45:52",
+      "subscriptionUpdatedAt": "2026-12-15T18:56:27",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22",
-      "symbol": "DASRA"
+      "expectedListingDate": "2026-12-22"
     },
     {
       "companyName": "Meta Tech Ventures",
@@ -44,8 +43,7 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-15T17:54:00",
-      "subscriptionSource": "Chittorgarh",
-      "symbol": "METATECH"
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Paptech Corp",
@@ -67,8 +65,7 @@
       "sourceUrl": "https://groww.in/ipo/paptech-corp-ipo",
       "subscriptionUpdatedAt": "2026-12-15T18:56:28",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22",
-      "symbol": "PAPTECH"
+      "expectedListingDate": "2026-12-22"
     },
     {
       "companyName": "Alps Digital Device",
@@ -90,8 +87,7 @@
       "sourceUrl": "https://groww.in/ipo/alps-digital-devices-ipo",
       "subscriptionUpdatedAt": "2026-12-15T18:56:28",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22",
-      "symbol": "ADD"
+      "expectedListingDate": "2026-12-22"
     },
     {
       "companyName": "Oravel Stays (OYO)",
@@ -183,7 +179,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/social-worth-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T13:47:33+00:00",
+      "subscriptionUpdatedAt": "2026-12-15T14:47:37+00:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
       "subscriptionSource": "Chittorgarh",
@@ -207,7 +203,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/lalbaba-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T13:47:33+00:00",
+      "subscriptionUpdatedAt": "2026-12-15T14:47:37+00:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
       "subscriptionSource": "Chittorgarh",
