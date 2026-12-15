@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-15T12:01:05+00:00",
+  "updatedAt": "2026-12-15T12:15:48+00:00",
   "ipos": [
     {
       "companyName": "Dasra Healthcare",
@@ -11,9 +11,9 @@
       "issuePrice": null,
       "priceBand": "₹184 - ₹194",
       "qib": "3.76x",
-      "hni": "0.95x",
+      "hni": "0.79x",
       "retail": "0.08x",
-      "total": "0.35x",
+      "total": "0.33x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "SME",
@@ -21,10 +21,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/dasra-healthcare-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T17:19:00",
+      "subscriptionUpdatedAt": "2026-12-15T17:35:59",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2026-12-22"
     },
     {
       "companyName": "Meta Tech Ventures",
@@ -43,7 +42,7 @@
       "source": "Groww",
       "status": "Open",
       "stage": "Apply",
-      "subscriptionUpdatedAt": "2026-12-15T17:19:00",
+      "subscriptionUpdatedAt": "2026-12-15T17:34:00",
       "subscriptionSource": "Chittorgarh"
     },
     {
@@ -64,7 +63,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/paptech-corp-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T17:25:57",
+      "subscriptionUpdatedAt": "2026-12-15T17:36:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22"
     },
@@ -75,10 +74,10 @@
       "applicationEnd": "17 Dec 2026",
       "issuePrice": null,
       "priceBand": "₹112 - ₹118",
-      "qib": "4.50x",
-      "hni": "0.46x",
+      "qib": "4.51x",
+      "hni": "0.34x",
       "retail": "0.09x",
-      "total": "1.43x",
+      "total": "1.33x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "SME",
@@ -86,10 +85,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/alps-digital-devices-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T17:20:00",
+      "subscriptionUpdatedAt": "2026-12-15T17:36:01",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2026-12-22"
     },
     {
       "companyName": "Oravel Stays (OYO)",
@@ -155,7 +153,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/govindah-nutrition-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T17:19:00",
+      "subscriptionUpdatedAt": "2026-12-15T17:34:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
       "subscriptionSource": "Chittorgarh"
@@ -178,7 +176,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/social-worth-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T12:01:05+00:00",
+      "subscriptionUpdatedAt": "2026-12-15T12:15:48+00:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
       "subscriptionSource": "Chittorgarh",
@@ -202,7 +200,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/lalbaba-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-15T12:01:05+00:00",
+      "subscriptionUpdatedAt": "2026-12-15T12:15:48+00:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
       "subscriptionSource": "Chittorgarh",
