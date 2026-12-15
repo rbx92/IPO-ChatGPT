@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-15T13:47:33+00:00",
+  "updatedAt": "2026-12-15T14:15:33+00:00",
   "ipos": [
     {
       "companyName": "Dasra Healthcare",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/dasra-healthcare-ipo",
       "subscriptionUpdatedAt": "2026-12-15T18:45:52",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22"
+      "expectedListingDate": "2026-12-22",
+      "symbol": "DASRA"
     },
     {
       "companyName": "Meta Tech Ventures",
@@ -43,7 +44,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-15T17:54:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "METATECH"
     },
     {
       "companyName": "Paptech Corp",
@@ -65,7 +67,8 @@
       "sourceUrl": "https://groww.in/ipo/paptech-corp-ipo",
       "subscriptionUpdatedAt": "2026-12-15T18:56:28",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22"
+      "expectedListingDate": "2026-12-22",
+      "symbol": "PAPTECH"
     },
     {
       "companyName": "Alps Digital Device",
@@ -87,7 +90,8 @@
       "sourceUrl": "https://groww.in/ipo/alps-digital-devices-ipo",
       "subscriptionUpdatedAt": "2026-12-15T18:56:28",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22"
+      "expectedListingDate": "2026-12-22",
+      "symbol": "ADD"
     },
     {
       "companyName": "Oravel Stays (OYO)",
@@ -110,7 +114,8 @@
       "subscriptionUpdatedAt": "2026-12-15T17:54:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "PRISMOYO"
     },
     {
       "companyName": "Atomberg Technologies",
@@ -133,7 +138,8 @@
       "subscriptionUpdatedAt": "2026-12-15T17:54:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "ATOMBERG"
     },
     {
       "companyName": "Govindah Nutrition",
@@ -156,7 +162,8 @@
       "subscriptionUpdatedAt": "2026-12-15T17:54:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "GOVIN"
     },
     {
       "companyName": "Social Worth Technologies (Fibe)",
