@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-16T13:47:47+00:00",
+  "updatedAt": "2026-12-16T14:15:36+00:00",
   "ipos": [
     {
       "companyName": "Svatantra Microfin",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/svatantra-microfin-ipo",
       "subscriptionUpdatedAt": "2026-12-16T18:56:05",
       "allotmentDate": "2026-12-21",
-      "expectedListingDate": "2026-12-23"
+      "expectedListingDate": "2026-12-23",
+      "symbol": "SVATANTRA"
     },
     {
       "companyName": "Sillverton Industries",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/sillverton-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-16T18:56:06",
       "allotmentDate": "2026-12-21",
-      "expectedListingDate": "2026-12-23"
+      "expectedListingDate": "2026-12-23",
+      "symbol": "SILLVERTON"
     },
     {
       "companyName": "Dasra Healthcare",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/dasra-healthcare-ipo",
       "subscriptionUpdatedAt": "2026-12-16T18:56:06",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22"
+      "expectedListingDate": "2026-12-22",
+      "symbol": "DASRA"
     },
     {
       "companyName": "Meta Tech Ventures",
@@ -87,7 +90,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-16T17:54:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "METATECH"
     },
     {
       "companyName": "Paptech Corp",
@@ -109,7 +113,8 @@
       "sourceUrl": "https://groww.in/ipo/paptech-corp-ipo",
       "subscriptionUpdatedAt": "2026-12-16T18:56:07",
       "allotmentDate": "2026-12-18",
-      "expectedListingDate": "2026-12-22"
+      "expectedListingDate": "2026-12-22",
+      "symbol": "PAPTECH"
     },
     {
       "companyName": "Alps Digital Device",
