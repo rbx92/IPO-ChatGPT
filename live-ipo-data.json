@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-16T06:47:41+00:00",
+  "updatedAt": "2026-12-16T06:57:37+00:00",
   "ipos": [
     {
       "companyName": "Svatantra Microfin",
@@ -24,7 +24,8 @@
       "subscriptionUpdatedAt": "2026-12-16T12:14:00",
       "allotmentDate": "2026-12-21",
       "expectedListingDate": "2026-12-23",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "SVATANTRA"
     },
     {
       "companyName": "Sillverton Industries",
@@ -47,7 +48,8 @@
       "subscriptionUpdatedAt": "2026-12-16T12:15:00",
       "allotmentDate": "2026-12-21",
       "expectedListingDate": "2026-12-23",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "SILLVERTON"
     },
     {
       "companyName": "Dasra Healthcare",
@@ -70,7 +72,8 @@
       "subscriptionUpdatedAt": "2026-12-16T12:15:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "DASRA"
     },
     {
       "companyName": "Meta Tech Ventures",
@@ -90,7 +93,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-16T12:14:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "METATECH"
     },
     {
       "companyName": "Paptech Corp",
@@ -113,7 +117,8 @@
       "subscriptionUpdatedAt": "2026-12-16T12:14:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "PAPTECH"
     },
     {
       "companyName": "Alps Digital Device",
@@ -136,7 +141,8 @@
       "subscriptionUpdatedAt": "2026-12-16T12:14:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "ADD"
     },
     {
       "companyName": "Oravel Stays (OYO)",
@@ -261,79 +267,85 @@
     {
       "companyName": "Incred Holdings",
       "currentPrice": null,
-      "listingDate": "11 Dec 2026",
+      "listingDate": "2026-12-16",
       "applicationEnd": "11 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 130.0,
       "priceBand": "₹123 - ₹130",
       "qib": "13.05x",
       "hni": "1.75x",
       "retail": "0.78x",
       "total": "4.35x",
-      "listingGain": null,
+      "listingGain": "-0.2%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/incred-holdings-ipo",
       "subscriptionUpdatedAt": "2026-12-15T13:47:33+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "INCRDFIN",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "listingPrice": 129.8,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Veritas Finance",
       "currentPrice": null,
-      "listingDate": "11 Dec 2026",
+      "listingDate": "2026-12-16",
       "applicationEnd": "11 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 351.0,
       "priceBand": "₹333 - ₹351",
       "qib": "3.07x",
       "hni": "0.53x",
       "retail": "0.15x",
       "total": "1.06x",
-      "listingGain": null,
+      "listingGain": "-7.4%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/veritas-finance-ipo",
       "subscriptionUpdatedAt": "2026-12-15T13:47:33+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "VERITASFIN",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "listingPrice": 325.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Aditya Creative",
       "currentPrice": null,
-      "listingDate": "11 Dec 2026",
+      "listingDate": "2026-12-16",
       "applicationEnd": "11 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 106.0,
       "priceBand": "₹101 - ₹106",
       "qib": "5.61x",
       "hni": "1.32x",
       "retail": "0.84x",
       "total": "1.40x",
-      "listingGain": null,
+      "listingGain": "-0.1%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/aditya-creative-ornaments-ipo",
       "subscriptionUpdatedAt": "2026-12-15T13:47:33+00:00",
       "allotmentDate": "2026-12-14",
       "expectedListingDate": "2026-12-16",
       "symbol": "ACOL",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "listingPrice": 105.9,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Sobo Films Holding",
       "currentPrice": null,
-      "listingDate": "11 Dec 2026",
+      "listingDate": "2026-12-16",
       "applicationEnd": "11 Dec 2026",
       "issuePrice": 81.0,
       "priceBand": null,
@@ -341,15 +353,17 @@
       "hni": "0.40x",
       "retail": "2.51x",
       "total": "1.41x",
-      "listingGain": null,
+      "listingGain": "-2.5%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "subscriptionUpdatedAt": "2026-12-14T12:47:41+00:00",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "SOBO"
+      "symbol": "SOBO",
+      "listingPrice": 79.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Mehta Hitech Industries",
