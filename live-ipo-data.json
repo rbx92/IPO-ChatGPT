@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-17T13:47:46+00:00",
+  "updatedAt": "2026-12-17T14:15:29+00:00",
   "ipos": [
     {
       "companyName": "Svatantra Microfin",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/svatantra-microfin-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:58",
       "allotmentDate": "2026-12-21",
-      "expectedListingDate": "2026-12-23"
+      "expectedListingDate": "2026-12-23",
+      "symbol": "SVATANTRA"
     },
     {
       "companyName": "Sillverton Industries",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/sillverton-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:58",
       "allotmentDate": "2026-12-21",
-      "expectedListingDate": "2026-12-23"
+      "expectedListingDate": "2026-12-23",
+      "symbol": "SILLVERTON"
     },
     {
       "companyName": "Appl Containers",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/appl-containers-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:59",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "APPLCONTNR"
     },
     {
       "companyName": "Hotel Polo Towers",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/hotel-polo-towers-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:59",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "HOTELPOLO"
     },
     {
       "companyName": "Ujin Pharma",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/ujin-pharma-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:56:00",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "UJINPHARMA"
     },
     {
       "companyName": "Carlsberg India",
@@ -133,7 +138,8 @@
       "sourceUrl": "https://groww.in/ipo/carlsberg-india-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:57",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "CARLINDIA"
     },
     {
       "companyName": "Harit Industries",
@@ -155,7 +161,8 @@
       "sourceUrl": "https://groww.in/ipo/harit-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:56:00",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "HARITIND"
     },
     {
       "companyName": "Dasra Healthcare",
@@ -178,7 +185,8 @@
       "subscriptionUpdatedAt": "2026-12-17T17:54:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "DASRA"
     },
     {
       "companyName": "Meta Tech Ventures",
@@ -198,7 +206,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-17T17:54:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "METATECH"
     },
     {
       "companyName": "Paptech Corp",
@@ -221,7 +230,8 @@
       "subscriptionUpdatedAt": "2026-12-17T17:54:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "PAPTECH"
     },
     {
       "companyName": "Alps Digital Device",
@@ -322,50 +332,54 @@
     {
       "companyName": "Social Worth Technologies (Fibe)",
       "currentPrice": null,
-      "listingDate": "14 Dec 2026",
+      "listingDate": "2026-12-17",
       "applicationEnd": "14 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 179.0,
       "priceBand": "₹170 - ₹179",
       "qib": "7.37x",
       "hni": "2.09x",
       "retail": "0.52x",
       "total": "2.76x",
-      "listingGain": null,
+      "listingGain": "-0.6%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/social-worth-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-17T12:15:57+00:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "FIBE"
+      "symbol": "FIBE",
+      "listingPrice": 177.95,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Lalbaba Engineering",
       "currentPrice": null,
-      "listingDate": "14 Dec 2026",
+      "listingDate": "2026-12-17",
       "applicationEnd": "14 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 422.0,
       "priceBand": "₹400 - ₹422",
       "qib": "141.11x",
       "hni": "67.01x",
       "retail": "15.61x",
       "total": "62.48x",
-      "listingGain": null,
+      "listingGain": "25.6%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/lalbaba-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-17T12:15:57+00:00",
       "allotmentDate": "2026-12-15",
       "expectedListingDate": "2026-12-17",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "LALBABA"
+      "symbol": "LALBABA",
+      "listingPrice": 530.05,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Incred Holdings",
