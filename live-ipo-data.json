@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-17T18:47:48+00:00",
+  "updatedAt": "2026-12-17T18:58:54+00:00",
   "ipos": [
     {
       "companyName": "Svatantra Microfin",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/svatantra-microfin-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:58",
       "allotmentDate": "2026-12-21",
-      "expectedListingDate": "2026-12-23"
+      "expectedListingDate": "2026-12-23",
+      "symbol": "SVATANTRA"
     },
     {
       "companyName": "Sillverton Industries",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/sillverton-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:58",
       "allotmentDate": "2026-12-21",
-      "expectedListingDate": "2026-12-23"
+      "expectedListingDate": "2026-12-23",
+      "symbol": "SILLVERTON"
     },
     {
       "companyName": "Appl Containers",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/appl-containers-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:59",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "APPLCONTNR"
     },
     {
       "companyName": "Hotel Polo Towers",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/hotel-polo-towers-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:59",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "HOTELPOLO"
     },
     {
       "companyName": "Ujin Pharma",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/ujin-pharma-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:56:00",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "UJINPHARMA"
     },
     {
       "companyName": "Carlsberg India",
@@ -133,7 +138,8 @@
       "sourceUrl": "https://groww.in/ipo/carlsberg-india-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:55:57",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "CARLINDIA"
     },
     {
       "companyName": "Harit Industries",
@@ -155,7 +161,8 @@
       "sourceUrl": "https://groww.in/ipo/harit-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-17T18:56:00",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "HARITIND"
     },
     {
       "companyName": "Dasra Healthcare",
