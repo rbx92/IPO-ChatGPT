@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-18T13:47:43+00:00",
+  "updatedAt": "2026-12-18T14:15:39+00:00",
   "ipos": [
     {
       "companyName": "Appl Containers",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/appl-containers-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:21",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "APPLCONTNR"
     },
     {
       "companyName": "Hotel Polo Towers",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/hotel-polo-towers-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:21",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "HOTELPOLO"
     },
     {
       "companyName": "Ujin Pharma",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/ujin-pharma-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:22",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "UJINPHARMA"
     },
     {
       "companyName": "Carlsberg India",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/carlsberg-india-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:19",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "CARLINDIA"
     },
     {
       "companyName": "NDR INVIT Trust",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:20",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-31"
+      "expectedListingDate": "2026-12-31",
+      "symbol": "NDRINVIT"
     },
     {
       "companyName": "Anjali Labtech",
@@ -133,7 +138,8 @@
       "sourceUrl": "https://groww.in/ipo/anjali-labtech-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:23",
       "allotmentDate": "2026-12-23",
-      "expectedListingDate": "2026-12-28"
+      "expectedListingDate": "2026-12-28",
+      "symbol": "ANJALILAB"
     },
     {
       "companyName": "Harit Industries",
@@ -155,7 +161,8 @@
       "sourceUrl": "https://groww.in/ipo/harit-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:22",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24"
+      "expectedListingDate": "2026-12-24",
+      "symbol": "HARITIND"
     },
     {
       "companyName": "Apar Advertisers",
@@ -177,7 +184,8 @@
       "sourceUrl": "https://groww.in/ipo/apar-advertisers-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:23",
       "allotmentDate": "2026-12-23",
-      "expectedListingDate": "2026-12-28"
+      "expectedListingDate": "2026-12-28",
+      "symbol": "APARADVT"
     },
     {
       "companyName": "Svatantra Microfin",
@@ -200,7 +208,8 @@
       "subscriptionUpdatedAt": "2026-12-18T17:53:00",
       "allotmentDate": "2026-12-21",
       "expectedListingDate": "2026-12-23",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "SVATANTRA"
     },
     {
       "companyName": "Sillverton Industries",
@@ -223,7 +232,8 @@
       "subscriptionUpdatedAt": "2026-12-18T17:53:00",
       "allotmentDate": "2026-12-21",
       "expectedListingDate": "2026-12-23",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "SILLVERTON"
     },
     {
       "companyName": "Dasra Healthcare",
@@ -321,74 +331,80 @@
     {
       "companyName": "Oravel Stays (OYO)",
       "currentPrice": null,
-      "listingDate": "15 Dec 2026",
+      "listingDate": "2026-12-18",
       "applicationEnd": "15 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 13.0,
       "priceBand": "₹12 - ₹13",
       "qib": "1.58x",
       "hni": "1.45x",
       "retail": "2.58x",
       "total": "1.73x",
-      "listingGain": null,
+      "listingGain": "3.8%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/oyo-ipo",
       "subscriptionUpdatedAt": "2026-12-18T12:47:50+00:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "PRISMOYO"
+      "symbol": "PRISMOYO",
+      "listingPrice": 13.5,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Atomberg Technologies",
       "currentPrice": null,
-      "listingDate": "15 Dec 2026",
+      "listingDate": "2026-12-18",
       "applicationEnd": "15 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 127.0,
       "priceBand": "₹120 - ₹127",
       "qib": "143.61x",
       "hni": "146.30x",
       "retail": "80.95x",
       "total": "132.30x",
-      "listingGain": null,
+      "listingGain": "30.7%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/atomberg-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-17T12:15:57+00:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "ATOMBERG"
+      "symbol": "ATOMBERG",
+      "listingPrice": 166.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Govindah Nutrition",
       "currentPrice": null,
-      "listingDate": "15 Dec 2026",
+      "listingDate": "2026-12-18",
       "applicationEnd": "15 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 178.0,
       "priceBand": "₹169 - ₹178",
       "qib": "3.88x",
       "hni": "1.92x",
       "retail": "2.17x",
       "total": "2.12x",
-      "listingGain": null,
+      "listingGain": "-20.0%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/govindah-nutrition-ipo",
       "subscriptionUpdatedAt": "2026-12-17T12:15:57+00:00",
       "allotmentDate": "2026-12-16",
       "expectedListingDate": "2026-12-18",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "GOVIN"
+      "symbol": "GOVIN",
+      "listingPrice": 142.4,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Social Worth Technologies (Fibe)",
