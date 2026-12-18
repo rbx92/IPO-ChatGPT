@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-18T14:15:39+00:00",
+  "updatedAt": "2026-12-18T14:47:46+00:00",
   "ipos": [
     {
       "companyName": "Appl Containers",
@@ -23,8 +23,7 @@
       "sourceUrl": "https://groww.in/ipo/appl-containers-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:21",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24",
-      "symbol": "APPLCONTNR"
+      "expectedListingDate": "2026-12-24"
     },
     {
       "companyName": "Hotel Polo Towers",
@@ -46,8 +45,7 @@
       "sourceUrl": "https://groww.in/ipo/hotel-polo-towers-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:21",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24",
-      "symbol": "HOTELPOLO"
+      "expectedListingDate": "2026-12-24"
     },
     {
       "companyName": "Ujin Pharma",
@@ -69,8 +67,7 @@
       "sourceUrl": "https://groww.in/ipo/ujin-pharma-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:22",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24",
-      "symbol": "UJINPHARMA"
+      "expectedListingDate": "2026-12-24"
     },
     {
       "companyName": "Carlsberg India",
@@ -92,8 +89,7 @@
       "sourceUrl": "https://groww.in/ipo/carlsberg-india-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:19",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24",
-      "symbol": "CARLINDIA"
+      "expectedListingDate": "2026-12-24"
     },
     {
       "companyName": "NDR INVIT Trust",
@@ -115,8 +111,7 @@
       "sourceUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:20",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-31",
-      "symbol": "NDRINVIT"
+      "expectedListingDate": "2026-12-31"
     },
     {
       "companyName": "Anjali Labtech",
@@ -138,8 +133,7 @@
       "sourceUrl": "https://groww.in/ipo/anjali-labtech-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:23",
       "allotmentDate": "2026-12-23",
-      "expectedListingDate": "2026-12-28",
-      "symbol": "ANJALILAB"
+      "expectedListingDate": "2026-12-28"
     },
     {
       "companyName": "Harit Industries",
@@ -161,8 +155,7 @@
       "sourceUrl": "https://groww.in/ipo/harit-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:22",
       "allotmentDate": "2026-12-22",
-      "expectedListingDate": "2026-12-24",
-      "symbol": "HARITIND"
+      "expectedListingDate": "2026-12-24"
     },
     {
       "companyName": "Apar Advertisers",
@@ -184,8 +177,7 @@
       "sourceUrl": "https://groww.in/ipo/apar-advertisers-ipo",
       "subscriptionUpdatedAt": "2026-12-18T18:56:23",
       "allotmentDate": "2026-12-23",
-      "expectedListingDate": "2026-12-28",
-      "symbol": "APARADVT"
+      "expectedListingDate": "2026-12-28"
     },
     {
       "companyName": "Svatantra Microfin",
@@ -253,7 +245,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/dasra-healthcare-ipo",
-      "subscriptionUpdatedAt": "2026-12-18T13:47:43+00:00",
+      "subscriptionUpdatedAt": "2026-12-18T14:47:46+00:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
       "subscriptionSource": "Chittorgarh",
@@ -276,7 +268,7 @@
       "source": "Groww",
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
-      "subscriptionUpdatedAt": "2026-12-18T13:47:43+00:00",
+      "subscriptionUpdatedAt": "2026-12-18T14:47:46+00:00",
       "subscriptionSource": "Chittorgarh",
       "symbol": "METATECH"
     },
@@ -298,7 +290,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/paptech-corp-ipo",
-      "subscriptionUpdatedAt": "2026-12-18T13:47:43+00:00",
+      "subscriptionUpdatedAt": "2026-12-18T14:47:46+00:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
       "subscriptionSource": "Chittorgarh",
