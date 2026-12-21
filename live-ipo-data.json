@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-21T21:47:38+00:00",
+  "updatedAt": "2026-12-21T22:02:45+00:00",
   "ipos": [
     {
       "companyName": "NDR INVIT Trust",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
       "subscriptionUpdatedAt": "2026-12-21T18:56:10",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-31"
+      "expectedListingDate": "2026-12-31",
+      "symbol": "NDRINVIT"
     },
     {
       "companyName": "Anjali Labtech",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/anjali-labtech-ipo",
       "subscriptionUpdatedAt": "2026-12-21T18:56:12",
       "allotmentDate": "2026-12-23",
-      "expectedListingDate": "2026-12-28"
+      "expectedListingDate": "2026-12-28",
+      "symbol": "ANJALILAB"
     },
     {
       "companyName": "Apar Advertisers",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/apar-advertisers-ipo",
       "subscriptionUpdatedAt": "2026-12-21T18:56:11",
       "allotmentDate": "2026-12-23",
-      "expectedListingDate": "2026-12-28"
+      "expectedListingDate": "2026-12-28",
+      "symbol": "APARADVT"
     },
     {
       "companyName": "Ecofuel Systems India",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/ecofuel-systems-india-ipo",
       "subscriptionUpdatedAt": "2026-12-21T18:56:09",
       "allotmentDate": "2026-12-24",
-      "expectedListingDate": "2026-12-29"
+      "expectedListingDate": "2026-12-29",
+      "symbol": "ECOFUEL"
     },
     {
       "companyName": "Neptune Holidays",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/neptune-holidays-ipo",
       "subscriptionUpdatedAt": "2026-12-21T18:56:11",
       "allotmentDate": "2026-12-24",
-      "expectedListingDate": "2026-12-29"
+      "expectedListingDate": "2026-12-29",
+      "symbol": "NEP"
     },
     {
       "companyName": "Appl Containers",
