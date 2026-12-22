@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-22T03:47:38+00:00",
+  "updatedAt": "2026-12-22T04:00:59+00:00",
   "ipos": [
     {
       "companyName": "NDR INVIT Trust",
@@ -56,9 +56,9 @@
       "issuePrice": null,
       "priceBand": "₹71 - ₹75",
       "qib": "1.68x",
-      "hni": "3.68x",
-      "retail": "3.28x",
-      "total": "2.97x",
+      "hni": "4.62x",
+      "retail": "3.38x",
+      "total": "3.16x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "SME",
@@ -66,9 +66,10 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/apar-advertisers-ipo",
-      "subscriptionUpdatedAt": "2026-12-21T18:56:11",
+      "subscriptionUpdatedAt": "2026-12-22T09:14:00",
       "allotmentDate": "2026-12-23",
-      "expectedListingDate": "2026-12-28"
+      "expectedListingDate": "2026-12-28",
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Ecofuel Systems India",
@@ -78,9 +79,9 @@
       "issuePrice": null,
       "priceBand": "₹102 - ₹108",
       "qib": "3.33x",
-      "hni": "0.84x",
+      "hni": "0.82x",
       "retail": "0.10x",
-      "total": "0.41x",
+      "total": "0.39x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "SME",
@@ -88,9 +89,10 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/ecofuel-systems-india-ipo",
-      "subscriptionUpdatedAt": "2026-12-21T18:56:09",
+      "subscriptionUpdatedAt": "2026-12-22T09:15:00",
       "allotmentDate": "2026-12-24",
-      "expectedListingDate": "2026-12-29"
+      "expectedListingDate": "2026-12-29",
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Neptune Holidays",
@@ -110,9 +112,10 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/neptune-holidays-ipo",
-      "subscriptionUpdatedAt": "2026-12-21T18:56:11",
+      "subscriptionUpdatedAt": "2026-12-22T09:14:00",
       "allotmentDate": "2026-12-24",
-      "expectedListingDate": "2026-12-29"
+      "expectedListingDate": "2026-12-29",
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Appl Containers",
@@ -132,7 +135,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/appl-containers-ipo",
-      "subscriptionUpdatedAt": "2026-12-22T03:47:38+00:00",
+      "subscriptionUpdatedAt": "2026-12-22T04:00:59+00:00",
       "allotmentDate": "2026-12-22",
       "expectedListingDate": "2026-12-24",
       "subscriptionSource": "Chittorgarh",
@@ -156,7 +159,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/hotel-polo-towers-ipo",
-      "subscriptionUpdatedAt": "2026-12-22T03:47:38+00:00",
+      "subscriptionUpdatedAt": "2026-12-22T04:00:59+00:00",
       "allotmentDate": "2026-12-22",
       "expectedListingDate": "2026-12-24",
       "subscriptionSource": "Chittorgarh",
@@ -180,7 +183,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/ujin-pharma-ipo",
-      "subscriptionUpdatedAt": "2026-12-22T03:47:38+00:00",
+      "subscriptionUpdatedAt": "2026-12-22T04:00:59+00:00",
       "allotmentDate": "2026-12-22",
       "expectedListingDate": "2026-12-24",
       "subscriptionSource": "Chittorgarh",
@@ -204,7 +207,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/carlsberg-india-ipo",
-      "subscriptionUpdatedAt": "2026-12-22T03:47:38+00:00",
+      "subscriptionUpdatedAt": "2026-12-22T04:00:59+00:00",
       "allotmentDate": "2026-12-22",
       "expectedListingDate": "2026-12-24",
       "subscriptionSource": "Chittorgarh",
@@ -228,7 +231,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/harit-industries-ipo",
-      "subscriptionUpdatedAt": "2026-12-22T03:47:38+00:00",
+      "subscriptionUpdatedAt": "2026-12-22T04:00:59+00:00",
       "allotmentDate": "2026-12-22",
       "expectedListingDate": "2026-12-24",
       "subscriptionSource": "Chittorgarh",
