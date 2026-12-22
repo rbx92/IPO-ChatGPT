@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-22T13:47:42+00:00",
+  "updatedAt": "2026-12-22T14:15:39+00:00",
   "ipos": [
     {
       "companyName": "Supreet Chemicals",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/supreet-chemicals-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:12",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "SUPREET"
     },
     {
       "companyName": "Krishna Buildspace",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/krishna-buildspace-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:12",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "KBUILD"
     },
     {
       "companyName": "Sagar Defence Engineering",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/sagar-defence-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:13",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "SDE"
     },
     {
       "companyName": "Ecofuel Systems India",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/ecofuel-systems-india-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:10",
       "allotmentDate": "2026-12-24",
-      "expectedListingDate": "2026-12-29"
+      "expectedListingDate": "2026-12-29",
+      "symbol": "ECOFUEL"
     },
     {
       "companyName": "Neptune Holidays",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/neptune-holidays-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:11",
       "allotmentDate": "2026-12-24",
-      "expectedListingDate": "2026-12-29"
+      "expectedListingDate": "2026-12-29",
+      "symbol": "NEP"
     },
     {
       "companyName": "Maharaja Polyfab",
@@ -131,7 +136,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-22T17:06:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "MAHARAJA"
     },
     {
       "companyName": "NDR INVIT Trust",
@@ -154,7 +160,8 @@
       "subscriptionUpdatedAt": "2026-12-22T17:00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-31",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "NDRINVIT"
     },
     {
       "companyName": "Anjali Labtech",
@@ -177,7 +184,8 @@
       "subscriptionUpdatedAt": "2026-12-22T17:46:00",
       "allotmentDate": "2026-12-23",
       "expectedListingDate": "2026-12-28",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "ANJALILAB"
     },
     {
       "companyName": "Apar Advertisers",
@@ -200,7 +208,8 @@
       "subscriptionUpdatedAt": "2026-12-22T17:54:00",
       "allotmentDate": "2026-12-23",
       "expectedListingDate": "2026-12-28",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "APARADVT"
     },
     {
       "companyName": "Appl Containers",
@@ -373,31 +382,33 @@
     {
       "companyName": "Dasra Healthcare",
       "currentPrice": null,
-      "listingDate": "17 Dec 2026",
+      "listingDate": "2026-12-22",
       "applicationEnd": "17 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 194.0,
       "priceBand": "₹184 - ₹194",
       "qib": "3.76x",
       "hni": "1.93x",
       "retail": "2.06x",
       "total": "2.04x",
-      "listingGain": null,
+      "listingGain": "-7.2%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/dasra-healthcare-ipo",
       "subscriptionUpdatedAt": "2026-12-21T13:47:38+00:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "DASRA"
+      "symbol": "DASRA",
+      "listingPrice": 180.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Meta Tech Ventures",
       "currentPrice": null,
-      "listingDate": "17 Dec 2026",
+      "listingDate": "2026-12-22",
       "applicationEnd": "17 Dec 2026",
       "issuePrice": 77.0,
       "priceBand": null,
@@ -405,63 +416,69 @@
       "hni": "--",
       "retail": "--",
       "total": "--",
-      "listingGain": null,
+      "listingGain": "-20.0%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "subscriptionUpdatedAt": "2026-12-21T13:47:38+00:00",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "METATECH"
+      "symbol": "METATECH",
+      "listingPrice": 61.6,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Paptech Corp",
       "currentPrice": null,
-      "listingDate": "17 Dec 2026",
+      "listingDate": "2026-12-22",
       "applicationEnd": "17 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 100.0,
       "priceBand": "₹95 - ₹100",
       "qib": "1.06x",
       "hni": "1.85x",
       "retail": "0.31x",
       "total": "1.12x",
-      "listingGain": null,
+      "listingGain": "0.1%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/paptech-corp-ipo",
       "subscriptionUpdatedAt": "2026-12-21T13:47:38+00:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "PAPTECH"
+      "symbol": "PAPTECH",
+      "listingPrice": 100.08,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Alps Digital Device",
       "currentPrice": null,
-      "listingDate": "17 Dec 2026",
+      "listingDate": "2026-12-22",
       "applicationEnd": "17 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 118.0,
       "priceBand": "₹112 - ₹118",
       "qib": "24.79x",
       "hni": "25.25x",
       "retail": "14.33x",
       "total": "20.04x",
-      "listingGain": null,
+      "listingGain": "0.0%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/alps-digital-devices-ipo",
       "subscriptionUpdatedAt": "2026-12-18T12:47:50+00:00",
       "allotmentDate": "2026-12-18",
       "expectedListingDate": "2026-12-22",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "ADD"
+      "symbol": "ADD",
+      "listingPrice": 118.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Oravel Stays (OYO)",
