@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-22T19:47:41+00:00",
+  "updatedAt": "2026-12-22T20:24:17+00:00",
   "ipos": [
     {
       "companyName": "Supreet Chemicals",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/supreet-chemicals-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:12",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "SUPREET"
     },
     {
       "companyName": "Krishna Buildspace",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/krishna-buildspace-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:12",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "KBUILD"
     },
     {
       "companyName": "Sagar Defence Engineering",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/sagar-defence-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:13",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "SDE"
     },
     {
       "companyName": "Ecofuel Systems India",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/ecofuel-systems-india-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:10",
       "allotmentDate": "2026-12-24",
-      "expectedListingDate": "2026-12-29"
+      "expectedListingDate": "2026-12-29",
+      "symbol": "ECOFUEL"
     },
     {
       "companyName": "Neptune Holidays",
@@ -111,7 +115,8 @@
       "sourceUrl": "https://groww.in/ipo/neptune-holidays-ipo",
       "subscriptionUpdatedAt": "2026-12-22T18:56:11",
       "allotmentDate": "2026-12-24",
-      "expectedListingDate": "2026-12-29"
+      "expectedListingDate": "2026-12-29",
+      "symbol": "NEP"
     },
     {
       "companyName": "Maharaja Polyfab",
@@ -131,7 +136,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-22T17:06:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "MAHARAJA"
     },
     {
       "companyName": "NDR INVIT Trust",
