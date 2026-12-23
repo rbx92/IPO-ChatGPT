@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-23T14:15:28+00:00",
+  "updatedAt": "2026-12-23T14:47:38+00:00",
   "ipos": [
     {
       "companyName": "Supreet Chemicals",
@@ -23,8 +23,7 @@
       "sourceUrl": "https://groww.in/ipo/supreet-chemicals-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:18",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30",
-      "symbol": "SUPREET"
+      "expectedListingDate": "2026-12-30"
     },
     {
       "companyName": "Krishna Buildspace",
@@ -46,8 +45,7 @@
       "sourceUrl": "https://groww.in/ipo/krishna-buildspace-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:19",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30",
-      "symbol": "KBUILD"
+      "expectedListingDate": "2026-12-30"
     },
     {
       "companyName": "Sagar Defence Engineering",
@@ -69,8 +67,7 @@
       "sourceUrl": "https://groww.in/ipo/sagar-defence-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:19",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30",
-      "symbol": "SDE"
+      "expectedListingDate": "2026-12-30"
     },
     {
       "companyName": "Maharaja Polyfab",
@@ -90,8 +87,7 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-23T17:07:00",
-      "subscriptionSource": "Chittorgarh",
-      "symbol": "MAHARAJA"
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Ecofuel Systems India",
@@ -159,7 +155,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
-      "subscriptionUpdatedAt": "2026-12-23T13:47:30+00:00",
+      "subscriptionUpdatedAt": "2026-12-23T14:47:38+00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-31",
       "subscriptionSource": "Chittorgarh",
@@ -183,7 +179,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/anjali-labtech-ipo",
-      "subscriptionUpdatedAt": "2026-12-23T13:47:30+00:00",
+      "subscriptionUpdatedAt": "2026-12-23T14:47:38+00:00",
       "allotmentDate": "2026-12-23",
       "expectedListingDate": "2026-12-28",
       "subscriptionSource": "Chittorgarh",
@@ -207,7 +203,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/apar-advertisers-ipo",
-      "subscriptionUpdatedAt": "2026-12-23T13:47:30+00:00",
+      "subscriptionUpdatedAt": "2026-12-23T14:47:38+00:00",
       "allotmentDate": "2026-12-23",
       "expectedListingDate": "2026-12-28",
       "subscriptionSource": "Chittorgarh",
