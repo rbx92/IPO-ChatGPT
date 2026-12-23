@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-23T19:47:40+00:00",
+  "updatedAt": "2026-12-23T19:55:33+00:00",
   "ipos": [
     {
       "companyName": "Supreet Chemicals",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/supreet-chemicals-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:18",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "SUPREET"
     },
     {
       "companyName": "Krishna Buildspace",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/krishna-buildspace-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:19",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "KBUILD"
     },
     {
       "companyName": "Sagar Defence Engineering",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/sagar-defence-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:19",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "SDE"
     },
     {
       "companyName": "Maharaja Polyfab",
@@ -87,7 +90,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-23T17:07:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "MAHARAJA"
     },
     {
       "companyName": "Ecofuel Systems India",
