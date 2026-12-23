@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-23T13:47:30+00:00",
+  "updatedAt": "2026-12-23T14:15:28+00:00",
   "ipos": [
     {
       "companyName": "Supreet Chemicals",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/supreet-chemicals-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:18",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "SUPREET"
     },
     {
       "companyName": "Krishna Buildspace",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/krishna-buildspace-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:19",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "KBUILD"
     },
     {
       "companyName": "Sagar Defence Engineering",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/sagar-defence-engineering-ipo",
       "subscriptionUpdatedAt": "2026-12-23T18:56:19",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30"
+      "expectedListingDate": "2026-12-30",
+      "symbol": "SDE"
     },
     {
       "companyName": "Maharaja Polyfab",
@@ -87,7 +90,8 @@
       "status": "Open",
       "stage": "Apply",
       "subscriptionUpdatedAt": "2026-12-23T17:07:00",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "MAHARAJA"
     },
     {
       "companyName": "Ecofuel Systems India",
@@ -110,7 +114,8 @@
       "subscriptionUpdatedAt": "2026-12-23T17:54:00",
       "allotmentDate": "2026-12-24",
       "expectedListingDate": "2026-12-29",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "ECOFUEL"
     },
     {
       "companyName": "Neptune Holidays",
@@ -133,7 +138,8 @@
       "subscriptionUpdatedAt": "2026-12-23T17:54:00",
       "allotmentDate": "2026-12-24",
       "expectedListingDate": "2026-12-29",
-      "subscriptionSource": "Chittorgarh"
+      "subscriptionSource": "Chittorgarh",
+      "symbol": "NEP"
     },
     {
       "companyName": "NDR INVIT Trust",
@@ -330,50 +336,54 @@
     {
       "companyName": "Svatantra Microfin",
       "currentPrice": null,
-      "listingDate": "18 Dec 2026",
+      "listingDate": "2026-12-23",
       "applicationEnd": "18 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 110.0,
       "priceBand": "₹104 - ₹110",
       "qib": "5.06x",
       "hni": "1.57x",
       "retail": "0.93x",
       "total": "2.24x",
-      "listingGain": null,
+      "listingGain": "1.8%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/svatantra-microfin-ipo",
       "subscriptionUpdatedAt": "2026-12-21T13:47:38+00:00",
       "allotmentDate": "2026-12-21",
       "expectedListingDate": "2026-12-23",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "SVATANTRA"
+      "symbol": "SVATANTRA",
+      "listingPrice": 112.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Sillverton Industries",
       "currentPrice": null,
-      "listingDate": "18 Dec 2026",
+      "listingDate": "2026-12-23",
       "applicationEnd": "18 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 72.0,
       "priceBand": "₹68 - ₹72",
       "qib": "3.23x",
       "hni": "16.10x",
       "retail": "5.77x",
       "total": "7.30x",
-      "listingGain": null,
+      "listingGain": "-1.4%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/sillverton-industries-ipo",
       "subscriptionUpdatedAt": "2026-12-21T13:47:38+00:00",
       "allotmentDate": "2026-12-21",
       "expectedListingDate": "2026-12-23",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "SILLVERTON"
+      "symbol": "SILLVERTON",
+      "listingPrice": 71.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Dasra Healthcare",
