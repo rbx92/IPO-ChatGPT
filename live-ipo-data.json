@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-24T12:15:35+00:00",
+  "updatedAt": "2026-12-24T12:47:21+00:00",
   "ipos": [
     {
       "companyName": "Supreet Chemicals",
@@ -21,7 +21,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/supreet-chemicals-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T17:29:00",
+      "subscriptionUpdatedAt": "2026-12-24T17:54:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-30",
       "subscriptionSource": "Chittorgarh"
@@ -44,7 +44,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/krishna-buildspace-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T17:29:00",
+      "subscriptionUpdatedAt": "2026-12-24T17:54:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-30",
       "subscriptionSource": "Chittorgarh"
@@ -67,7 +67,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/sagar-defence-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T17:30:00",
+      "subscriptionUpdatedAt": "2026-12-24T17:54:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-30",
       "subscriptionSource": "Chittorgarh"
@@ -89,7 +89,7 @@
       "source": "Groww",
       "status": "Open",
       "stage": "Apply",
-      "subscriptionUpdatedAt": "2026-12-24T17:34:00",
+      "subscriptionUpdatedAt": "2026-12-24T17:54:00",
       "subscriptionSource": "Chittorgarh"
     },
     {
@@ -158,7 +158,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T12:15:35+00:00",
+      "subscriptionUpdatedAt": "2026-12-24T12:47:21+00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-31",
       "subscriptionSource": "Chittorgarh",
