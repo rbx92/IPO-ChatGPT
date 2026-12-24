@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-24T11:18:29+00:00",
+  "updatedAt": "2026-12-24T11:30:58+00:00",
   "ipos": [
     {
       "companyName": "Supreet Chemicals",
@@ -21,7 +21,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/supreet-chemicals-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T16:46:26",
+      "subscriptionUpdatedAt": "2026-12-24T16:56:14",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-30"
     },
@@ -33,9 +33,9 @@
       "issuePrice": null,
       "priceBand": "₹129 - ₹136",
       "qib": "1.90x",
-      "hni": "9.98x",
-      "retail": "7.43x",
-      "total": "6.40x",
+      "hni": "9.95x",
+      "retail": "7.20x",
+      "total": "6.28x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -43,10 +43,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/krishna-buildspace-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T16:44:00",
+      "subscriptionUpdatedAt": "2026-12-24T16:56:15",
       "allotmentDate": "2026-12-28",
-      "expectedListingDate": "2026-12-30",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2026-12-30"
     },
     {
       "companyName": "Sagar Defence Engineering",
@@ -66,7 +65,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/sagar-defence-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T16:46:27",
+      "subscriptionUpdatedAt": "2026-12-24T16:56:16",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-30"
     },
@@ -87,7 +86,7 @@
       "source": "Groww",
       "status": "Open",
       "stage": "Apply",
-      "subscriptionUpdatedAt": "2026-12-24T16:34:00",
+      "subscriptionUpdatedAt": "2026-12-24T16:50:00",
       "subscriptionSource": "Chittorgarh"
     },
     {
@@ -108,7 +107,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/ecofuel-systems-india-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T11:18:29+00:00",
+      "subscriptionUpdatedAt": "2026-12-24T11:30:58+00:00",
       "allotmentDate": "2026-12-24",
       "expectedListingDate": "2026-12-29",
       "subscriptionSource": "Chittorgarh",
@@ -132,7 +131,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/neptune-holidays-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T11:18:29+00:00",
+      "subscriptionUpdatedAt": "2026-12-24T11:30:58+00:00",
       "allotmentDate": "2026-12-24",
       "expectedListingDate": "2026-12-29",
       "subscriptionSource": "Chittorgarh",
@@ -156,7 +155,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T11:18:29+00:00",
+      "subscriptionUpdatedAt": "2026-12-24T11:30:58+00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-31",
       "subscriptionSource": "Chittorgarh",
@@ -180,7 +179,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/anjali-labtech-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T11:18:29+00:00",
+      "subscriptionUpdatedAt": "2026-12-24T11:30:58+00:00",
       "allotmentDate": "2026-12-23",
       "expectedListingDate": "2026-12-28",
       "subscriptionSource": "Chittorgarh",
@@ -204,7 +203,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/apar-advertisers-ipo",
-      "subscriptionUpdatedAt": "2026-12-24T11:18:29+00:00",
+      "subscriptionUpdatedAt": "2026-12-24T11:30:58+00:00",
       "allotmentDate": "2026-12-23",
       "expectedListingDate": "2026-12-28",
       "subscriptionSource": "Chittorgarh",
