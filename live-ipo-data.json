@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-28T13:47:34+00:00",
+  "updatedAt": "2026-12-28T14:15:29+00:00",
   "ipos": [
     {
       "companyName": "Transline Technologies",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/transline-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-28T18:56:04",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "TRANSLINE"
     },
     {
       "companyName": "Oswal Cables",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/oswal-cables-ipo",
       "subscriptionUpdatedAt": "2026-12-28T18:56:03",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "OSWALCABLE"
     },
     {
       "companyName": "Shriram Food Industry",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/shriram-food-industry-ipo",
       "subscriptionUpdatedAt": "2026-12-28T18:56:04",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-01"
+      "expectedListingDate": "2027-01-01",
+      "symbol": "SFIL"
     },
     {
       "companyName": "Conceptia Technologies",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-28T18:56:05",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "CONCEPTIA"
     },
     {
       "companyName": "Supreet Chemicals",
@@ -259,50 +263,54 @@
     {
       "companyName": "Anjali Labtech",
       "currentPrice": null,
-      "listingDate": "22 Dec 2026",
+      "listingDate": "2026-12-28",
       "applicationEnd": "22 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 539.0,
       "priceBand": "₹512 - ₹539",
       "qib": "226.58x",
       "hni": "120.94x",
       "retail": "24.76x",
       "total": "103.03x",
-      "listingGain": null,
+      "listingGain": "49.8%",
       "currentGain": null,
       "stockType": "Mainboard",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/anjali-labtech-ipo",
       "subscriptionUpdatedAt": "2026-12-24T12:15:35+00:00",
       "allotmentDate": "2026-12-23",
       "expectedListingDate": "2026-12-28",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "ANJALILAB"
+      "symbol": "ANJALILAB",
+      "listingPrice": 807.4,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Apar Advertisers",
       "currentPrice": null,
-      "listingDate": "22 Dec 2026",
+      "listingDate": "2026-12-28",
       "applicationEnd": "22 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 75.0,
       "priceBand": "₹71 - ₹75",
       "qib": "4.93x",
       "hni": "11.82x",
       "retail": "10.31x",
       "total": "9.30x",
-      "listingGain": null,
+      "listingGain": "6.7%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/apar-advertisers-ipo",
       "subscriptionUpdatedAt": "2026-12-24T12:15:35+00:00",
       "allotmentDate": "2026-12-23",
       "expectedListingDate": "2026-12-28",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "APARADVT"
+      "symbol": "APARADVT",
+      "listingPrice": 80.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Appl Containers",
