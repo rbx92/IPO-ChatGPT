@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-28T07:47:35+00:00",
+  "updatedAt": "2026-12-28T08:00:56+00:00",
   "ipos": [
     {
       "companyName": "Transline Technologies",
@@ -11,7 +11,7 @@
       "issuePrice": null,
       "priceBand": "₹252 - ₹265",
       "qib": "0.42x",
-      "hni": "2.60x",
+      "hni": "2.58x",
       "retail": "0.37x",
       "total": "0.86x",
       "listingGain": null,
@@ -21,10 +21,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/transline-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-28T13:15:00",
+      "subscriptionUpdatedAt": "2026-12-28T13:26:00",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2027-01-04"
     },
     {
       "companyName": "Oswal Cables",
@@ -34,9 +33,9 @@
       "issuePrice": null,
       "priceBand": "₹100 - ₹106",
       "qib": "0.00x",
-      "hni": "0.23x",
-      "retail": "0.38x",
-      "total": "0.21x",
+      "hni": "0.22x",
+      "retail": "0.36x",
+      "total": "0.23x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -44,10 +43,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/oswal-cables-ipo",
-      "subscriptionUpdatedAt": "2026-12-28T13:14:00",
+      "subscriptionUpdatedAt": "2026-12-28T13:25:59",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2027-01-04"
     },
     {
       "companyName": "Shriram Food Industry",
@@ -57,9 +55,9 @@
       "issuePrice": null,
       "priceBand": "₹52 - ₹57",
       "qib": "7.82x",
-      "hni": "3.58x",
+      "hni": "3.61x",
       "retail": "0.22x",
-      "total": "1.27x",
+      "total": "1.28x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -67,10 +65,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/shriram-food-industry-ipo",
-      "subscriptionUpdatedAt": "2026-12-28T13:14:00",
+      "subscriptionUpdatedAt": "2026-12-28T13:26:00",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-01",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2027-01-01"
     },
     {
       "companyName": "Conceptia Technologies",
@@ -80,9 +77,9 @@
       "issuePrice": null,
       "priceBand": "₹77 - ₹81",
       "qib": "0.00x",
-      "hni": "22.46x",
-      "retail": "22.65x",
-      "total": "16.17x",
+      "hni": "15.88x",
+      "retail": "21.27x",
+      "total": "14.19x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "SME",
@@ -90,10 +87,9 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-28T13:15:00",
+      "subscriptionUpdatedAt": "2026-12-28T13:26:01",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04",
-      "subscriptionSource": "Chittorgarh"
+      "expectedListingDate": "2027-01-04"
     },
     {
       "companyName": "Supreet Chemicals",
@@ -113,7 +109,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/supreet-chemicals-ipo",
-      "subscriptionUpdatedAt": "2026-12-28T07:47:35+00:00",
+      "subscriptionUpdatedAt": "2026-12-28T08:00:56+00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-30",
       "subscriptionSource": "Chittorgarh",
@@ -137,7 +133,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/krishna-buildspace-ipo",
-      "subscriptionUpdatedAt": "2026-12-28T07:47:35+00:00",
+      "subscriptionUpdatedAt": "2026-12-28T08:00:56+00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-30",
       "subscriptionSource": "Chittorgarh",
@@ -161,7 +157,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/sagar-defence-engineering-ipo",
-      "subscriptionUpdatedAt": "2026-12-28T07:47:35+00:00",
+      "subscriptionUpdatedAt": "2026-12-28T08:00:56+00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-30",
       "subscriptionSource": "Chittorgarh",
@@ -184,7 +180,7 @@
       "source": "Groww",
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
-      "subscriptionUpdatedAt": "2026-12-28T07:47:35+00:00",
+      "subscriptionUpdatedAt": "2026-12-28T08:00:56+00:00",
       "subscriptionSource": "Chittorgarh",
       "symbol": "MAHARAJA"
     },
@@ -254,7 +250,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
-      "subscriptionUpdatedAt": "2026-12-28T07:47:35+00:00",
+      "subscriptionUpdatedAt": "2026-12-28T08:00:56+00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-31",
       "subscriptionSource": "Chittorgarh",
