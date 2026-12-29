@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-29T13:47:38+00:00",
+  "updatedAt": "2026-12-29T14:15:29+00:00",
   "ipos": [
     {
       "companyName": "Transline Technologies",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/transline-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-29T18:56:20",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "TRANSLINE"
     },
     {
       "companyName": "Oswal Cables",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/oswal-cables-ipo",
       "subscriptionUpdatedAt": "2026-12-29T18:56:19",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "OSWALCABLE"
     },
     {
       "companyName": "Shriram Food Industry",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/shriram-food-industry-ipo",
       "subscriptionUpdatedAt": "2026-12-29T18:56:20",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-01"
+      "expectedListingDate": "2027-01-01",
+      "symbol": "SFIL"
     },
     {
       "companyName": "Conceptia Technologies",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-29T18:56:21",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "CONCEPTIA"
     },
     {
       "companyName": "Supreet Chemicals",
@@ -187,50 +191,54 @@
     {
       "companyName": "Ecofuel Systems India",
       "currentPrice": null,
-      "listingDate": "23 Dec 2026",
+      "listingDate": "2026-12-29",
       "applicationEnd": "23 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 108.0,
       "priceBand": "₹102 - ₹108",
       "qib": "4.35x",
       "hni": "2.59x",
       "retail": "4.40x",
       "total": "3.71x",
-      "listingGain": null,
+      "listingGain": "-16.7%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/ecofuel-systems-india-ipo",
       "subscriptionUpdatedAt": "2026-12-24T12:15:35+00:00",
       "allotmentDate": "2026-12-24",
       "expectedListingDate": "2026-12-29",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "ECOFUEL"
+      "symbol": "ECOFUEL",
+      "listingPrice": 90.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "Neptune Holidays",
       "currentPrice": null,
-      "listingDate": "23 Dec 2026",
+      "listingDate": "2026-12-29",
       "applicationEnd": "23 Dec 2026",
-      "issuePrice": null,
+      "issuePrice": 72.0,
       "priceBand": "₹68 - ₹72",
       "qib": "2.46x",
       "hni": "2.97x",
       "retail": "0.24x",
       "total": "1.11x",
-      "listingGain": null,
+      "listingGain": "0.0%",
       "currentGain": null,
       "stockType": "SME",
       "source": "Groww",
-      "status": "Waiting for Listing",
-      "stage": "Waiting for Listing",
+      "status": "Listed",
+      "stage": "Listed",
       "sourceUrl": "https://groww.in/ipo/neptune-holidays-ipo",
       "subscriptionUpdatedAt": "2026-12-24T12:15:35+00:00",
       "allotmentDate": "2026-12-24",
       "expectedListingDate": "2026-12-29",
       "subscriptionSource": "Chittorgarh",
-      "symbol": "NEP"
+      "symbol": "NEP",
+      "listingPrice": 72.0,
+      "listingPriceBasis": "Groww official listing price"
     },
     {
       "companyName": "NDR INVIT Trust",
