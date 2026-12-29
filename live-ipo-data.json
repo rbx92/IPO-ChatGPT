@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-29T20:47:30+00:00",
+  "updatedAt": "2026-12-29T21:10:30+00:00",
   "ipos": [
     {
       "companyName": "Transline Technologies",
@@ -23,7 +23,8 @@
       "sourceUrl": "https://groww.in/ipo/transline-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-29T18:56:20",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "TRANSLINE"
     },
     {
       "companyName": "Oswal Cables",
@@ -45,7 +46,8 @@
       "sourceUrl": "https://groww.in/ipo/oswal-cables-ipo",
       "subscriptionUpdatedAt": "2026-12-29T18:56:19",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "OSWALCABLE"
     },
     {
       "companyName": "Shriram Food Industry",
@@ -67,7 +69,8 @@
       "sourceUrl": "https://groww.in/ipo/shriram-food-industry-ipo",
       "subscriptionUpdatedAt": "2026-12-29T18:56:20",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-01"
+      "expectedListingDate": "2027-01-01",
+      "symbol": "SFIL"
     },
     {
       "companyName": "Conceptia Technologies",
@@ -89,7 +92,8 @@
       "sourceUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
       "subscriptionUpdatedAt": "2026-12-29T18:56:21",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "symbol": "CONCEPTIA"
     },
     {
       "companyName": "Supreet Chemicals",
