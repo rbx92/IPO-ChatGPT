@@ -11,9 +11,9 @@
       "issuePrice": null,
       "priceBand": "₹252 - ₹265",
       "qib": "0.79x",
-      "hni": "9.08x",
-      "retail": "2.23x",
-      "total": "3.28x",
+      "hni": "9.12x",
+      "retail": "2.25x",
+      "total": "3.30x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -21,9 +21,10 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/transline-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-29T17:25:49",
+      "subscriptionUpdatedAt": "2026-12-29T17:30:00",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Oswal Cables",
@@ -33,9 +34,9 @@
       "issuePrice": null,
       "priceBand": "₹100 - ₹106",
       "qib": "0.46x",
-      "hni": "1.71x",
-      "retail": "1.66x",
-      "total": "1.33x",
+      "hni": "1.83x",
+      "retail": "1.76x",
+      "total": "1.40x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -43,9 +44,10 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/oswal-cables-ipo",
-      "subscriptionUpdatedAt": "2026-12-29T17:25:48",
+      "subscriptionUpdatedAt": "2026-12-29T17:29:00",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Shriram Food Industry",
@@ -55,9 +57,9 @@
       "issuePrice": null,
       "priceBand": "₹52 - ₹57",
       "qib": "15.81x",
-      "hni": "13.79x",
-      "retail": "2.20x",
-      "total": "5.69x",
+      "hni": "13.84x",
+      "retail": "2.23x",
+      "total": "5.73x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "Mainboard",
@@ -65,9 +67,10 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/shriram-food-industry-ipo",
-      "subscriptionUpdatedAt": "2026-12-29T17:25:50",
+      "subscriptionUpdatedAt": "2026-12-29T17:29:00",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-01"
+      "expectedListingDate": "2027-01-01",
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Conceptia Technologies",
@@ -77,9 +80,9 @@
       "issuePrice": null,
       "priceBand": "₹77 - ₹81",
       "qib": "0.01x",
-      "hni": "239.00x",
-      "retail": "247.65x",
-      "total": "179.89x",
+      "hni": "323.68x",
+      "retail": "250.55x",
+      "total": "195.15x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "SME",
@@ -87,9 +90,10 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-29T17:25:51",
+      "subscriptionUpdatedAt": "2026-12-29T17:34:00",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Supreet Chemicals",
