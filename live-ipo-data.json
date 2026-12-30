@@ -79,10 +79,10 @@
       "applicationEnd": "30 Dec 2026",
       "issuePrice": null,
       "priceBand": "₹77 - ₹81",
-      "qib": "195.28x",
-      "hni": "1443.70x",
-      "retail": "999.55x",
-      "total": "907.47x",
+      "qib": "239.27x",
+      "hni": "1996.72x",
+      "retail": "1076.50x",
+      "total": "1037.26x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "SME",
@@ -90,9 +90,10 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-30T16:47:12",
+      "subscriptionUpdatedAt": "2026-12-30T16:59:00",
       "allotmentDate": "2026-12-31",
-      "expectedListingDate": "2027-01-04"
+      "expectedListingDate": "2027-01-04",
+      "subscriptionSource": "Chittorgarh"
     },
     {
       "companyName": "Supreet Chemicals",
