@@ -39,6 +39,10 @@ jobs:
     timeout-minutes: 360
     steps:
       - uses: actions/checkout@v7
+        with:
+          # Start from the newest data. A run that waited behind a Groww refresh would
+          # otherwise use the older commit it was triggered on and fail to save.
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"

@@ -2,6 +2,9 @@
 
 Versions follow MAJOR.MINOR.PATCH. The current version is in `VERSION`.
 
+## 2.8.1 - 2026-12-30
+- Nightly update always starts from the latest saved data, so a run that waited behind a Groww refresh no longer fails to save.
+
 ## 2.8.0 - 2026-12-14
 - Filters: the Listing gain and Current gain sliders are replaced by one **Gain gap** slider (current gain − listing gain, in percentage points). It sets a maximum: negative means the stock now trades below its listing-day gain. Quick picks: Any, ≤ 0, ≤ −15, ≤ −30, ≤ −50.
 - Sort: new "Gain gap: Most negative first" option.
