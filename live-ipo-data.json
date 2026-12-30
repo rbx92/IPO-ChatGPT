@@ -1,7 +1,7 @@
 {
   "source": "https://groww.in/ipo",
   "subscriptionSource": "https://groww.in/ipo/subscription",
-  "updatedAt": "2026-12-30T12:15:35+00:00",
+  "updatedAt": "2026-12-30T12:47:22+00:00",
   "ipos": [
     {
       "companyName": "Transline Technologies",
@@ -21,7 +21,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/transline-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-30T17:29:00",
+      "subscriptionUpdatedAt": "2026-12-30T17:55:00",
       "allotmentDate": "2026-12-31",
       "expectedListingDate": "2027-01-04",
       "subscriptionSource": "Chittorgarh"
@@ -44,7 +44,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/oswal-cables-ipo",
-      "subscriptionUpdatedAt": "2026-12-30T17:29:00",
+      "subscriptionUpdatedAt": "2026-12-30T17:54:00",
       "allotmentDate": "2026-12-31",
       "expectedListingDate": "2027-01-04",
       "subscriptionSource": "Chittorgarh"
@@ -67,7 +67,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/shriram-food-industry-ipo",
-      "subscriptionUpdatedAt": "2026-12-30T17:29:00",
+      "subscriptionUpdatedAt": "2026-12-30T17:54:00",
       "allotmentDate": "2026-12-31",
       "expectedListingDate": "2027-01-01",
       "subscriptionSource": "Chittorgarh"
@@ -80,9 +80,9 @@
       "issuePrice": null,
       "priceBand": "₹77 - ₹81",
       "qib": "239.27x",
-      "hni": "1996.73x",
-      "retail": "1076.60x",
-      "total": "1037.31x",
+      "hni": "1996.78x",
+      "retail": "1077.10x",
+      "total": "1037.57x",
       "listingGain": null,
       "currentGain": null,
       "stockType": "SME",
@@ -90,7 +90,7 @@
       "status": "Open",
       "stage": "Apply",
       "sourceUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
-      "subscriptionUpdatedAt": "2026-12-30T17:30:00",
+      "subscriptionUpdatedAt": "2026-12-30T17:55:00",
       "allotmentDate": "2026-12-31",
       "expectedListingDate": "2027-01-04",
       "subscriptionSource": "Chittorgarh"
@@ -258,7 +258,7 @@
       "status": "Waiting for Listing",
       "stage": "Waiting for Listing",
       "sourceUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
-      "subscriptionUpdatedAt": "2026-12-30T12:15:35+00:00",
+      "subscriptionUpdatedAt": "2026-12-30T12:47:22+00:00",
       "allotmentDate": "2026-12-28",
       "expectedListingDate": "2026-12-31",
       "subscriptionSource": "Chittorgarh",
