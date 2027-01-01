@@ -12,7 +12,7 @@
     "listingGain": "48.20%",
     "currentGain": "-24.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -306,7 +306,7 @@
         "volume": 3200
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "EIMS",
     "isin": "INE0YUW01020",
@@ -326,7 +326,7 @@
     "listingGain": "90.00%",
     "currentGain": "412.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -625,7 +625,7 @@
         "volume": 22800
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "VANS",
     "isin": "INE2SO401011",
@@ -645,7 +645,7 @@
     "listingGain": "42.30%",
     "currentGain": "41.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "ACMEUNIV",
     "isin": "INE1KUL01020",
@@ -665,7 +665,7 @@
     "listingGain": "90.00%",
     "currentGain": "79.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -979,7 +979,7 @@
         "volume": 4000
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ROOPA",
     "isin": "INE2BTZ01011",
@@ -999,7 +999,7 @@
     "listingGain": "90.00%",
     "currentGain": "30.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -1328,7 +1328,7 @@
         "volume": 2400
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ROBOKIDZ",
     "isin": "INE1W8R01018",
@@ -1348,7 +1348,7 @@
     "listingGain": "90.00%",
     "currentGain": "100.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -1672,7 +1672,7 @@
         "volume": 1200
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "isin": "INE0GAN01010",
     "priceDate": "2027-01-01",
@@ -1681,7 +1681,7 @@
       "days": 30,
       "peakDate": "2026-11-13",
       "note": "Mixed selling: 62% of volume since the peak on down days",
-      "asOf": "2027-01-01"
+      "asOf": "2027-01-02"
     }
   },
   {
@@ -1698,7 +1698,7 @@
     "currentGain": "38.9%",
     "stockType": "SME",
     "isin": "INE0SVD01012",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -1716,7 +1716,7 @@
     "listingGain": "33.30%",
     "currentGain": "-17.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "AMTECH",
     "isin": "INE0RMA01019",
@@ -1736,7 +1736,7 @@
     "listingGain": "77.10%",
     "currentGain": "-7.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "QUALIANCE",
     "isin": "INE1XJ401012",
@@ -1756,7 +1756,7 @@
     "listingGain": "52.20%",
     "currentGain": "13.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "ASHUTOSH",
     "isin": "INE19FR01012",
@@ -1776,7 +1776,7 @@
     "listingGain": "90.00%",
     "currentGain": "81.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "SHANTIINOR",
     "isin": "INE1ZEE01019",
@@ -1796,7 +1796,7 @@
     "listingGain": "66.70%",
     "currentGain": "-7.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SFA01019",
     "priceDate": "2027-01-01",
@@ -1815,7 +1815,7 @@
     "listingGain": "74.20%",
     "currentGain": "183.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19QK01022",
     "priceDate": "2027-01-01",
@@ -1834,7 +1834,7 @@
     "listingGain": "90.00%",
     "currentGain": "121.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "CREDENT",
     "isin": "INE1KPX01025",
@@ -1854,7 +1854,7 @@
     "listingGain": "43.60%",
     "currentGain": "28.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "LAPL",
     "isin": "INE0X9I01023",
@@ -1874,7 +1874,7 @@
     "listingGain": "21.50%",
     "currentGain": "-36.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "GVELECTRIC",
     "isin": "INE1ZGR01024",
@@ -1894,7 +1894,7 @@
     "listingGain": "18.60%",
     "currentGain": "-8.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "AEGEUS",
     "isin": "INE0WR901013",
@@ -1914,7 +1914,7 @@
     "listingGain": "22.10%",
     "currentGain": "44.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1J5V01013",
     "priceDate": "2027-01-01",
@@ -1933,7 +1933,7 @@
     "listingGain": "56.10%",
     "currentGain": "295.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE288301026",
     "priceDate": "2027-01-01",
@@ -1952,7 +1952,7 @@
     "listingGain": "90.00%",
     "currentGain": "-47.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1N3Y01016",
     "priceDate": "2026-12-31",
@@ -1971,7 +1971,7 @@
     "listingGain": "90.00%",
     "currentGain": "121.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SRC01010",
     "priceDate": "2027-01-01",
@@ -1990,7 +1990,7 @@
     "listingGain": "66.20%",
     "currentGain": "210.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2KRP01017",
     "priceDate": "2027-01-01",
@@ -2009,7 +2009,7 @@
     "listingGain": "67.70%",
     "currentGain": "-7.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XE501015",
     "priceDate": "2027-01-01",
@@ -2028,7 +2028,7 @@
     "listingGain": "42.20%",
     "currentGain": "88.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1L0M01019",
     "priceDate": "2027-01-01",
@@ -2047,7 +2047,7 @@
     "listingGain": "90.00%",
     "currentGain": "15.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9I01017",
     "priceDate": "2027-01-01",
@@ -2066,7 +2066,7 @@
     "listingGain": "46.60%",
     "currentGain": "23.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SEO01013",
     "priceDate": "2027-01-01",
@@ -2085,7 +2085,7 @@
     "listingGain": "46.50%",
     "currentGain": "25.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2L0V01019",
     "priceDate": "2027-01-01",
@@ -2104,7 +2104,7 @@
     "listingGain": "90.00%",
     "currentGain": "141.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1RQS01010",
     "priceDate": "2027-01-01",
@@ -2123,7 +2123,7 @@
     "listingGain": "31.80%",
     "currentGain": "4.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1G2W01011",
     "priceDate": "2027-01-01",
@@ -2142,7 +2142,7 @@
     "listingGain": "53.40%",
     "currentGain": "348.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1L3801017",
     "priceDate": "2027-01-01",
@@ -2161,7 +2161,7 @@
     "listingGain": "39.00%",
     "currentGain": "-39.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CLW01015",
     "priceDate": "2026-12-22",
@@ -2180,7 +2180,7 @@
     "listingGain": "34.90%",
     "currentGain": "74.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2B6701015",
     "priceDate": "2027-01-01",
@@ -2199,7 +2199,7 @@
     "listingGain": "19.20%",
     "currentGain": "39.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE20PL01012",
     "priceDate": "2027-01-01",
@@ -2218,7 +2218,7 @@
     "listingGain": "39.10%",
     "currentGain": "479.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1OOJ01011",
     "priceDate": "2027-01-01",
@@ -2237,7 +2237,7 @@
     "listingGain": "17.10%",
     "currentGain": "73.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2B5L01011",
     "priceDate": "2027-01-01",
@@ -2256,7 +2256,7 @@
     "listingGain": "27.50%",
     "currentGain": "44.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1MTV01019",
     "priceDate": "2027-01-01",
@@ -2275,7 +2275,7 @@
     "listingGain": "31.40%",
     "currentGain": "97.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1KU201016",
     "priceDate": "2027-01-01",
@@ -2294,7 +2294,7 @@
     "listingGain": "28.40%",
     "currentGain": "-18.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZE201010",
     "priceDate": "2026-12-28",
@@ -2313,7 +2313,7 @@
     "listingGain": "90.00%",
     "currentGain": "31.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CEJ01017",
     "priceDate": "2027-01-01",
@@ -2332,7 +2332,7 @@
     "listingGain": "65.40%",
     "currentGain": "19.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -2641,7 +2641,7 @@
         "volume": 554936
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ORIENTCABL",
     "isin": "INE0J1N01028",
@@ -2661,7 +2661,7 @@
     "listingGain": "61.80%",
     "currentGain": "25.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -2975,7 +2975,7 @@
         "volume": 22163318
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "MONEYVIEW",
     "isin": "INE0PTN01011",
@@ -2995,7 +2995,7 @@
     "listingGain": "75.40%",
     "currentGain": "28.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
       {
@@ -3314,7 +3314,7 @@
         "volume": 13474236
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "symbol": "ADROITIND",
     "isin": "INE505M01015",
@@ -3334,352 +3334,8 @@
     "listingGain": "47.20%",
     "currentGain": "40.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
-    "priceHistory": [
-      {
-        "date": "2026-09-23",
-        "close": 748.8,
-        "volume": 53819166
-      },
-      {
-        "date": "2026-09-24",
-        "close": 811.8,
-        "volume": 34616895
-      },
-      {
-        "date": "2026-09-25",
-        "close": 728.2,
-        "volume": 39868612
-      },
-      {
-        "date": "2026-09-28",
-        "close": 716.95,
-        "volume": 32329516
-      },
-      {
-        "date": "2026-09-29",
-        "close": 746.85,
-        "volume": 19165676
-      },
-      {
-        "date": "2026-09-30",
-        "close": 749.5,
-        "volume": 14878799
-      },
-      {
-        "date": "2026-10-01",
-        "close": 714.35,
-        "volume": 9051439
-      },
-      {
-        "date": "2026-10-05",
-        "close": 677.15,
-        "volume": 7086619
-      },
-      {
-        "date": "2026-10-06",
-        "close": 712.75,
-        "volume": 16745828
-      },
-      {
-        "date": "2026-10-07",
-        "close": 720.3,
-        "volume": 6998382
-      },
-      {
-        "date": "2026-10-08",
-        "close": 681.45,
-        "volume": 2851174
-      },
-      {
-        "date": "2026-10-09",
-        "close": 705.85,
-        "volume": 3911059
-      },
-      {
-        "date": "2026-10-12",
-        "close": 692.2,
-        "volume": 1416671
-      },
-      {
-        "date": "2026-10-13",
-        "close": 691.95,
-        "volume": 2016749
-      },
-      {
-        "date": "2026-10-14",
-        "close": 767.25,
-        "volume": 21235467
-      },
-      {
-        "date": "2026-10-15",
-        "close": 758.45,
-        "volume": 12767781
-      },
-      {
-        "date": "2026-10-16",
-        "close": 713.8,
-        "volume": 4993079
-      },
-      {
-        "date": "2026-10-19",
-        "close": 686.7,
-        "volume": 1776806
-      },
-      {
-        "date": "2026-10-21",
-        "close": 695.95,
-        "volume": 11073650
-      },
-      {
-        "date": "2026-10-22",
-        "close": 677.4,
-        "volume": 2349820
-      },
-      {
-        "date": "2026-10-23",
-        "close": 649.7,
-        "volume": 1867860
-      },
-      {
-        "date": "2026-10-26",
-        "close": 658.25,
-        "volume": 1564784
-      },
-      {
-        "date": "2026-10-27",
-        "close": 653.9,
-        "volume": 781222
-      },
-      {
-        "date": "2026-10-28",
-        "close": 638.45,
-        "volume": 642321
-      },
-      {
-        "date": "2026-10-29",
-        "close": 642.55,
-        "volume": 934777
-      },
-      {
-        "date": "2026-10-30",
-        "close": 635.5,
-        "volume": 1417566
-      },
-      {
-        "date": "2026-11-02",
-        "close": 640.9,
-        "volume": 519403
-      },
-      {
-        "date": "2026-11-03",
-        "close": 636.0,
-        "volume": 438810
-      },
-      {
-        "date": "2026-11-04",
-        "close": 646.35,
-        "volume": 445157
-      },
-      {
-        "date": "2026-11-05",
-        "close": 649.9,
-        "volume": 464539
-      },
-      {
-        "date": "2026-11-06",
-        "close": 634.75,
-        "volume": 323948
-      },
-      {
-        "date": "2026-11-09",
-        "close": 617.85,
-        "volume": 538555
-      },
-      {
-        "date": "2026-11-11",
-        "close": 686.8,
-        "volume": 3985621
-      },
-      {
-        "date": "2026-11-12",
-        "close": 700.1,
-        "volume": 2486167
-      },
-      {
-        "date": "2026-11-13",
-        "close": 739.2,
-        "volume": 7010725
-      },
-      {
-        "date": "2026-11-16",
-        "close": 693.8,
-        "volume": 1792656
-      },
-      {
-        "date": "2026-11-17",
-        "close": 692.8,
-        "volume": 79904
-      },
-      {
-        "date": "2026-11-18",
-        "close": 675.8,
-        "volume": 340457
-      },
-      {
-        "date": "2026-11-19",
-        "close": 661.95,
-        "volume": 490499
-      },
-      {
-        "date": "2026-11-20",
-        "close": 650.35,
-        "volume": 325821
-      },
-      {
-        "date": "2026-11-23",
-        "close": 651.1,
-        "volume": 404641
-      },
-      {
-        "date": "2026-11-25",
-        "close": 646.3,
-        "volume": 225342
-      },
-      {
-        "date": "2026-11-26",
-        "close": 655.15,
-        "volume": 266332
-      },
-      {
-        "date": "2026-11-27",
-        "close": 652.3,
-        "volume": 159886
-      },
-      {
-        "date": "2026-11-30",
-        "close": 659.75,
-        "volume": 14913
-      },
-      {
-        "date": "2026-12-01",
-        "close": 656.65,
-        "volume": 168269
-      },
-      {
-        "date": "2026-12-02",
-        "close": 666.15,
-        "volume": 391007
-      },
-      {
-        "date": "2026-12-03",
-        "close": 663.35,
-        "volume": 223420
-      },
-      {
-        "date": "2026-12-04",
-        "close": 654.5,
-        "volume": 177892
-      },
-      {
-        "date": "2026-12-07",
-        "close": 652.85,
-        "volume": 160412
-      },
-      {
-        "date": "2026-12-08",
-        "close": 650.35,
-        "volume": 154594
-      },
-      {
-        "date": "2026-12-09",
-        "close": 646.2,
-        "volume": 150379
-      },
-      {
-        "date": "2026-12-10",
-        "close": 641.8,
-        "volume": 141098
-      },
-      {
-        "date": "2026-12-11",
-        "close": 640.8,
-        "volume": 165639
-      },
-      {
-        "date": "2026-12-14",
-        "close": 633.0,
-        "volume": 106248
-      },
-      {
-        "date": "2026-12-15",
-        "close": 653.75,
-        "volume": 265082
-      },
-      {
-        "date": "2026-12-16",
-        "close": 641.1,
-        "volume": 94817
-      },
-      {
-        "date": "2026-12-17",
-        "close": 634.0,
-        "volume": 104676
-      },
-      {
-        "date": "2026-12-18",
-        "close": 634.05,
-        "volume": 84620
-      },
-      {
-        "date": "2026-12-21",
-        "close": 619.85,
-        "volume": 221106
-      },
-      {
-        "date": "2026-12-22",
-        "close": 599.05,
-        "volume": 451222
-      },
-      {
-        "date": "2026-12-23",
-        "close": 613.4,
-        "volume": 274976
-      },
-      {
-        "date": "2026-12-24",
-        "close": 619.75,
-        "volume": 247756
-      },
-      {
-        "date": "2026-12-28",
-        "close": 605.7,
-        "volume": 15949
-      },
-      {
-        "date": "2026-12-29",
-        "close": 608.3,
-        "volume": 102906
-      },
-      {
-        "date": "2026-12-30",
-        "close": 581.55,
-        "volume": 135907
-      },
-      {
-        "date": "2026-12-31",
-        "close": 595.65,
-        "volume": 102929
-      },
-      {
-        "date": "2027-01-01",
-        "close": 593.55,
-        "volume": 99600
-      }
-    ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
-    "priceHistorySource": "NSE/BSE official close",
     "symbol": "SSRETAIL",
     "isin": "INE1EQW01028",
     "priceDate": "2027-01-01",
@@ -3698,362 +3354,12 @@
     "listingGain": "29.00%",
     "currentGain": "54.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
-    "priceHistory": [
-      {
-        "date": "2026-09-23",
-        "close": 126.0,
-        "volume": 5338037
-      },
-      {
-        "date": "2026-09-24",
-        "close": 132.3,
-        "volume": 362324
-      },
-      {
-        "date": "2026-09-25",
-        "close": 138.91,
-        "volume": 3739412
-      },
-      {
-        "date": "2026-09-28",
-        "close": 145.85,
-        "volume": 1210379
-      },
-      {
-        "date": "2026-09-29",
-        "close": 153.14,
-        "volume": 1205708
-      },
-      {
-        "date": "2026-09-30",
-        "close": 160.79,
-        "volume": 1720476
-      },
-      {
-        "date": "2026-10-01",
-        "close": 168.82,
-        "volume": 613473
-      },
-      {
-        "date": "2026-10-05",
-        "close": 177.26,
-        "volume": 179876
-      },
-      {
-        "date": "2026-10-06",
-        "close": 186.12,
-        "volume": 77731
-      },
-      {
-        "date": "2026-10-07",
-        "close": 195.42,
-        "volume": 836515
-      },
-      {
-        "date": "2026-10-08",
-        "close": 175.88,
-        "volume": 9404832
-      },
-      {
-        "date": "2026-10-09",
-        "close": 167.84,
-        "volume": 5100799
-      },
-      {
-        "date": "2026-10-12",
-        "close": 159.45,
-        "volume": 571606
-      },
-      {
-        "date": "2026-10-13",
-        "close": 167.42,
-        "volume": 645603
-      },
-      {
-        "date": "2026-10-14",
-        "close": 169.98,
-        "volume": 604717
-      },
-      {
-        "date": "2026-10-15",
-        "close": 163.34,
-        "volume": 328678
-      },
-      {
-        "date": "2026-10-16",
-        "close": 160.95,
-        "volume": 277539
-      },
-      {
-        "date": "2026-10-19",
-        "close": 156.41,
-        "volume": 326811
-      },
-      {
-        "date": "2026-10-21",
-        "close": 150.02,
-        "volume": 2534832
-      },
-      {
-        "date": "2026-10-22",
-        "close": 143.82,
-        "volume": 268658
-      },
-      {
-        "date": "2026-10-23",
-        "close": 138.4,
-        "volume": 189596
-      },
-      {
-        "date": "2026-10-26",
-        "close": 134.82,
-        "volume": 196877
-      },
-      {
-        "date": "2026-10-27",
-        "close": 141.56,
-        "volume": 61331
-      },
-      {
-        "date": "2026-10-28",
-        "close": 148.63,
-        "volume": 51732
-      },
-      {
-        "date": "2026-10-29",
-        "close": 156.06,
-        "volume": 61979
-      },
-      {
-        "date": "2026-10-30",
-        "close": 163.86,
-        "volume": 659331
-      },
-      {
-        "date": "2026-11-02",
-        "close": 160.73,
-        "volume": 346237
-      },
-      {
-        "date": "2026-11-03",
-        "close": 159.01,
-        "volume": 265991
-      },
-      {
-        "date": "2026-11-04",
-        "close": 165.37,
-        "volume": 334366
-      },
-      {
-        "date": "2026-11-05",
-        "close": 162.71,
-        "volume": 278199
-      },
-      {
-        "date": "2026-11-06",
-        "close": 159.04,
-        "volume": 139356
-      },
-      {
-        "date": "2026-11-09",
-        "close": 157.01,
-        "volume": 157377
-      },
-      {
-        "date": "2026-11-11",
-        "close": 163.31,
-        "volume": 229718
-      },
-      {
-        "date": "2026-11-12",
-        "close": 167.56,
-        "volume": 219037
-      },
-      {
-        "date": "2026-11-13",
-        "close": 173.06,
-        "volume": 261464
-      },
-      {
-        "date": "2026-11-16",
-        "close": 172.36,
-        "volume": 275860
-      },
-      {
-        "date": "2026-11-17",
-        "close": 166.65,
-        "volume": 37516
-      },
-      {
-        "date": "2026-11-18",
-        "close": 161.33,
-        "volume": 158588
-      },
-      {
-        "date": "2026-11-19",
-        "close": 163.22,
-        "volume": 97820
-      },
-      {
-        "date": "2026-11-20",
-        "close": 164.14,
-        "volume": 100360
-      },
-      {
-        "date": "2026-11-23",
-        "close": 161.15,
-        "volume": 97121
-      },
-      {
-        "date": "2026-11-25",
-        "close": 162.07,
-        "volume": 98247
-      },
-      {
-        "date": "2026-11-26",
-        "close": 159.47,
-        "volume": 91401
-      },
-      {
-        "date": "2026-11-27",
-        "close": 158.47,
-        "volume": 57931
-      },
-      {
-        "date": "2026-11-30",
-        "close": 159.4,
-        "volume": 18403
-      },
-      {
-        "date": "2026-12-01",
-        "close": 158.6,
-        "volume": 51154
-      },
-      {
-        "date": "2026-12-02",
-        "close": 166.36,
-        "volume": 214932
-      },
-      {
-        "date": "2026-12-03",
-        "close": 167.57,
-        "volume": 106517
-      },
-      {
-        "date": "2026-12-04",
-        "close": 165.75,
-        "volume": 62671
-      },
-      {
-        "date": "2026-12-07",
-        "close": 164.1,
-        "volume": 57451
-      },
-      {
-        "date": "2026-12-08",
-        "close": 161.2,
-        "volume": 48593
-      },
-      {
-        "date": "2026-12-09",
-        "close": 162.75,
-        "volume": 59597
-      },
-      {
-        "date": "2026-12-10",
-        "close": 161.8,
-        "volume": 43902
-      },
-      {
-        "date": "2026-12-11",
-        "close": 162.08,
-        "volume": 51006
-      },
-      {
-        "date": "2026-12-14",
-        "close": 162.11,
-        "volume": 73485
-      },
-      {
-        "date": "2026-12-15",
-        "close": 161.2,
-        "volume": 67628
-      },
-      {
-        "date": "2026-12-16",
-        "close": 161.05,
-        "volume": 45052
-      },
-      {
-        "date": "2026-12-17",
-        "close": 160.41,
-        "volume": 53775
-      },
-      {
-        "date": "2026-12-18",
-        "close": 155.86,
-        "volume": 56775
-      },
-      {
-        "date": "2026-12-21",
-        "close": 155.0,
-        "volume": 547829
-      },
-      {
-        "date": "2026-12-22",
-        "close": 149.74,
-        "volume": 1037124
-      },
-      {
-        "date": "2026-12-23",
-        "close": 144.99,
-        "volume": 63320
-      },
-      {
-        "date": "2026-12-24",
-        "close": 144.55,
-        "volume": 68624
-      },
-      {
-        "date": "2026-12-28",
-        "close": 143.35,
-        "volume": 4845
-      },
-      {
-        "date": "2026-12-29",
-        "close": 141.19,
-        "volume": 33796
-      },
-      {
-        "date": "2026-12-30",
-        "close": 135.1,
-        "volume": 54605
-      },
-      {
-        "date": "2026-12-31",
-        "close": 141.85,
-        "volume": 47705
-      },
-      {
-        "date": "2027-01-01",
-        "close": 143.64,
-        "volume": 42423
-      }
-    ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
-    "priceHistorySource": "NSE/BSE official close",
     "symbol": "JSIPL",
     "isin": "INE1DLO01028",
     "priceDate": "2027-01-01",
-    "pullback": {
-      "fall": 26.5,
-      "days": 58,
-      "peakDate": "2026-10-07",
-      "note": "Heavy selling: 85% of volume since the peak on down days",
-      "asOf": "2027-01-01"
-    }
+    "pullback": null
   },
   {
     "companyName": "Rentomojo",
@@ -4068,7 +3374,7 @@
     "listingGain": "19.40%",
     "currentGain": "63.4%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "RENTOMOJO",
     "isin": "INE08T701025",
@@ -4088,7 +3394,7 @@
     "listingGain": "16.70%",
     "currentGain": "83.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0FRO01022",
     "priceDate": "2027-01-01",
@@ -4107,7 +3413,7 @@
     "listingGain": "29.40%",
     "currentGain": "-17.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "LCCPROJECT",
     "isin": "INE1FPN01026",
@@ -4127,7 +3433,7 @@
     "listingGain": "26.00%",
     "currentGain": "51.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "KARAMTARA",
     "isin": "INE590T01012",
@@ -4147,7 +3453,7 @@
     "listingGain": "33.10%",
     "currentGain": "-35.2%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "PRANAV",
     "isin": "INE0H4201019",
@@ -4167,7 +3473,7 @@
     "listingGain": "24.90%",
     "currentGain": "-2.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "DEEPA",
     "isin": "INE1M2N01020",
@@ -4187,7 +3493,7 @@
     "listingGain": "15.00%",
     "currentGain": "11.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "PRIORITY",
     "isin": "INE15EH01014",
@@ -4207,7 +3513,7 @@
     "listingGain": "76.50%",
     "currentGain": "151.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "ESDS",
     "isin": "INE0DRI01029",
@@ -4227,7 +3533,7 @@
     "listingGain": "34.10%",
     "currentGain": "0.2%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "LUMINO",
     "isin": "INE185Q01025",
@@ -4248,7 +3554,7 @@
     "currentGain": "45.2%",
     "stockType": "Mainboard",
     "isin": "INE0LEG01024",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -4266,7 +3572,7 @@
     "listingGain": "21.90%",
     "currentGain": "9.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "AUGMONT",
     "isin": "INE16W401027",
@@ -4286,7 +3592,7 @@
     "listingGain": "111.30%",
     "currentGain": "88.2%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "TEMPSENS",
     "isin": "INE1KZI01025",
@@ -4307,7 +3613,7 @@
     "currentGain": "-27.0%",
     "stockType": "Mainboard",
     "isin": "INE18UN01038",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -4325,7 +3631,7 @@
     "listingGain": "31.80%",
     "currentGain": "38.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "LALITHAA",
     "isin": "INE0K9O01026",
@@ -4345,7 +3651,7 @@
     "listingGain": "35.00%",
     "currentGain": "20.4%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "SHIPROCKET",
     "isin": "INE0FOO01011",
@@ -4365,7 +3671,7 @@
     "listingGain": "63.20%",
     "currentGain": "32.8%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "BLEL",
     "isin": "INE1EEM01017",
@@ -4385,7 +3691,7 @@
     "listingGain": "17.90%",
     "currentGain": "138.2%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "MILKYMIST",
     "isin": "INE00IT01020",
@@ -4405,7 +3711,7 @@
     "listingGain": "37.80%",
     "currentGain": "115.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "DHOOTTRANS",
     "isin": "INE01NH01023",
@@ -4425,7 +3731,7 @@
     "listingGain": "21.40%",
     "currentGain": "80.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "MOLBIO",
     "isin": "INE869T01028",
@@ -4445,7 +3751,7 @@
     "listingGain": "34.00%",
     "currentGain": "58.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "TECHNOCRAF",
     "isin": "INE1D0W01018",
@@ -4465,7 +3771,7 @@
     "listingGain": "35.90%",
     "currentGain": "-34.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "symbol": "ARDEE",
     "isin": "INE0XNF01022",
@@ -4485,7 +3791,7 @@
     "listingGain": "22.40%",
     "currentGain": "56.0%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OWZ01020",
     "priceDate": "2027-01-01",
@@ -4504,7 +3810,7 @@
     "listingGain": "44.30%",
     "currentGain": "229.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE084101034",
     "priceDate": "2027-01-01",
@@ -4523,7 +3829,7 @@
     "listingGain": "18.00%",
     "currentGain": "25.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11XY01018",
     "priceDate": "2027-01-01",
@@ -4542,7 +3848,7 @@
     "listingGain": "16.80%",
     "currentGain": "-14.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE17IR01028",
     "priceDate": "2027-01-01",
@@ -4561,7 +3867,7 @@
     "listingGain": "35.80%",
     "currentGain": "24.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ISX01025",
     "priceDate": "2027-01-01",
@@ -4580,7 +3886,7 @@
     "listingGain": "36.90%",
     "currentGain": "100.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1SJO01012",
     "priceDate": "2027-01-01",
@@ -4599,7 +3905,7 @@
     "listingGain": "39.60%",
     "currentGain": "-7.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00WV01027",
     "priceDate": "2027-01-01",
@@ -4618,7 +3924,7 @@
     "listingGain": "95.70%",
     "currentGain": "27.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE05XR01022",
     "priceDate": "2027-01-01",
@@ -4637,7 +3943,7 @@
     "listingGain": "19.10%",
     "currentGain": "-1.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE2HJL01019",
     "priceDate": "2026-12-31",
@@ -4656,7 +3962,7 @@
     "listingGain": "90.00%",
     "currentGain": "-29.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CRP01016",
     "priceDate": "2027-01-01",
@@ -4675,7 +3981,7 @@
     "listingGain": "25.00%",
     "currentGain": "-10.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19I001020",
     "priceDate": "2027-01-01",
@@ -4694,7 +4000,7 @@
     "listingGain": "31.30%",
     "currentGain": "163.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1E1V01017",
     "priceDate": "2027-01-01",
@@ -4714,7 +4020,7 @@
     "currentGain": "46.0%",
     "stockType": "SME",
     "isin": "INE1IE301018",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -4732,7 +4038,7 @@
     "listingGain": "90.00%",
     "currentGain": "-32.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CJB01013",
     "priceDate": "2026-12-31",
@@ -4751,7 +4057,7 @@
     "listingGain": "54.60%",
     "currentGain": "-39.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W4D01018",
     "priceDate": "2027-01-01",
@@ -4770,7 +4076,7 @@
     "listingGain": "90.00%",
     "currentGain": "304.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1E4401010",
     "priceDate": "2027-01-01",
@@ -4789,7 +4095,7 @@
     "listingGain": "48.70%",
     "currentGain": "0.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BUQ01012",
     "priceDate": "2027-01-01",
@@ -4808,7 +4114,7 @@
     "listingGain": "90.00%",
     "currentGain": "68.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1I1301016",
     "priceDate": "2027-01-01",
@@ -4827,7 +4133,7 @@
     "listingGain": "44.40%",
     "currentGain": "-15.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YJV01017",
     "priceDate": "2026-12-31",
@@ -4846,7 +4152,7 @@
     "listingGain": "90.00%",
     "currentGain": "490.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE16XA01017",
     "priceDate": "2027-01-01",
@@ -4865,7 +4171,7 @@
     "listingGain": "38.90%",
     "currentGain": "-25.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RYR01018",
     "priceDate": "2027-01-01",
@@ -4884,7 +4190,7 @@
     "listingGain": "17.40%",
     "currentGain": "-73.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1B4801017",
     "priceDate": "2027-01-01",
@@ -4903,7 +4209,7 @@
     "listingGain": "90.00%",
     "currentGain": "370.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0Y5H01014",
     "priceDate": "2027-01-01",
@@ -4922,7 +4228,7 @@
     "listingGain": "74.50%",
     "currentGain": "290.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TJ801010",
     "priceDate": "2027-01-01",
@@ -4941,7 +4247,7 @@
     "listingGain": "90.00%",
     "currentGain": "184.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XBS01012",
     "priceDate": "2027-01-01",
@@ -4960,7 +4266,7 @@
     "listingGain": "16.40%",
     "currentGain": "-44.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V8A01016",
     "priceDate": "2027-01-01",
@@ -4979,7 +4285,7 @@
     "listingGain": "37.40%",
     "currentGain": "-33.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE104201012",
     "priceDate": "2026-12-31",
@@ -4998,7 +4304,7 @@
     "listingGain": "23.30%",
     "currentGain": "74.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE15B101011",
     "priceDate": "2027-01-01",
@@ -5017,7 +4323,7 @@
     "listingGain": "15.00%",
     "currentGain": "138.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZOM01013",
     "priceDate": "2027-01-01",
@@ -5037,7 +4343,7 @@
     "currentGain": "-40.7%",
     "stockType": "SME",
     "isin": "INE14DW01018",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -5055,7 +4361,7 @@
     "listingGain": "90.00%",
     "currentGain": "7.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1CRQ01014",
     "priceDate": "2027-01-01",
@@ -5074,7 +4380,7 @@
     "listingGain": "90.00%",
     "currentGain": "506.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VTV01012",
     "priceDate": "2027-01-01",
@@ -5093,7 +4399,7 @@
     "listingGain": "21.30%",
     "currentGain": "-60.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W4K01013",
     "priceDate": "2026-12-31",
@@ -5112,7 +4418,7 @@
     "listingGain": "90.00%",
     "currentGain": "149.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VCK01011",
     "priceDate": "2027-01-01",
@@ -5131,7 +4437,7 @@
     "listingGain": "19.20%",
     "currentGain": "-21.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WL201014",
     "priceDate": "2027-01-01",
@@ -5150,7 +4456,7 @@
     "listingGain": "35.90%",
     "currentGain": "118.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0FMZ01045",
     "priceDate": "2027-01-01",
@@ -5169,7 +4475,7 @@
     "listingGain": "30.90%",
     "currentGain": "78.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE161701011",
     "priceDate": "2027-01-01",
@@ -5189,7 +4495,7 @@
     "currentGain": "-4.0%",
     "stockType": "SME",
     "isin": "INE0V0L01028",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -5207,7 +4513,7 @@
     "listingGain": "57.30%",
     "currentGain": "25.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19QH01010",
     "priceDate": "2027-01-01",
@@ -5226,7 +4532,7 @@
     "listingGain": "61.90%",
     "currentGain": "-5.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0UMC01019",
     "priceDate": "2027-01-01",
@@ -5245,7 +4551,7 @@
     "listingGain": "39.80%",
     "currentGain": "-37.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE162901016",
     "priceDate": "2027-01-01",
@@ -5264,7 +4570,7 @@
     "listingGain": "90.00%",
     "currentGain": "650.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TL001013",
     "priceDate": "2027-01-01",
@@ -5283,7 +4589,7 @@
     "listingGain": "52.90%",
     "currentGain": "-28.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0W1601012",
     "priceDate": "2027-01-01",
@@ -5302,7 +4608,7 @@
     "listingGain": "40.00%",
     "currentGain": "92.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0UZO01024",
     "priceDate": "2027-01-01",
@@ -5321,7 +4627,7 @@
     "listingGain": "17.40%",
     "currentGain": "95.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0S9X01011",
     "priceDate": "2027-01-01",
@@ -5340,7 +4646,7 @@
     "listingGain": "26.90%",
     "currentGain": "-65.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SGZ01016",
     "priceDate": "2027-01-01",
@@ -5359,7 +4665,7 @@
     "listingGain": "23.40%",
     "currentGain": "-50.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZTO01018",
     "priceDate": "2026-12-31",
@@ -5378,7 +4684,7 @@
     "listingGain": "38.00%",
     "currentGain": "172.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MYZ01012",
     "priceDate": "2027-01-01",
@@ -5397,7 +4703,7 @@
     "listingGain": "90.00%",
     "currentGain": "-15.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11HF01010",
     "priceDate": "2027-01-01",
@@ -5416,7 +4722,7 @@
     "listingGain": "29.20%",
     "currentGain": "147.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE17GV01016",
     "priceDate": "2027-01-01",
@@ -5435,7 +4741,7 @@
     "listingGain": "61.90%",
     "currentGain": "1034.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1DV401010",
     "priceDate": "2027-01-01",
@@ -5454,7 +4760,7 @@
     "listingGain": "50.00%",
     "currentGain": "321.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE1ARD01016",
     "priceDate": "2027-01-01",
@@ -5473,7 +4779,7 @@
     "listingGain": "26.80%",
     "currentGain": "-17.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VRH01015",
     "priceDate": "2027-01-01",
@@ -5492,7 +4798,7 @@
     "listingGain": "90.00%",
     "currentGain": "-37.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RJ901010",
     "priceDate": "2026-12-31",
@@ -5511,7 +4817,7 @@
     "listingGain": "25.00%",
     "currentGain": "1153.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0Z7N01017",
     "priceDate": "2027-01-01",
@@ -5530,7 +4836,7 @@
     "listingGain": "17.60%",
     "currentGain": "286.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0DM401012",
     "priceDate": "2027-01-01",
@@ -5549,7 +4855,7 @@
     "listingGain": "40.00%",
     "currentGain": "-21.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE11HG01018",
     "priceDate": "2026-12-31",
@@ -5568,7 +4874,7 @@
     "listingGain": "26.20%",
     "currentGain": "-7.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZOL01023",
     "priceDate": "2027-01-01",
@@ -5588,7 +4894,7 @@
     "currentGain": "-41.9%",
     "stockType": "SME",
     "isin": "INE0CFH01028",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2026-12-31",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -5606,7 +4912,7 @@
     "listingGain": "90.00%",
     "currentGain": "305.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XOW01017",
     "priceDate": "2027-01-01",
@@ -5625,7 +4931,7 @@
     "listingGain": "90.00%",
     "currentGain": "51.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0NB801022",
     "priceDate": "2027-01-01",
@@ -5644,7 +4950,7 @@
     "listingGain": "34.60%",
     "currentGain": "-70.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XRN01019",
     "priceDate": "2027-01-01",
@@ -5663,7 +4969,7 @@
     "listingGain": "90.00%",
     "currentGain": "70.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0HF201011",
     "priceDate": "2027-01-01",
@@ -5682,7 +4988,7 @@
     "listingGain": "38.50%",
     "currentGain": "197.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0QQJ01021",
     "priceDate": "2027-01-01",
@@ -5702,7 +5008,7 @@
     "currentGain": "18.8%",
     "stockType": "SME",
     "isin": "INE0RH001011",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -5720,7 +5026,7 @@
     "listingGain": "22.10%",
     "currentGain": "10.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SI601032",
     "priceDate": "2027-01-01",
@@ -5739,7 +5045,7 @@
     "listingGain": "20.10%",
     "currentGain": "37.3%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE346A01027",
     "priceDate": "2027-01-01",
@@ -5758,7 +5064,7 @@
     "listingGain": "38.40%",
     "currentGain": "147.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE02ZQ01018",
     "priceDate": "2027-01-01",
@@ -5777,7 +5083,7 @@
     "listingGain": "46.40%",
     "currentGain": "160.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VDM01015",
     "priceDate": "2027-01-01",
@@ -5796,7 +5102,7 @@
     "listingGain": "23.10%",
     "currentGain": "169.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0QPI01025",
     "priceDate": "2027-01-01",
@@ -5815,7 +5121,7 @@
     "listingGain": "27.20%",
     "currentGain": "30.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE19RI01016",
     "priceDate": "2027-01-01",
@@ -5834,7 +5140,7 @@
     "listingGain": "27.80%",
     "currentGain": "343.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE506V01022",
     "priceDate": "2027-01-01",
@@ -5853,7 +5159,7 @@
     "listingGain": "50.00%",
     "currentGain": "45.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE324D01010",
     "priceDate": "2027-01-01",
@@ -5872,7 +5178,7 @@
     "listingGain": "57.50%",
     "currentGain": "106.4%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0CAZ01013",
     "priceDate": "2027-01-01",
@@ -5891,7 +5197,7 @@
     "listingGain": "17.60%",
     "currentGain": "-10.7%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R8B01010",
     "priceDate": "2027-01-01",
@@ -5910,7 +5216,7 @@
     "listingGain": "38.20%",
     "currentGain": "-2.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MHO01029",
     "priceDate": "2027-01-01",
@@ -5929,7 +5235,7 @@
     "listingGain": "64.30%",
     "currentGain": "5.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00RL01028",
     "priceDate": "2027-01-01",
@@ -5948,7 +5254,7 @@
     "listingGain": "18.70%",
     "currentGain": "25.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9Q01010",
     "priceDate": "2027-01-01",
@@ -5967,7 +5273,7 @@
     "listingGain": "50.40%",
     "currentGain": "565.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE819V01029",
     "priceDate": "2027-01-01",
@@ -5986,7 +5292,7 @@
     "listingGain": "49.80%",
     "currentGain": "94.4%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE18JU01028",
     "priceDate": "2027-01-01",
@@ -6005,7 +5311,7 @@
     "listingGain": "26.90%",
     "currentGain": "82.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0CZ201020",
     "priceDate": "2027-01-01",
@@ -6024,7 +5330,7 @@
     "listingGain": "34.10%",
     "currentGain": "126.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE12NJ01018",
     "priceDate": "2027-01-01",
@@ -6043,7 +5349,7 @@
     "listingGain": "26.80%",
     "currentGain": "-51.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V3U01015",
     "priceDate": "2027-01-01",
@@ -6062,7 +5368,7 @@
     "listingGain": "21.50%",
     "currentGain": "-41.5%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE236E01022",
     "priceDate": "2027-01-01",
@@ -6081,7 +5387,7 @@
     "listingGain": "33.30%",
     "currentGain": "95.1%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RYC01010",
     "priceDate": "2027-01-01",
@@ -6100,7 +5406,7 @@
     "listingGain": "26.60%",
     "currentGain": "-54.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WO601020",
     "priceDate": "2027-01-01",
@@ -6119,7 +5425,7 @@
     "listingGain": "27.60%",
     "currentGain": "59.9%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LRY01011",
     "priceDate": "2027-01-01",
@@ -6138,7 +5444,7 @@
     "listingGain": "22.90%",
     "currentGain": "276.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0M4D01010",
     "priceDate": "2027-01-01",
@@ -6157,7 +5463,7 @@
     "listingGain": "19.10%",
     "currentGain": "-50.6%",
     "stockType": "Mainboard",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE622H01018",
     "priceDate": "2027-01-01",
@@ -6176,7 +5482,7 @@
     "listingGain": "75.90%",
     "currentGain": "-73.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TD101011",
     "priceDate": "2027-01-01",
@@ -6195,7 +5501,7 @@
     "listingGain": "90.00%",
     "currentGain": "657.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE00GK01023",
     "priceDate": "2027-01-01",
@@ -6215,7 +5521,7 @@
     "currentGain": "139.2%",
     "stockType": "SME",
     "isin": "INE0P5R01014",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6233,7 +5539,7 @@
     "listingGain": "90.00%",
     "currentGain": "-55.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0WCH01015",
     "priceDate": "2027-01-01",
@@ -6252,7 +5558,7 @@
     "listingGain": "90.00%",
     "currentGain": "-31.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0XAY01012",
     "priceDate": "2027-01-01",
@@ -6271,7 +5577,7 @@
     "listingGain": "90.00%",
     "currentGain": "-52.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9V01010",
     "priceDate": "2027-01-01",
@@ -6290,7 +5596,7 @@
     "listingGain": "90.00%",
     "currentGain": "-32.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RHD01013",
     "priceDate": "2026-12-31",
@@ -6310,7 +5616,7 @@
     "currentGain": "-11.1%",
     "stockType": "SME",
     "isin": "INE0DQN01013",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6328,7 +5634,7 @@
     "listingGain": "90.00%",
     "currentGain": "-34.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TVT01024",
     "priceDate": "2027-01-01",
@@ -6347,7 +5653,7 @@
     "listingGain": "90.00%",
     "currentGain": "168.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0T4V01015",
     "priceDate": "2027-01-01",
@@ -6366,7 +5672,7 @@
     "listingGain": "90.00%",
     "currentGain": "54.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VHU01019",
     "priceDate": "2027-01-01",
@@ -6386,7 +5692,7 @@
     "currentGain": "-27.8%",
     "stockType": "SME",
     "isin": "INE0U7V01015",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6405,7 +5711,7 @@
     "currentGain": "118.5%",
     "stockType": "SME",
     "isin": "INE0VN801010",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6423,7 +5729,7 @@
     "listingGain": "50.00%",
     "currentGain": "132.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YU901016",
     "priceDate": "2027-01-01",
@@ -6442,7 +5748,7 @@
     "listingGain": "16.40%",
     "currentGain": "185.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SFW01015",
     "priceDate": "2027-01-01",
@@ -6461,7 +5767,7 @@
     "listingGain": "90.00%",
     "currentGain": "-57.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0VZS01015",
     "priceDate": "2027-01-01",
@@ -6481,7 +5787,7 @@
     "currentGain": "-36.7%",
     "stockType": "SME",
     "isin": "INE0YRO01015",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6500,7 +5806,7 @@
     "currentGain": "-37.6%",
     "stockType": "SME",
     "isin": "INE0QYI01019",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6518,7 +5824,7 @@
     "listingGain": "90.00%",
     "currentGain": "5.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RBQ01018",
     "priceDate": "2027-01-01",
@@ -6538,7 +5844,7 @@
     "currentGain": "26.0%",
     "stockType": "SME",
     "isin": "INE0JQS01019",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6556,7 +5862,7 @@
     "listingGain": "36.40%",
     "currentGain": "-81.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SHE01019",
     "priceDate": "2026-12-29",
@@ -6575,7 +5881,7 @@
     "listingGain": "20.00%",
     "currentGain": "43.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OO201011",
     "priceDate": "2027-01-01",
@@ -6595,7 +5901,7 @@
     "currentGain": "27.2%",
     "stockType": "SME",
     "isin": "INE0MVO01012",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2026-12-30",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6614,7 +5920,7 @@
     "currentGain": "-66.5%",
     "stockType": "SME",
     "isin": "INE0Q6001012",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6633,7 +5939,7 @@
     "currentGain": "-8.4%",
     "stockType": "SME",
     "isin": "INE0SUH01015",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6652,7 +5958,7 @@
     "currentGain": "97.9%",
     "stockType": "SME",
     "isin": "INE0RMF01018",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6671,7 +5977,7 @@
     "currentGain": "93.2%",
     "stockType": "SME",
     "isin": "INE0UL701015",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2026-12-31",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6689,7 +5995,7 @@
     "listingGain": "18.20%",
     "currentGain": "-43.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RVQ01016",
     "priceDate": "2027-01-01",
@@ -6708,7 +6014,7 @@
     "listingGain": "90.00%",
     "currentGain": "198.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE08NZ01012",
     "priceDate": "2027-01-01",
@@ -6728,7 +6034,7 @@
     "currentGain": "-16.9%",
     "stockType": "SME",
     "isin": "INE0UYT01018",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2026-12-31",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6747,7 +6053,7 @@
     "currentGain": "-48.8%",
     "stockType": "SME",
     "isin": "INE0WL801011",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6766,7 +6072,7 @@
     "currentGain": "-65.0%",
     "stockType": "SME",
     "isin": "INE0SMY01017",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -6784,7 +6090,7 @@
     "listingGain": "90.00%",
     "currentGain": "-35.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0DHF01018",
     "priceDate": "2027-01-01",
@@ -6803,7 +6109,7 @@
     "listingGain": "90.00%",
     "currentGain": "16.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R4Z01018",
     "priceDate": "2027-01-01",
@@ -6822,7 +6128,7 @@
     "listingGain": "90.00%",
     "currentGain": "125.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U2501017",
     "priceDate": "2027-01-01",
@@ -6841,7 +6147,7 @@
     "listingGain": "90.00%",
     "currentGain": "1.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0S3H01017",
     "priceDate": "2027-01-01",
@@ -6860,7 +6166,7 @@
     "listingGain": "90.00%",
     "currentGain": "294.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U2N01013",
     "priceDate": "2027-01-01",
@@ -6879,7 +6185,7 @@
     "listingGain": "90.00%",
     "currentGain": "7.1%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0TSF01011",
     "priceDate": "2027-01-01",
@@ -6898,7 +6204,7 @@
     "listingGain": "25.00%",
     "currentGain": "-89.8%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YAL01017",
     "priceDate": "2027-01-01",
@@ -6917,7 +6223,7 @@
     "listingGain": "90.00%",
     "currentGain": "1119.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0OXY01013",
     "priceDate": "2027-01-01",
@@ -6937,7 +6243,7 @@
     "currentGain": "-81.9%",
     "stockType": "SME",
     "dataIssue": "Current price and gain removed: the saved current price did not match the saved current gain. Needs re-checking from a source.",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0YRN01025",
     "priceDate": "2027-01-01",
@@ -6956,7 +6262,7 @@
     "listingGain": "28.50%",
     "currentGain": "-58.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LAA01017",
     "priceDate": "2027-01-01",
@@ -6975,7 +6281,7 @@
     "listingGain": "23.80%",
     "currentGain": "-34.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SZ301012",
     "priceDate": "2027-01-01",
@@ -6994,7 +6300,7 @@
     "listingGain": "90.00%",
     "currentGain": "51.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0PCU01012",
     "priceDate": "2027-01-01",
@@ -7013,7 +6319,7 @@
     "listingGain": "85.70%",
     "currentGain": "127.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RFP01011",
     "priceDate": "2027-01-01",
@@ -7032,7 +6338,7 @@
     "listingGain": "90.00%",
     "currentGain": "-44.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BSN01013",
     "priceDate": "2027-01-01",
@@ -7051,7 +6357,7 @@
     "listingGain": "90.00%",
     "currentGain": "-61.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SYV01018",
     "priceDate": "2027-01-01",
@@ -7070,7 +6376,7 @@
     "listingGain": "24.10%",
     "currentGain": "80.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LQG01010",
     "priceDate": "2027-01-01",
@@ -7089,7 +6395,7 @@
     "listingGain": "90.00%",
     "currentGain": "-75.6%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R3101011",
     "priceDate": "2026-12-30",
@@ -7108,7 +6414,7 @@
     "listingGain": "16.40%",
     "currentGain": "-63.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U1T01012",
     "priceDate": "2027-01-01",
@@ -7127,7 +6433,7 @@
     "listingGain": "90.00%",
     "currentGain": "63.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0MNP01016",
     "priceDate": "2027-01-01",
@@ -7147,7 +6453,7 @@
     "currentGain": "-56.2%",
     "stockType": "SME",
     "isin": "INE0QXL01015",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -7165,7 +6471,7 @@
     "listingGain": "90.00%",
     "currentGain": "172.4%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SA001017",
     "priceDate": "2027-01-01",
@@ -7184,7 +6490,7 @@
     "listingGain": "90.00%",
     "currentGain": "62.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SVY01018",
     "priceDate": "2027-01-01",
@@ -7203,7 +6509,7 @@
     "listingGain": "28.00%",
     "currentGain": "144.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R0J01010",
     "priceDate": "2027-01-01",
@@ -7222,7 +6528,7 @@
     "listingGain": "73.70%",
     "currentGain": "-6.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0T3401029",
     "priceDate": "2027-01-01",
@@ -7241,7 +6547,7 @@
     "listingGain": "90.00%",
     "currentGain": "-75.7%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0RPM01017",
     "priceDate": "2027-01-01",
@@ -7260,7 +6566,7 @@
     "listingGain": "90.00%",
     "currentGain": "1651.2%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0V9N01017",
     "priceDate": "2027-01-01",
@@ -7279,7 +6585,7 @@
     "listingGain": "90.00%",
     "currentGain": "-60.0%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0P4701011",
     "priceDate": "2027-01-01",
@@ -7298,7 +6604,7 @@
     "listingGain": "90.00%",
     "currentGain": "229.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0U9101019",
     "priceDate": "2027-01-01",
@@ -7317,7 +6623,7 @@
     "listingGain": "90.00%",
     "currentGain": "-34.9%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0R8C01018",
     "priceDate": "2027-01-01",
@@ -7351,7 +6657,7 @@
     "listingGain": "90.00%",
     "currentGain": "-11.3%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SUN01013",
     "priceDate": "2027-01-01",
@@ -7370,7 +6676,7 @@
     "listingGain": "287.50%",
     "currentGain": "995.5%",
     "stockType": "SME",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0SCO01019",
     "priceDate": "2027-01-01",
@@ -7390,7 +6696,7 @@
     "currentGain": "98.8%",
     "stockType": "SME",
     "isin": "INE998U01015",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -7420,7 +6726,7 @@
     "isin": "INE1W3F01014",
     "currentPrice": 301.95,
     "currentGain": "91.1%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
@@ -7600,7 +6906,7 @@
         "volume": 21600
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "pullback": null
   },
@@ -7629,7 +6935,7 @@
     "isin": "INE1ZSR01011",
     "currentPrice": 256.95,
     "currentGain": "28.5%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -7659,7 +6965,7 @@
     "isin": "INE813R01012",
     "currentPrice": 141.9,
     "currentGain": "18.3%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
@@ -7839,7 +7145,7 @@
         "volume": 1200
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "pullback": null
   },
@@ -7867,7 +7173,7 @@
     "listingPriceBasis": "Groww official listing price",
     "currentPrice": 202.37,
     "currentGain": "34.9%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0ZCQ01019",
     "priceDate": "2027-01-01",
@@ -8078,7 +7384,7 @@
         "volume": 1654082
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "pullback": null
   },
@@ -8106,7 +7412,7 @@
     "listingPriceBasis": "Groww official listing price",
     "currentPrice": 1368.7,
     "currentGain": "22.3%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0BJO01010",
     "priceDate": "2027-01-01",
@@ -8133,7 +7439,7 @@
     "listingPriceBasis": "Groww official listing price",
     "currentPrice": 1779.6,
     "currentGain": "154.2%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE0LDG01026",
     "priceDate": "2027-01-01",
@@ -8379,7 +7685,7 @@
         "volume": 615457
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "pullback": null
   },
@@ -8407,7 +7713,7 @@
     "listingPriceBasis": "Groww official listing price",
     "currentPrice": 1103.2,
     "currentGain": "67.9%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceSource": "NSE/BSE official close",
     "isin": "INE302V01026",
     "priceDate": "2027-01-01",
@@ -8493,7 +7799,7 @@
         "volume": 934755
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close",
     "pullback": null
   },
@@ -8522,7 +7828,7 @@
     "isin": "INE1WHW01011",
     "currentPrice": 102.38,
     "currentGain": "57.5%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "pullback": null
@@ -8554,7 +7860,7 @@
     "isin": "INE1EEP01028",
     "currentPrice": 561.5,
     "currentGain": "33.1%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
@@ -8614,7 +7920,7 @@
         "volume": 381274
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
@@ -8644,7 +7950,7 @@
     "isin": "INE0PF101013",
     "currentPrice": 173.52,
     "currentGain": "36.6%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
@@ -8699,7 +8005,7 @@
         "volume": 4666736
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close"
   },
   {
@@ -8729,7 +8035,7 @@
     "isin": "INE2PJK01022",
     "currentPrice": 517.55,
     "currentGain": "21.8%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close"
   },
@@ -8760,7 +8066,7 @@
     "isin": "INE1L8901028",
     "currentPrice": 865.95,
     "currentGain": "60.7%",
-    "priceUpdatedAt": "2027-01-01T19:45+05:30",
+    "priceUpdatedAt": "2027-01-02T02:48+05:30",
     "priceDate": "2027-01-01",
     "priceSource": "NSE/BSE official close",
     "priceHistory": [
@@ -8790,7 +8096,7 @@
         "volume": 5892935
       }
     ],
-    "priceHistoryUpdatedAt": "2027-01-01T14:15:32+00:00",
+    "priceHistoryUpdatedAt": "2027-01-01T21:18:34+00:00",
     "priceHistorySource": "NSE/BSE official close"
   }
 ]
